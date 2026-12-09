@@ -152,7 +152,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the highest population density at {:.0Lf} people per square meter", best.county, best.state, best.density );
+    std::string message = std::format( getLocale(), "{}, {} has the highest population density at {:.0Lf} people per square meter",
+                                       best.county, best.state, best.density );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (5) ////////////////////////////
@@ -174,7 +175,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the lowest population density at {:.0Lf} people per square meter", best.county, best.state, best.density );
+    std::string message = std::format( getLocale(), "{}, {} has the lowest population density at {:.0Lf} people per square meter",
+                                       best.county, best.state, best.density );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (6) ////////////////////////////
@@ -240,7 +242,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the most area at {:.2Lf} square meters", best.county, best.state, best.area );
+    std::string message = std::format( getLocale(), "{}, {} has the most area at {:.2Lf} square meters",
+                                       best.county, best.state, best.area );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (9) ////////////////////////////
@@ -262,7 +265,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the least area at {:.2Lf} square meters", best.county, best.state, best.area );
+    std::string message = std::format( getLocale(), "{}, {} has the least area at {:.2Lf} square meters",
+                                       best.county, best.state, best.area );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (10) ////////////////////////////
@@ -304,7 +308,8 @@ namespace Database
     }
 
     double      average = totalPeople / counties.size();
-    std::string message = std::format( getLocale(), "The average number of people per USA county is {:.0Lf} people per county", average );
+    std::string message = std::format( getLocale(), "The average number of people per USA county is {:.0Lf} people per county",
+                                       average );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (12) ////////////////////////////
@@ -345,7 +350,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the largest ratio of collage starters to graduates at {:.2Lf}%", best.county, best.state, best.graduatePercentage );
+    std::string message = std::format( getLocale(), "{}, {} has the largest ratio of collage starters to graduates at {:.2Lf}%",
+                                       best.county, best.state, best.graduatePercentage );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (14) ////////////////////////////
@@ -367,7 +373,8 @@ namespace Database
       }
     }
 
-    std::string message = std::format( getLocale(), "{}, {} has the smallest ratio of collage starters to graduates at {:.2Lf}%", best.county, best.state, best.graduatePercentage );
+    std::string message = std::format( getLocale(), "{}, {} has the smallest ratio of collage starters to graduates at {:.2Lf}%",
+                                       best.county, best.state, best.graduatePercentage );
     std::println( std::cout, "{}", message );
   }
   /////////////////////// END-TO-DO (15) ////////////////////////////
