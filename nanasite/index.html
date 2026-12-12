@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>nanasite ~</title>
+<link rel="icon" href="https://64.media.tumblr.com/75c2b5ab271fb6745d37689ee64f4683/tumblr_inline_p7ga3qpO4g1qid2nw_75sq.gifv">
+<meta property="og:image" content="http://25.media.tumblr.com/tumblr_m3illaAsHw1rv68y7o1_400.gif">
+
+<!-- 7.css first, so YOUR styles below win when they disagree -->
+<link rel="stylesheet" href="https://unpkg.com/7.css">
+
+<style>
+/* ---------- custom scrollbar (yours, unchanged) ---------- */
+::-webkit-scrollbar{width:16px}
+::-webkit-scrollbar-corner{background:#eee}
+::-webkit-scrollbar-track:vertical{background:linear-gradient(90deg,#e5e5e5,#f0f0f0 20%)}
+::-webkit-scrollbar-thumb{
+  border:1.5px solid #888;border-radius:3px;
+  box-shadow:inset 0 -1px 1px #fff,inset 0 1px 1px #fff;
+  background-color:#eee;
+}
+::-webkit-scrollbar-thumb:vertical{
+  background:url("https://dl.dropbox.com/s/9a29qbkza3gmgl7/scroll1.png"),linear-gradient(90deg,#eee 45%,#ddd 0,#bbb);
+  background-repeat:no-repeat;background-size:65% auto,cover;background-position:center;
+}
+::-webkit-scrollbar-button:vertical{height:15px}
+::-webkit-scrollbar-button:vertical:end:increment,
+::-webkit-scrollbar-button:vertical:start:decrement{display:block}
+::-webkit-scrollbar-button:vertical:start:increment,
+::-webkit-scrollbar-button:vertical:end:decrement{display:none}
+::-webkit-scrollbar-button:vertical:start:decrement{
+  background:url("https://dl.dropbox.com/s/n9ji42h9hdgdtpc/scroll3.png"),linear-gradient(90deg,#e5e5e5,#f0f0f0 20%);
+  background-repeat:no-repeat;background-position:center;background-size:100% auto,cover;
+  border-radius:0 3px 0 0;
+}
+::-webkit-scrollbar-button:vertical:end:increment{
+  background:url("https://dl.dropbox.com/s/cdcco6pih7n1lae/scroll4.png"),linear-gradient(90deg,#e5e5e5,#f0f0f0 20%);
+  background-repeat:no-repeat;background-position:center;background-size:100% auto,cover;
+  border-radius:0 0 3px 0;
+}
+
+/* ---------- fonts ---------- */
+@font-face{
+  font-family:"MS San Serif";
+  src:url(https://cdn.glitch.me/9bbfdfb3-4bfa-4c39-8743-5621c8b9df21/MS%20Sans%20Serif.ttf);
+}
+
+/* ---------- page ---------- */
+body{
+  margin:0;
+  min-height:100vh;
+  /* fallbacks in case the font link ever dies */
+  font-family:"MS San Serif",Tahoma,Verdana,sans-serif;
+  font-size:14px;
+  background:#ffd6e7 url('https://resourcesformyneocities.carrd.co/assets/images/image01.jpg?v=4ae4f565') center/cover fixed;
+}
+
+/* sidebar + main window side by side, centered on the screen */
+.container{
+  display:flex;
+  gap:15px;
+  align-items:flex-start;
+  justify-content:center;
+  padding:45px 15px;
+}
+.sidebar{width:202px;flex-shrink:0}
+
+/* ---------- box 1: welcome ---------- */
+.one{
+  background:linear-gradient(180deg,rgb(153,221,242) 0%,#fff 40%);
+  border:1px solid black;border-radius:5px;
+  padding:5px;
+  font-size:1.125em;
+}
+.mood{display:flex;align-items:center;gap:8px;margin-top:8px}
+.mood img.pfp{width:50px}
+
+/* ---------- box 2: about ---------- */
+.two{
+  margin-top:10px;
+  background:white;
+  border:1px solid black;border-radius:5px;
+  padding:5px;
+}
+.twotwo{
+  background:#01f1f1;
+  border-radius:5px;
+  padding:10px;
+  box-shadow:0 0 8px 8px white inset;
+}
+#search{width:100%;font-family:inherit}
+.hello{
+  background:white;
+  height:195px;
+  padding:5px;
+  margin-top:5px;
+  border:2px inset #adddf7;
+  box-shadow:inset 13px 0 6px -10px rgb(66 66 66/30%),inset -13px 0 6px -10px rgb(66 66 66/30%),inset 0 13px 6px -10px #f0f0f0;
+  overflow-y:auto;
+  font-size:1.125em;
+  line-height:1.375em;
+}
+.two > img{width:100%;display:block;margin-top:5px}
+
+/* ---------- box 3: phone keypad ---------- */
+.three{
+  margin-top:10px;
+  background:linear-gradient(180deg,rgb(235,255,255) 0%,rgb(187,242,239) 100%);
+  border:1px solid black;border-radius:5px;
+  padding:5px;
+}
+.phone{
+  background:white;
+  border:1px solid black;
+  padding:6px;
+  box-shadow:inset 13px 0 6px -10px rgb(66 66 66/30%),inset -13px 0 6px -10px rgb(66 66 66/30%),inset 0 13px 6px -10px #f0f0f0;
+}
+.screen{
+  height:22px;
+  margin-bottom:6px;
+  padding:2px 6px;
+  background:#d9f7c8;
+  border:1px inset #888;
+  font-family:"Courier New",monospace;
+  letter-spacing:3px;
+  overflow:hidden;
+}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.keys button{
+  /* reset 7.css button styles so the keys keep your look */
+  min-width:0;min-height:0;
+  height:26px;
+  padding:0;
+  font-family:inherit;font-size:1.125em;
+  border-radius:2px;
+  cursor:pointer;
+}
+.light{
+  background:linear-gradient(to bottom,#f2f2f2,#dcdcdc);
+  border:1px solid #a9a9a9;
+  box-shadow:inset 0 1px #fff,inset 0 -1px #ccc;
+  color:black;
+}
+.dark{
+  background:black;
+  border:1px solid #808080;
+  color:white;
+}
+.keys button:active{transform:translateY(1px)}
+
+/* ---------- main window (the big empty space is now this) ---------- */
+main{
+  width:480px;
+  max-width:100%;
+}
+main .window-body{
+  height:520px;
+  display:flex;
+  flex-direction:column;
+}
+main [role=tabpanel]{
+  flex:1;
+  overflow-y:auto;
+  font-family:"MS San Serif",Tahoma,Verdana,sans-serif;
+  font-size:14px;
+  line-height:1.4em;
+}
+main h2{font-size:1.2em;margin:0 0 6px;color:#0078c8}
+
+.guest{color:#0078c8}
+.name{color:#ed7014;font-weight:bold}
+
+.updates{list-style:none;margin:0;padding:0}
+.updates li{padding:4px 0;border-bottom:1px dotted #adddf7}
+.updates time{color:#ed7014}
+
+mark{background:#ffe066}
+
+/* ---------- phones / small screens: stack everything ---------- */
+@media (max-width:720px){
+  .container{flex-direction:column;align-items:center;padding-top:15px}
+  .sidebar{width:100%;max-width:320px}
+  main{width:100%;max-width:480px}
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <!-- ========== LEFT SIDEBAR ========== -->
+  <div class="sidebar">
+
+    <div class="one">
+      <img src="https://1.bp.blogspot.com/-BuXHUMKtabk/UNnXtIDe7cI/AAAAAAAACZk/w5--gbBfbcw/s1600/bd59b50d.gif" style="width:19px" alt=""> WELCOMEEE
+      <div class="mood">
+        <img class="pfp" src="https://i.pinimg.com/736x/54/65/99/546599dd49d8745ac3238bcaf81b5c5a.jpg" alt="">
+        <div>
+          Mood: Excited <img src="https://64.media.tumblr.com/eaabcbe2c0a5e8b74aaa298eee0bb296/35dfd6263639c3e0-9e/s75x75_c1/843ddc091da951c42f5ee874fb1cbff50ba0df5b.gifv" alt=""><br>
+          <img src="https://64.media.tumblr.com/6e0354304b5ba3297be3fab50fc174ca/c8ef87b6c8952e2d-5f/s250x400/d7940d41d5721bb139042c64040ba53396e066b2.gifv" style="width:60px" alt="">
+        </div>
+      </div>
+    </div>
+
+    <div class="two">
+      <div class="twotwo">
+        <input id="search" type="text" placeholder="Search (press Enter)">
+        <div class="hello">
+          <img src="https://64.media.tumblr.com/35f96525c83015a77239562cc2a20327/e7a46821cfe7af87-9c/s250x400/9ed040cd1eb7d5f29375467dfeff745aaa2fa878.png" alt=""><br>
+          <img src="https://64.media.tumblr.com/521e8d9b8bd356ad0554fa226879dccc/b106357e98a8b070-7d/s75x75_c1/8d6430e38accf4c0adde09adfbacc858629c5763.gifv" alt=""> naya<br>
+          and i go by she/her pronouns!<br>
+          <img src="https://64.media.tumblr.com/9c1326c0b930d9109dc5aafd7ab29374/4508feb5373af11c-df/s75x75_c1/6cf99b7497213f5590aa54ebc1226aa2a3e28783.gifv" alt="">
+          <b>18</b> years of age :3 welcome to my site!!!<br>
+          <img src="https://64.media.tumblr.com/71b43fd19f1b1aaf8ad8f44dfdf467d4/6adc6c8478d4d04c-0e/s100x200/fd8ccf2fc1745bdf04170115d05f1bd888a9a190.pnj" style="width:125px" alt="">
+        </div>
+      </div>
+      <img src="https://64.media.tumblr.com/f4d9c2170e0eaad5481b31d9f70c0b88/dd5d766682dccb1e-f9/s100x200/ae0d54a1dd8b28fc5910fa07211cb1b794d9c304.gifv" alt="">
+    </div>
+
+    <div class="three">
+      <div class="phone">
+        <div class="screen" id="screen"></div>
+        <div class="keys">
+          <button class="light">1</button><button class="light">2</button><button class="light">3</button>
+          <button class="light">4</button><button class="light">5</button><button class="light">6</button>
+          <button class="light">7</button><button class="light">8</button><button class="light">9</button>
+          <button class="dark">*</button><button class="light">0</button><button class="dark">#</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ========== MAIN WINDOW ========== -->
+  <main class="window active">
+    <div class="title-bar">
+      <div class="title-bar-text">nanasite ~</div>
+      <div class="title-bar-controls">
+        <button aria-label="Minimize"></button>
+        <button aria-label="Maximize"></button>
+        <button aria-label="Close"></button>
+      </div>
+    </div>
+
+    <div class="window-body has-space">
+      <menu role="tablist" aria-label="site sections">
+        <button role="tab" aria-controls="home" aria-selected="true">home</button>
+        <button role="tab" aria-controls="about">about</button>
+        <button role="tab" aria-controls="likes">likes</button>
+        <button role="tab" aria-controls="guestbook">guestbook</button>
+        <button role="tab" aria-controls="secret" id="secret-tab" hidden>???</button>
+      </menu>
+
+      <!-- each <article> is one tab. copy one to make more! -->
+      <article role="tabpanel" id="home">
+        <h2>hiii welcome!!</h2>
+        <p>this is my little corner of the internet ♡ click the tabs up top to look around.</p>
+
+        <h2>updates</h2>
+        <ul class="updates">
+          <li><time>12/12/26</time> made the site bigger + added tabs</li>
+          <li><time>12/??/26</time> started nanasite!</li>
+        </ul>
+      </article>
+
+      <article role="tabpanel" id="about" hidden>
+        <h2>about me</h2>
+        <p>hi, i'm <span class="name">naya</span>! (she/her, 18)</p>
+        <p>write more about yourself here: hobbies, what you're into lately, fun facts...</p>
+      </article>
+
+      <article role="tabpanel" id="likes" hidden>
+        <h2>things i like</h2>
+        <ul>
+          <li>music: ...</li>
+          <li>shows / movies: ...</li>
+          <li>games: ...</li>
+        </ul>
+      </article>
+
+      <article role="tabpanel" id="guestbook" hidden>
+        <h2>guestbook</h2>
+        <p>neocities can't save messages by itself, so make a free guestbook on
+          <a href="https://www.atabook.org/" target="_blank">atabook</a> and paste
+          its link or embed code here.</p>
+        <p><span class="guest">visitor:</span> hi naya cute site!!</p>
+      </article>
+
+      <article role="tabpanel" id="secret" hidden>
+        <h2>you found the secret!!</h2>
+        <p>put something fun here only keypad people can see :3</p>
+      </article>
+    </div>
+  </main>
+
+</div>
+
+<script>
+/* ===== tabs ===== */
+const tabs = document.querySelectorAll('[role=tab]');
+function openTab(id){
+  tabs.forEach(t => t.setAttribute('aria-selected', t.getAttribute('aria-controls') === id));
+  document.querySelectorAll('[role=tabpanel]').forEach(p => p.hidden = p.id !== id);
+}
+tabs.forEach(t => t.addEventListener('click', () => openTab(t.getAttribute('aria-controls'))));
+
+/* ===== keypad: type the code, press # to enter, * to clear ===== */
+const SECRET_CODE = '1234';   // <- change this to your own code!
+const screen = document.getElementById('screen');
+let typed = '';
+document.querySelectorAll('.keys button').forEach(b => b.addEventListener('click', () => {
+  const k = b.textContent;
+  if (k === '*') typed = '';
+  else if (k === '#') {
+    if (typed === SECRET_CODE) {
+      document.getElementById('secret-tab').hidden = false;
+      openTab('secret');
+      screen.textContent = 'unlocked!';
+    } else {
+      screen.textContent = 'nope :p';
+    }
+    typed = '';
+    return;
+  }
+  else if (typed.length < 10) typed += k;
+  screen.textContent = typed;
+}));
+
+/* ===== search: highlights words in the main window ===== */
+const search = document.getElementById('search');
+search.addEventListener('keydown', e => {
+  if (e.key !== 'Enter') return;
+  // remove old highlights
+  document.querySelectorAll('main mark').forEach(m => m.replaceWith(m.textContent));
+  document.querySelectorAll('main [role=tabpanel]').forEach(p => p.normalize());
+  const q = search.value.trim().toLowerCase();
+  if (!q) return;
+
+  let first = null;
+  document.querySelectorAll('main [role=tabpanel]:not(#secret)').forEach(panel => {
+    const walker = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT);
+    const hits = [];
+    while (walker.nextNode()) if (walker.currentNode.nodeValue.toLowerCase().includes(q)) hits.push(walker.currentNode);
+    hits.forEach(node => {
+      const i = node.nodeValue.toLowerCase().indexOf(q);
+      const match = node.splitText(i);
+      match.splitText(q.length);
+      const mark = document.createElement('mark');
+      mark.textContent = match.nodeValue;
+      match.replaceWith(mark);
+      if (!first) first = { panel, mark };
+    });
+  });
+  if (first) { openTab(first.panel.id); first.mark.scrollIntoView({ block: 'center' }); }
+  else search.value = '';
+  search.placeholder = first ? 'Search (press Enter)' : 'no results :(';
+});
+</script>
+
+<script>
+// ===== "?" cursor trail (your original script, unchanged except moved inside <body>) =====
+// <![CDATA[
+var colours=new Array('#f00', '#f06', '#f0f', '#f6f', '#f39', '#f9c'); // colours
+var minisize=16; // smallest size in pixels
+var maxisize=28; // biggest size in pixels
+var hearts=66; // maximum number on screen
+var over_or_under="over"; // "over" = always on top, "under" = can float behind things
+
+/*****************************
+*JavaScript Love Heart Cursor*
+*  (c)2013+ mf2fm web-design *
+*   http://www.mf2fm.com/rv  *
+*  DON'T EDIT BELOW THIS BOX *
+*****************************/
+var x=ox=400;
+var y=oy=300;
+var swide=800;
+var shigh=600;
+var sleft=sdown=0;
+var herz=new Array();
+var herzx=new Array();
+var herzy=new Array();
+var herzs=new Array();
+var kiss=false;
+
+if (typeof('addRVLoadEvent')!='function') function addRVLoadEvent(funky) {
+  var oldonload=window.onload;
+  if (typeof(oldonload)!='function') window.onload=funky;
+  else window.onload=function() {
+    if (oldonload) oldonload();
+    funky();
+  }
+}
+
+addRVLoadEvent(mwah);
+
+function mwah() { if (document.getElementById) {
+  var i, heart;
+  for (i=0; i<hearts; i++) {
+    heart=createDiv("auto", "auto");
+    heart.style.visibility="hidden";
+	heart.style.zIndex=(over_or_under=="over")?"1001":"0";
+    heart.style.color=colours[i%colours.length];
+	heart.style.pointerEvents="none";
+    if (navigator.appName=="Microsoft Internet Explorer") heart.style.filter="alpha(opacity=75)";
+    else heart.style.opacity=0.75;
+    heart.appendChild(document.createTextNode(String.fromCharCode(9835)));
+    document.body.appendChild(heart);
+    herz[i]=heart;
+	herzy[i]=false;
+  }
+  set_scroll();
+  set_width();
+  herzle();
+}}
+
+function herzle() {
+  var c;
+  if (Math.abs(x-ox)>1 || Math.abs(y-oy)>1) {
+    ox=x;
+    oy=y;
+    for (c=0; c<hearts; c++) if (herzy[c]===false) {
+	  herz[c].firstChild.nodeValue=String.fromCharCode(63);
+      herz[c].style.left=(herzx[c]=x-minisize/2)+"px";
+      herz[c].style.top=(herzy[c]=y-minisize)+"px";
+      herz[c].style.fontSize=minisize+"px";
+	  herz[c].style.fontWeight='normal';
+      herz[c].style.visibility='visible';
+      herzs[c]=minisize;
+      break;
+    }
+  }
+  for (c=0; c<hearts; c++) if (herzy[c]!==false) blow_me_a_kiss(c);
+  setTimeout("herzle()", 40);
+}
+
+document.onmousedown=pucker;
+document.onmouseup=function(){clearTimeout(kiss);};
+
+function pucker() {
+  ox=-1;
+  oy=-1;
+  kiss=setTimeout('pucker()', 100);
+}
+
+function blow_me_a_kiss(i) {
+  herzy[i]-=herzs[i]/minisize+i%2;
+  herzx[i]+=(i%5-2)/5;
+  if (herzy[i]<sdown-herzs[i] || herzx[i]<sleft-herzs[i] || herzx[i]>sleft+swide-herzs[i]) {
+    herz[i].style.visibility="hidden";
+    herzy[i]=false;
+  }
+  else if (herzs[i]>minisize+2 && Math.random()<.5/hearts) break_my_heart(i);
+  else {
+    if (Math.random()<maxisize/herzy[i] && herzs[i]<maxisize) herz[i].style.fontSize=(++herzs[i])+"px";
+    herz[i].style.top=herzy[i]+"px";
+    herz[i].style.left=herzx[i]+"px";
+  }
+}
+
+function break_my_heart(i) {
+  var t;
+  herz[i].firstChild.nodeValue=String.fromCharCode(63);
+  herz[i].style.fontWeight='bold';
+  herzy[i]=false;
+  for (t=herzs[i]; t<=maxisize; t++) setTimeout('herz['+i+'].style.fontSize="'+t+'px"', 60*(t-herzs[i]));
+  setTimeout('herz['+i+'].style.visibility="hidden";', 60*(t-herzs[i]));
+}
+
+document.onmousemove=mouse;
+function mouse(e) {
+  if (e) {
+    y=e.pageY;
+    x=e.pageX;
+  }
+  else {
+    set_scroll();
+    y=event.y+sdown;
+    x=event.x+sleft;
+  }
+}
+
+window.onresize=set_width;
+function set_width() {
+  var sw_min=999999;
+  var sh_min=999999;
+  if (document.documentElement && document.documentElement.clientWidth) {
+    if (document.documentElement.clientWidth>0) sw_min=document.documentElement.clientWidth;
+    if (document.documentElement.clientHeight>0) sh_min=document.documentElement.clientHeight;
+  }
+  if (typeof(self.innerWidth)=='number' && self.innerWidth) {
+    if (self.innerWidth>0 && self.innerWidth<sw_min) sw_min=self.innerWidth;
+    if (self.innerHeight>0 && self.innerHeight<sh_min) sh_min=self.innerHeight;
+  }
+  if (document.body.clientWidth) {
+    if (document.body.clientWidth>0 && document.body.clientWidth<sw_min) sw_min=document.body.clientWidth;
+    if (document.body.clientHeight>0 && document.body.clientHeight<sh_min) sh_min=document.body.clientHeight;
+  }
+  if (sw_min==999999 || sh_min==999999) {
+    sw_min=800;
+    sh_min=600;
+  }
+  swide=sw_min;
+  shigh=sh_min;
+}
+
+window.onscroll=set_scroll;
+function set_scroll() {
+  if (typeof(self.pageYOffset)=='number') {
+    sdown=self.pageYOffset;
+    sleft=self.pageXOffset;
+  }
+  else if (document.body && (document.body.scrollTop || document.body.scrollLeft)) {
+    sdown=document.body.scrollTop;
+    sleft=document.body.scrollLeft;
+  }
+  else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
+    sleft=document.documentElement.scrollLeft;
+    sdown=document.documentElement.scrollTop;
+  }
+  else {
+    sdown=0;
+    sleft=0;
+  }
+}
+
+function createDiv(height, width) {
+  var div=document.createElement("div");
+  div.style.position="absolute";
+  div.style.height=height;
+  div.style.width=width;
+  div.style.overflow="hidden";
+  div.style.backgroundColor="transparent";
+  return (div);
+}
+// ]]>
+</script>
+</body>
+</html>
