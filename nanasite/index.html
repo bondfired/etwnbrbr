@@ -1,28 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+<!--
+  THE <head> = the "behind the scenes" part of the page.
+  Nothing in here shows up on the page itself. It holds the tab title,
+  the little tab icon, links to style sheets, and all the CSS styling.
+-->
 <head>
+  <!-- lets the page show special characters like ♡ ► ❚❚ properly -->
   <meta charset="UTF-8">
+  <!-- makes the site fit phone screens. keep initial-scale=1 (0.27 made everything tiny!) -->
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- favicon = the tiny picture in the browser tab. swap the link to change it -->
   <link rel="icon" href="https://64.media.tumblr.com/75c2b5ab271fb6745d37689ee64f4683/tumblr_inline_p7ga3qpO4g1qid2nw_75sq.gifv">
+  <!-- the text in the browser tab -->
   <title>nanasite ~</title>
+  <!-- your separate style.css file (all the real styling is further down, inside <style>) -->
   <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  <!-- og:image = the preview picture when someone posts your link on discord/twitter etc -->
   <meta property="og:image" content="http://25.media.tumblr.com/tumblr_m3illaAsHw1rv68y7o1_400.gif">
+  <!--
+    7.css = a ready-made Windows 7 look for buttons, inputs and windows.
+    It is loaded BEFORE your own <style>, so your own rules win if they disagree.
+  -->
   <link rel="stylesheet" href="https://unpkg.com/7.css">
 
+  <!-- ALL YOUR CSS (styling) STARTS HERE and ends at </style> -->
   <style>
     
+    /* ==========================================================
+         CUSTOM SCROLLBAR
+         These "::-webkit-scrollbar" rules restyle the page's scrollbar
+         to look like an old Windows one. They only work in Chrome,
+         Edge, Opera and Safari (Firefox ignores them and that's fine).
+       ==========================================================
+       width of the whole scrollbar */
     ::-webkit-scrollbar {
       width: 16px;
     }
 
+    /* the little square where a vertical and horizontal scrollbar meet */
     ::-webkit-scrollbar-corner {
       background: #eee;
     }
 
+    /* the 'track' = the long groove the scrollbar slides in */
     ::-webkit-scrollbar-track:vertical {
       background: linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
     }
 
+    /* the 'thumb' = the part you grab and drag */
     ::-webkit-scrollbar-thumb {
       border: 1.5px solid #888;
       border-radius: 3px;
@@ -30,6 +56,7 @@
       background-color: #eee;
     }
 
+    /* extra decoration on the thumb: a tiny grip image + grey stripes */
     ::-webkit-scrollbar-thumb:vertical {
       background: url("https://dl.dropbox.com/s/9a29qbkza3gmgl7/scroll1.png"),
                   linear-gradient(90deg, #eee 45%, #ddd 0, #bbb);
@@ -38,15 +65,18 @@
       background-position: center;
     }
 
+    /* the arrow buttons at the top and bottom of the scrollbar: show them */
     ::-webkit-scrollbar-button:vertical:end:increment,
     ::-webkit-scrollbar-button:vertical:start:decrement {
       display: block;
     }
 
+    /* how tall each arrow button is */
     ::-webkit-scrollbar-button:vertical {
       height: 15px;
     }
 
+    /* the UP arrow button (top) */
     ::-webkit-scrollbar-button:vertical:start:decrement {
       background: url("https://dl.dropbox.com/s/n9ji42h9hdgdtpc/scroll3.png"),
                   linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
@@ -56,11 +86,13 @@
       border-radius: 0 3px 0 0;
     }
 
+    /* hide the extra arrow buttons Chrome would otherwise add */
     ::-webkit-scrollbar-button:vertical:start:increment,
     ::-webkit-scrollbar-button:vertical:end:decrement {
       display: none;
     }
 
+    /* the DOWN arrow button (bottom) */
     ::-webkit-scrollbar-button:vertical:end:increment {
       background: url("https://dl.dropbox.com/s/cdcco6pih7n1lae/scroll4.png"),
                   linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
@@ -70,6 +102,12 @@
       border-radius: 0 0 3px 0;
     }
 
+    /* ==========================================================
+         FONTS
+         @font-face loads a font file from a link so you can use it
+         with font-family: "name". The name in quotes is whatever
+         you want to call it, but you must use the EXACT same name later.
+       ========================================================== */
     /* Original fonts */
     @font-face {
       font-family: "MS San Serif";
@@ -86,16 +124,24 @@
       src: url("https://dl.dropbox.com/s/388cvx0do21kj3n/KiwiSoda.ttf");
     }
 
+    /* * means "every element". box-sizing: border-box makes widths include
+         padding + border, so a 200px box stays 200px even with padding. */
     * {
       box-sizing: border-box;
     }
 
+/* your custom font. The file has to actually exist on Neocities at
+     fonts/Angelic_peace.ttf (right now it doesn't, so the browser
+     falls back to the next font). Check the folder + file name! */
 @font-face {
     font-family: "Angelic peace";
     src: url("fonts/Angelic_peace.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
 }
+    /* ==========================================================
+         THE WHOLE PAGE (body)
+       ========================================================== */
     body {
       margin: 0;
       min-height: 100vh;
@@ -108,6 +154,13 @@
     }
 
    
+    /* ==========================================================
+         PAGE LAYOUT
+         .page-layout holds two columns side by side:
+           left  = .container   (welcome, about me, keypad)
+           right = .right-column (my little space, blinkies, links)
+         display: flex is what puts them next to each other.
+       ========================================================== */
     .page-layout {
       width: max-content;
       max-width: calc(100% - 30px);
@@ -118,6 +171,7 @@
     }
 
     
+    /* LEFT COLUMN: a 210px wide stack of boxes. 'gap' = space between the boxes */
     .container {
       width: 210px;
       display: flex;
@@ -126,6 +180,8 @@
       flex: 0 0 210px;
     }
 
+    /* ----- BOX 1: welcome / mood -----
+         linear-gradient = colour fades from blue at the top to white. */
     .one {
       position: relative;
       background: #99ddf2;
@@ -138,12 +194,16 @@
       font-size: 1.125em;
     }
 
+    /* the "Mood: Excited" text. position: absolute lets it sit at an exact
+         spot inside box 1 (top/left are measured from box 1's corner,
+         because box 1 has position: relative) */
     .oneone {
       position: absolute;
       top: 2.5em;
       left: 60px;
     }
 
+    /* ----- BOX 2: about me ----- */
     .two {
       background: white;
       border: 1px solid black;
@@ -153,6 +213,7 @@
       min-height: 310px;
     }
 
+    /* the area inside box 2 that holds the search bar + text box */
     .twotwo {
       
       width: 180px;
@@ -164,6 +225,8 @@
       box-shadow: 0 0 8px 8px white inset;
     }
 
+    /* the small scrolling white text box with your intro.
+         overflow-y: auto = adds a scrollbar when the text is too long */
     .hello {
       background: white;
       width: 155px;
@@ -181,11 +244,13 @@
       line-height: 1.375em;
     }
 
+    /* stops pictures inside the text box from being wider than the box */
     .hello img {
       max-width: 100%;
       height: auto;
     }
 
+    /* ----- BOX 3: the phone keypad ----- */
     .three {
       background: #fff;
       background: linear-gradient(180deg, rgba(235, 255, 255, 1) 0%, rgba(187, 242, 239, 1) 100%);
@@ -196,6 +261,7 @@
       min-height: 154px;
     }
 
+    /* the white inner panel holding the keys */
     .phone {
       position: relative;
       box-shadow:
@@ -211,6 +277,8 @@
       margin: 2px;
     }
 
+    /* <light> and <dark> are made-up tags used for the keypad keys.
+         Browsers allow made-up tags; they just style them like this. */
     light,
     dark {
       display: inline-block;
@@ -223,6 +291,7 @@
       font-size: 1.125em;
     }
 
+    /* grey keys (the numbers) */
     light {
       background: linear-gradient(to bottom, #f2f2f2, #dcdcdc);
       border: 1px solid #a9a9a9;
@@ -230,6 +299,7 @@
       color: black;
     }
 
+    /* black keys (* and #) */
     dark {
       background: black;
       border: 1px solid #808080;
@@ -237,6 +307,7 @@
       box-shadow: 0 0 8px 8px white inset;
     }
 
+    /* the little gif sitting next to the keypad */
     .icon {
       position: absolute;
       width: 110px;
@@ -248,6 +319,9 @@
     
   
 
+    /* ==========================================================
+         RIGHT COLUMN BOX: "My little space"
+       ========================================================== */
     .side-container {
       width: 100%;
       min-height: 310px;
@@ -259,6 +333,7 @@
       font-size: 1.05em;
     }
 
+    /* the white inner panel of 'My little space' */
     .side-container-inner {
       min-height: 270px;
       padding: 8px;
@@ -269,6 +344,8 @@
         inset -13px 0 6px -10px rgb(66 66 66 / 30%);
     }
 
+    /* @media = rules that only apply on small screens.
+         This one kicks in when the screen is 500px wide or less (phones). */
     @media (max-width: 500px) {
       .page-layout {
         width: 200px;
@@ -277,6 +354,8 @@
       }
     }
     
+      /* .player isn't used on the page right now (leftover from a music
+           player tutorial). Safe to keep or delete. */
       .player {
         flex: 0 0 430px;
         width: 430px;
@@ -305,17 +384,22 @@
   bottom:3px;
 }
  
+/* Windows-style button/input styling (copied from a tutorial, squished onto
+     one line). It sets the "Myriad Pro" font + sizes for buttons, inputs,
+     headings etc. Tip: don't edit inside this line, it's easy to break. */
 button,input,label,option,select,table,textarea,ul.tree-view{-webkit-font-smoothing:none;font-family:"Myriad Pro";font-size:11px}h1{font-size:5rem}h2{font-size:2.5rem}h3{font-size:2rem}h4{font-size:1.5rem}u{border-bottom:.5px solid #222;text-decoration:none}button,input[type=reset],input[type=submit]{border:none;border-radius:0;box-sizing:border-box;color:transparent;min-height:23px;min-width:75px;padding:0 12px;text-shadow:0 0 #222}.vertical-bar,button,input[type=reset],input[type=submit].vertical-bar{height:20px;width:4px}button:not(:disabled):active,input[type=reset]:not(:disabled):active,input[type=submit]:not(:disabled):active{opacity:0.5}@media (not(hover)){button:not(:disabled):hover,input[type=reset]:not(:disabled):hover,input[type=submit]:not(:disabled):hover{box-shadow:inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px grey}}button:focus,input[type=reset]:focus,input[type=submit]:focus{opacity:1}button::-moz-focus-inner,input[type=reset]::-moz-focus-inner,input[type=submit]::-moz-focus-inner{border:0}:disabled,:disabled+label,input[readonly],input[readonly]+label{color:grey}:disabled+label,button:disabled,input[type=reset]:disabled,input[type=submit]:disabled{text-shadow:1px 1px 0 #fff}
  
 
  
  
+/* on touch screens (no mouse hover), give buttons a pressed-in look */
 @media (not(hover)){
 	button:not(:disabled):hover {
     box-shadow:inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px grey}
 }
 
  
+/* Myriad Pro font from dropbox (dl=1 makes dropbox send the actual file) */
 @font-face {
   font-family: "Myriad Pro";
   src: url("https://dl.dropbox.com/scl/fi/z8hqw29h8a9i3a3cbbxkt/MYRIADPRO-REGULAR.OTF?rlkey=begwqxljs2gzyw26h00oeovzi&st=px0mbeax&dl=1") format("opentype");
@@ -329,6 +413,7 @@ button,input,label,option,select,table,textarea,ul.tree-view{-webkit-font-smooth
   font-size: 11px;
 }
  
+/* .window / .window-body = 7.css windows. not used on the page right now */
 .window {
   padding:10px;
   width:290px;
@@ -343,6 +428,7 @@ button,input,label,option,select,table,textarea,ul.tree-view{-webkit-font-smooth
  
  
  
+/* styling for slider inputs (like a music seek bar). not used right now */
 input[type=range] {
         -webkit-appearance: none;
         appearance:none;
@@ -361,11 +447,17 @@ input[type=range] {
     }
 
  
+    /* a helper: add class="flex" to anything to line its insides up in a row */
     .flex {display: flex;}
  
    
  
 
+/* ==========================================================
+     RIGHT COLUMN
+     Stacks "My little space", the blinkies box and the links box
+     on top of each other, 500px wide.
+   ========================================================== */
 .right-column {
     display: flex;
     flex-direction: column;
@@ -375,6 +467,7 @@ input[type=range] {
 }
 
 
+/* ----- links box ("My other links") outer frame ----- */
 .fourth-container {
     width: 500px;
     min-height: 180px;
@@ -390,6 +483,7 @@ input[type=range] {
     font-size: 1.05em;
 }
 
+/* the white inner panel of the links box */
 .fourth-container-inner {
     min-height: 145px;
     padding: 10px;
@@ -401,6 +495,7 @@ input[type=range] {
 }
 
 
+/* one ROW of link buttons (2 buttons side by side) */
 .page-navigation {
     display: flex;
     gap: 8px;
@@ -408,6 +503,7 @@ input[type=range] {
     margin: 10px 0;
 }
 
+/* each link button. 'transition' makes the hover change smooth instead of instant */
 .nav-button {
     flex: 1;
     display: flex;
@@ -437,17 +533,22 @@ input[type=range] {
     object-fit: contain;
 }
 
+/* the button's text, centred in the middle */
 .nav-text {
     flex: 1;
     text-align: center;
 }
 
+/* the little ↗ arrow on the right of each button */
 .nav-arrow {
     font-size: 11px;
     opacity: 0.6;
 }
 
 
+/* ==========================================================
+     BLINKIES BOX (scrolling blinkies + "Stick around" text)
+   ========================================================== */
 .blinkies-container {
     width: 500px;
     padding: 8px;
@@ -461,6 +562,7 @@ input[type=range] {
     box-shadow: inset 0 0 8px 8px white;
 }
 
+/* a title above the blinkies (not used right now) */
 .blinkies-title {
     text-align: center;
     margin-bottom: 7px;
@@ -468,6 +570,8 @@ input[type=range] {
     font-size: 14px;
 }
 
+/* the window the blinkies scroll through.
+     overflow: hidden = hides the blinkies that are outside the box */
 .blinkies-window {
     width: 100%;
     overflow: hidden;
@@ -476,6 +580,7 @@ input[type=range] {
     padding: 8px 0;
 }
 
+/* the long strip of blinkies that moves */
 .blinkies-track {
     display: flex;
     align-items: center;
@@ -495,6 +600,9 @@ input[type=range] {
     animation-play-state: paused;
 }
 
+/* @keyframes = an animation. This one slides the strip left by half
+     its length. Because every blinkie appears twice in the HTML, after half
+     the strip has passed it looks exactly like the start, so the loop is seamless. */
 @keyframes blinkie-scroll {
     from {
         transform: translateX(0);
@@ -506,6 +614,9 @@ input[type=range] {
  
  
  .nav-button:hover { background: #e2ffff; }
+    /* NOTE: the rules below repeat some of the ones above (copied in twice).
+         When the same rule appears twice, the LATER one wins, so these are
+         the ones actually being used (e.g. the 25s blinkie speed). */
     .nav-button img { width: 32px; height: 32px; object-fit: contain; flex-shrink: 0; }
     .nav-button span { overflow-wrap: anywhere; }
 
@@ -536,12 +647,15 @@ input[type=range] {
     .blinkies-window:hover .blinkies-track { animation-play-state: paused; }
     @keyframes blinkie-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
+    /* on screens 760px or narrower (phones, small tablets) the two columns
+         stack on top of each other instead of side by side */
     @media (max-width: 760px) {
       .page-layout { width: auto; max-width: 96%; flex-direction: column; align-items: center; }
       .right-column { width: min(500px, 100%); flex-basis: auto; }
       .side-container, .fourth-container, .blinkies-container { width: 100%; }
     }
     
+      /* another copy of the unused .player rule */
       .player {
         flex: 0 0 auto;
         width: 500px;
@@ -556,6 +670,9 @@ input[type=range] {
  
 
 
+/* ----- .new-box: a ready-made box style you can reuse -----
+     (only .new-box-inner and .new-box-title are used right now,
+     for the "Stick around" text) */
 .new-box {
   width: 500px;
   padding: 8px;
@@ -590,6 +707,7 @@ input[type=range] {
 /* ===== links box + music player (was a second page) ===== */
 
 
+/* (this second copy of the nav-button styles came from the links box code) */
 .page-navigation {
     display: flex;
     gap: 8px;
@@ -636,6 +754,11 @@ input[type=range] {
     opacity: 0.6;
 }
 
+/* ==========================================================
+     MUSIC PLAYER
+     position: fixed = stays in the same corner of the screen even
+     when you scroll. bottom/right = how far from the corner.
+   ========================================================== */
 #musicplayer {
     position: fixed;
     z-index: 99;
@@ -651,6 +774,7 @@ input[type=range] {
     align-self: center;
 }
 
+/* the round white circle with the little music gif */
 .roundthing {
     width: 31px;
     height: 31px;
@@ -668,6 +792,8 @@ input[type=range] {
     object-fit: contain;
 }
 
+/* the thin line between the circle and the play bar.
+     width: 0 = hidden until you hover (see #musicplayer:hover .midline) */
 .midline {
     width: 0;
     height: 3px;
@@ -682,6 +808,8 @@ input[type=range] {
     transition-delay: 0s;
 }
 
+/* the grey bar with play/pause + song name.
+     opacity: 0 = invisible until you hover over the player */
 .play {
     display: flex;
     align-items: center;
@@ -702,6 +830,7 @@ input[type=range] {
     transition-delay: .6s;
 }
 
+/* the area holding the ► and ❚❚ buttons */
 .music-controls {
     display: flex;
     align-items: center;
@@ -713,6 +842,8 @@ input[type=range] {
     user-select: none;
 }
 
+/* both buttons are hidden by default... (display: none)
+     ...and only the one with class "active" shows (the script switches it) */
 .playy,
 .pausee {
     display: none;
@@ -723,6 +854,7 @@ input[type=range] {
     display: block;
 }
 
+/* the song name text */
 .playtext {
     margin-left: 8px;
     font-family: "Courier New", monospace;
@@ -731,6 +863,7 @@ input[type=range] {
 }
 
 
+/* on phones (no hover), always show the whole player */
 @media (hover: none) {
     .midline {
         width: 20px;
@@ -741,6 +874,7 @@ input[type=range] {
     }
 }
 
+/* (another copy of the links box styles, from the links box code) */
 .fourth-container {
     width: 500px;
     min-height: 180px;
@@ -766,6 +900,8 @@ input[type=range] {
         inset -13px 0 6px -10px rgb(66 66 66 / 30%);
 }
 
+/* .nav-box styles: a second links-box design, not used on the
+     page right now. Keep it if you want to try it later! */
 .nav-box {
   width: 500px;
   padding: 8px;
@@ -822,17 +958,25 @@ input[type=range] {
   transform: translateY(-2px);
 }
 
+  /* ========== END OF CSS ========== */
   </style>
 </head>
 
+<!--
+  THE <body> = everything people actually SEE on the page.
+  Order here = order on the page (top to bottom, left to right).
+-->
 <body>
 
+  <!-- page-layout: holds the LEFT column and the RIGHT column side by side -->
   <div class="page-layout">
 
  
+    <!-- ================= LEFT COLUMN ================= -->
     <main class="container">
 
   
+      <!-- BOX 1: welcome + mood. change "Mood: Excited" to whatever you're feeling! -->
       <section class="one">
         <img src="https://1.bp.blogspot.com/-BuXHUMKtabk/UNnXtIDe7cI/AAAAAAAACZk/w5--gbBfbcw/s1600/bd59b50d.gif" style="width: 19px;" alt="">
         WELCOMEEE
@@ -849,10 +993,12 @@ input[type=range] {
       </section>
 
       
+      <!-- BOX 2: about me (search bar + scrolling intro text) -->
       <section class="two">
         <div class="twotwo">
           <input id="search" type="text" placeholder="Search" style="width: 160px; font-family: MS San Serif;">
 
+          <!-- the scrolling intro text. <br> = new line, <b> = bold -->
           <div class="hello">
             <img src="https://64.media.tumblr.com/35f96525c83015a77239562cc2a20327/e7a46821cfe7af87-9c/s250x400/9ed040cd1eb7d5f29375467dfeff745aaa2fa878.png" alt="">
             <br>
@@ -872,6 +1018,10 @@ input[type=range] {
       </section>
 
       
+      <!--
+        BOX 3: the phone keypad.
+        (it's decoration right now, the keys don't do anything when clicked)
+      -->
       <section class="three">
         <div class="phone">
           <light>1</light> <light>2</light> <light>3</light><br>
@@ -879,6 +1029,7 @@ input[type=range] {
           <light>7</light> <light>8</light> <light>9</light><br>
           <dark>*</dark> <light>0</light> <dark>#</dark>
 
+          <!-- the little gif next to the keypad -->
           <div class="icon">
             <img src="https://64.media.tumblr.com/a3882c621de2399c3c5816d2e207c639/409b6dffbd508112-6f/s100x200/69c6484538067f8d7fc6ae24fd28e1277508ef79.gifv" alt="">
             
@@ -889,8 +1040,10 @@ input[type=range] {
     </main>
 
     
+    <!-- ================= RIGHT COLUMN ================= -->
     <div class="right-column">
 
+    <!-- "My little space" box: your intro / what the site is about -->
     <aside class="side-container">
       <img src="https://64.media.tumblr.com/e1230e442725c65f14f61c1c74b99037/4635d949413ff879-88/s75x75_c1/2a3826ba547d2dd436f5b998761475e295eee7a0.gifv" style="width: 19px;">
       <b><i> My little space</i></b>
@@ -902,6 +1055,12 @@ input[type=range] {
       </div>
     </aside>
 
+  <!--
+    BLINKIES BOX.
+    To add a blinkie: copy one <img ...> line and change the link.
+    Add it in BOTH lists (the normal one and the aria-hidden copy)
+    so the scrolling loop stays seamless.
+  -->
   <section class="blinkies-container">
         
         <div class="blinkies-window">
@@ -931,6 +1090,7 @@ input[type=range] {
         </div>
         
         
+  <!-- "Stick around" text, inside the blinkies box -->
   <div class="new-box-inner">
     <h3 class="new-box-title"> Stick around <img src= "https://64.media.tumblr.com/tumblr_m7ehsqEsOr1qdlkyg.gif"> </h3>
 
@@ -949,6 +1109,11 @@ input[type=range] {
 
       </section>
 
+<!--
+  LINKS BOX ("My other links").
+  each <a href="..."> is one button. change the href to change where it goes,
+  and the img src to change its little icon.
+-->
 <section class="fourth-container">
 
     <img src="https://64.media.tumblr.com/ebe3723243b8a36234254ef2d6427df2/4635d949413ff879-eb/s75x75_c1/575a6e2ee3a801003f448b5b9dba0b3af0eb4541.gifv"
@@ -1000,6 +1165,11 @@ input[type=range] {
     </div><!-- /right-column -->
   </div><!-- /page-layout -->
 
+<!--
+  MUSIC PLAYER (the little circle in the bottom-right corner).
+  To change the song: upload an mp3 (e.g. to catbox.moe) and paste
+  its link into <source src="...">, then change the song name in .playtext.
+-->
 <div id="musicplayer">
 
     <div class="roundthing">
@@ -1034,17 +1204,24 @@ input[type=range] {
 
 </div>
 
+<!-- MUSIC PLAYER SCRIPT: makes the ► and ❚❚ buttons work -->
 <script>
+// find the <audio> element and the two buttons by their id="..."
 const music = document.getElementById("tune");
 
 const playButton = document.getElementById("playButton");
 const pauseButton = document.getElementById("pauseButton");
 
+// shows ► when paused and ❚❚ when playing,
+// by adding/removing the "active" class (CSS only shows the active one)
 function updateButtons(isPlaying) {
     playButton.classList.toggle("active", !isPlaying);
     pauseButton.classList.toggle("active", isPlaying);
 }
 
+// when ► is clicked: start the song.
+// 'await' waits for the browser to say ok; browsers block audio
+// until the visitor clicks something, which is why there's no autoplay
 playButton.addEventListener("click", async function () {
     try {
         await music.play();
@@ -1054,11 +1231,14 @@ playButton.addEventListener("click", async function () {
     }
 });
 
+// when ❚❚ is clicked: pause the song
 pauseButton.addEventListener("click", function () {
     music.pause();
     updateButtons(false);
 });
 
+// keep the buttons correct no matter how the song stops or starts
+// (song finished, paused, or played)
 music.addEventListener("ended", function () {
     updateButtons(false);
 });
@@ -1073,14 +1253,26 @@ music.addEventListener("play", function () {
 </script>
 
 
+  <!--
+    CURSOR TRAIL SCRIPT: the little ♫ notes that float up from your mouse.
+    (Originally the "Love Heart Cursor" by mf2fm.com, tidied up.)
+  -->
   <script>
+    // ===== SETTINGS: safe to change these! =====
+    // how many notes can be on screen at once
     var hearts = 20;
+    // the colours the notes can be (any CSS colours)
     var colours = ["#ffb6c1", "#ffc0cb", "#ffffff"];
+    // smallest note size in pixels
     var minisize = 10;
+    // biggest note size in pixels
     var maxisize = 22;
+    // "over" = notes float on top of everything, "under" = behind your boxes
     var over_or_under = "over";
 
     
+    // ===== everything below makes it work. you don't need to edit it =====
+    // x, y = where the mouse is now. ox, oy = where it was last time
     var x = ox = 400;
     var y = oy = 300;
     var swide = 800;
@@ -1092,6 +1284,7 @@ music.addEventListener("play", function () {
     var herzs = [];
     var kiss = false;
 
+    // runs a function once the page has finished loading (without breaking other scripts)
     function addRVLoadEvent(funky) {
       var oldonload = window.onload;
       if (typeof oldonload !== "function") {
@@ -1106,6 +1299,7 @@ music.addEventListener("play", function () {
 
     addRVLoadEvent(mwah);
 
+    // mwah(): creates all the note elements once, hidden, ready to be used
     function mwah() {
       if (!document.getElementById) return;
 
@@ -1128,6 +1322,9 @@ music.addEventListener("play", function () {
       herzle();
     }
 
+    // herzle(): runs every 40ms (25 times a second).
+    // If the mouse moved, it picks a free note and puts it at the mouse.
+    // Then it moves every visible note a little.
     function herzle() {
       var c;
       if (Math.abs(x - ox) > 1 || Math.abs(y - oy) > 1) {
@@ -1154,6 +1351,7 @@ music.addEventListener("play", function () {
       setTimeout(herzle, 40);
     }
 
+    // holding the mouse button down keeps making notes even without moving
     document.onmousedown = pucker;
     document.onmouseup = function() { clearTimeout(kiss); };
 
@@ -1163,6 +1361,9 @@ music.addEventListener("play", function () {
       kiss = setTimeout(pucker, 100);
     }
 
+    // blow_me_a_kiss(i): moves note number i up a bit (and a bit sideways).
+    // If it went off the screen, hide it so it can be reused.
+    // Sometimes it randomly "pops" (break_my_heart).
     function blow_me_a_kiss(i) {
       herzy[i] -= herzs[i] / minisize + i % 2;
       herzx[i] += (i % 5 - 2) / 5;
@@ -1183,6 +1384,7 @@ music.addEventListener("play", function () {
       }
     }
 
+    // break_my_heart(i): turns note i into a bold "?" that grows, then disappears
     function break_my_heart(i) {
       var t;
       herz[i].firstChild.nodeValue = String.fromCharCode(63);
@@ -1195,6 +1397,7 @@ music.addEventListener("play", function () {
       setTimeout('herz[' + i + '].style.visibility="hidden"', 60 * (t - herzs[i]));
     }
 
+    // every time the mouse moves, remember where it is
     document.onmousemove = mouse;
 
     function mouse(e) {
@@ -1209,6 +1412,7 @@ music.addEventListener("play", function () {
       }
     }
 
+    // keep track of the window size and scroll position so notes know where the screen edges are
     window.onresize = set_width;
     window.onscroll = set_scroll;
 
@@ -1222,6 +1426,7 @@ music.addEventListener("play", function () {
       sleft = window.pageXOffset || document.documentElement.scrollLeft || document.body.scrollLeft || 0;
     }
 
+    // createDiv(): makes an empty floating box (each note lives in one)
     function createDiv(height, width) {
       var div = document.createElement("div");
       div.style.position = "absolute";
