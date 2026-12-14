@@ -1,540 +1,1235 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>nanasite ~</title>
-<link rel="icon" href="https://64.media.tumblr.com/75c2b5ab271fb6745d37689ee64f4683/tumblr_inline_p7ga3qpO4g1qid2nw_75sq.gifv">
-<meta property="og:image" content="http://25.media.tumblr.com/tumblr_m3illaAsHw1rv68y7o1_400.gif">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="https://64.media.tumblr.com/75c2b5ab271fb6745d37689ee64f4683/tumblr_inline_p7ga3qpO4g1qid2nw_75sq.gifv">
+  <title>nanasite ~</title>
+  <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+  <meta property="og:image" content="http://25.media.tumblr.com/tumblr_m3illaAsHw1rv68y7o1_400.gif">
+  <link rel="stylesheet" href="https://unpkg.com/7.css">
 
-<!-- 7.css first, so YOUR styles below win when they disagree -->
-<link rel="stylesheet" href="https://unpkg.com/7.css">
+  <style>
+    
+    ::-webkit-scrollbar {
+      width: 16px;
+    }
 
-<style>
-/* ---------- custom scrollbar (yours, unchanged) ---------- */
-::-webkit-scrollbar{width:16px}
-::-webkit-scrollbar-corner{background:#eee}
-::-webkit-scrollbar-track:vertical{background:linear-gradient(90deg,#e5e5e5,#f0f0f0 20%)}
-::-webkit-scrollbar-thumb{
-  border:1.5px solid #888;border-radius:3px;
-  box-shadow:inset 0 -1px 1px #fff,inset 0 1px 1px #fff;
-  background-color:#eee;
+    ::-webkit-scrollbar-corner {
+      background: #eee;
+    }
+
+    ::-webkit-scrollbar-track:vertical {
+      background: linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      border: 1.5px solid #888;
+      border-radius: 3px;
+      box-shadow: inset 0 -1px 1px #fff, inset 0 1px 1px #fff;
+      background-color: #eee;
+    }
+
+    ::-webkit-scrollbar-thumb:vertical {
+      background: url("https://dl.dropbox.com/s/9a29qbkza3gmgl7/scroll1.png"),
+                  linear-gradient(90deg, #eee 45%, #ddd 0, #bbb);
+      background-repeat: no-repeat;
+      background-size: 65% auto, cover;
+      background-position: center;
+    }
+
+    ::-webkit-scrollbar-button:vertical:end:increment,
+    ::-webkit-scrollbar-button:vertical:start:decrement {
+      display: block;
+    }
+
+    ::-webkit-scrollbar-button:vertical {
+      height: 15px;
+    }
+
+    ::-webkit-scrollbar-button:vertical:start:decrement {
+      background: url("https://dl.dropbox.com/s/n9ji42h9hdgdtpc/scroll3.png"),
+                  linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% auto, cover;
+      border-radius: 0 3px 0 0;
+    }
+
+    ::-webkit-scrollbar-button:vertical:start:increment,
+    ::-webkit-scrollbar-button:vertical:end:decrement {
+      display: none;
+    }
+
+    ::-webkit-scrollbar-button:vertical:end:increment {
+      background: url("https://dl.dropbox.com/s/cdcco6pih7n1lae/scroll4.png"),
+                  linear-gradient(90deg, #e5e5e5, #f0f0f0 20%);
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% auto, cover;
+      border-radius: 0 0 3px 0;
+    }
+
+    /* Original fonts */
+    @font-face {
+      font-family: "MS San Serif";
+      src: url("https://cdn.glitch.me/9bbfdfb3-4bfa-4c39-8743-5621c8b9df21/MS%20Sans%20Serif.ttf");
+    }
+
+    @font-face {
+      font-family: "DigiBop";
+      src: url("https://dl.dropbox.com/s/8maabpvuycdrlai/DigiBop-Regular.ttf");
+    }
+
+    @font-face {
+      font-family: "kiwi";
+      src: url("https://dl.dropbox.com/s/388cvx0do21kj3n/KiwiSoda.ttf");
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+@font-face {
+    font-family: "Angelic peace";
+    src: url("fonts/Angelic_peace.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
 }
-::-webkit-scrollbar-thumb:vertical{
-  background:url("https://dl.dropbox.com/s/9a29qbkza3gmgl7/scroll1.png"),linear-gradient(90deg,#eee 45%,#ddd 0,#bbb);
-  background-repeat:no-repeat;background-size:65% auto,cover;background-position:center;
+    body {
+      margin: 0;
+      min-height: 100vh;
+      overflow: auto;
+      font-family: "Angelic peace", "MS San Serif", serif;
+      background-image: url("https://resourcesformyneocities.carrd.co/assets/images/image01.jpg?v=4ae4f565");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+    }
+
+   
+    .page-layout {
+      width: max-content;
+      max-width: calc(100% - 30px);
+      margin: 45px auto 30px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    
+    .container {
+      width: 210px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 0 0 210px;
+    }
+
+    .one {
+      position: relative;
+      background: #99ddf2;
+      background: linear-gradient(180deg, rgba(153, 221, 242, 1) 0%, rgba(255, 255, 255, 1) 40%);
+      border: 1px solid black;
+      border-radius: 5px;
+      width: 202px;
+      min-height: 107px;
+      padding: 5px;
+      font-size: 1.125em;
+    }
+
+    .oneone {
+      position: absolute;
+      top: 2.5em;
+      left: 60px;
+    }
+
+    .two {
+      background: white;
+      border: 1px solid black;
+      border-radius: 5px;
+      padding: 5px;
+      width: 202px;
+      min-height: 310px;
+    }
+
+    .twotwo {
+      
+      width: 180px;
+      min-height: 288px;
+      border-radius: 5px;
+      padding: 15px;
+      margin: 1px;
+      margin-bottom: 2.75px;
+      box-shadow: 0 0 8px 8px white inset;
+    }
+
+    .hello {
+      background: white;
+      width: 155px;
+      height: 220px;
+      padding: 5px;
+      margin: 5px 0 5px 1px;
+      border: 2px inset #adddf7;
+      box-shadow:
+        inset 13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset -13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset 0 13px 6px -10px #f0f0f0,
+        inset 0 0 0 -10px rgb(66 66 66 / 30%);
+      overflow-y: auto;
+      font-size: 1.125em;
+      line-height: 1.375em;
+    }
+
+    .hello img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .three {
+      background: #fff;
+      background: linear-gradient(180deg, rgba(235, 255, 255, 1) 0%, rgba(187, 242, 239, 1) 100%);
+      border: 1px solid black;
+      border-radius: 5px;
+      padding: 5px;
+      width: 202px;
+      min-height: 154px;
+    }
+
+    .phone {
+      position: relative;
+      box-shadow:
+        inset 13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset -13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset 0 13px 6px -10px #f0f0f0,
+        inset 0 0 0 -10px rgb(66 66 66 / 30%);
+      background: white;
+      border: 1px solid black;
+      width: 180px;
+      min-height: 137px;
+      padding: 5px;
+      margin: 2px;
+    }
+
+    light,
+    dark {
+      display: inline-block;
+      width: 34px;
+      height: 29px;
+      padding: 5px 0 0 12px;
+      margin-top: 2px;
+      border-radius: 2px;
+      font-family: "MS San Serif", sans-serif;
+      font-size: 1.125em;
+    }
+
+    light {
+      background: linear-gradient(to bottom, #f2f2f2, #dcdcdc);
+      border: 1px solid #a9a9a9;
+      box-shadow: inset 0 1px #fff, inset 0 -1px #ccc;
+      color: black;
+    }
+
+    dark {
+      background: black;
+      border: 1px solid #808080;
+      color: white;
+      box-shadow: 0 0 8px 8px white inset;
+    }
+
+    .icon {
+      position: absolute;
+      width: 110px;
+      left: 115px;
+      top: 10px;
+      pointer-events: none;
+    }
+
+    
+  
+
+    .side-container {
+      width: 100%;
+      min-height: 310px;
+      padding: 8px;
+      background: linear-gradient(180deg, rgba(235, 255, 255, 1) 0%, rgba(187, 242, 239, 1) 100%);
+      border: 1px solid black;
+      border-radius: 5px;
+      box-shadow: inset 0 0 8px 8px white;
+      font-size: 1.05em;
+    }
+
+    .side-container-inner {
+      min-height: 270px;
+      padding: 8px;
+      background: white;
+      border: 2px inset #adddf7;
+      box-shadow:
+        inset 13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset -13px 0 6px -10px rgb(66 66 66 / 30%);
+    }
+
+    @media (max-width: 500px) {
+      .page-layout {
+        width: 200px;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    
+      .player {
+        flex: 0 0 430px;
+        width: 430px;
+        align-self: flex-start;
+        border: #CECECE solid 2px;
+        border-radius: 28px;
+        margin: 0;
+        background: linear-gradient(0deg, rgba(205,205,205,1) 0%, rgba(230,230,230,1) 30%, rgba(255,255,255,1) 100%);
+        padding: 5px;
+        overflow: hidden;
+      }
+ 
+
+.seek_slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 8px;
+  height: 8px;
+  background: white;
+  cursor: pointer;
+  border-radius: 50%;
+  border:1px solid #cecece;
+  padding-top:3px;
+  position:relative;
+  bottom:3px;
 }
-::-webkit-scrollbar-button:vertical{height:15px}
-::-webkit-scrollbar-button:vertical:end:increment,
-::-webkit-scrollbar-button:vertical:start:decrement{display:block}
-::-webkit-scrollbar-button:vertical:start:increment,
-::-webkit-scrollbar-button:vertical:end:decrement{display:none}
-::-webkit-scrollbar-button:vertical:start:decrement{
-  background:url("https://dl.dropbox.com/s/n9ji42h9hdgdtpc/scroll3.png"),linear-gradient(90deg,#e5e5e5,#f0f0f0 20%);
-  background-repeat:no-repeat;background-position:center;background-size:100% auto,cover;
-  border-radius:0 3px 0 0;
-}
-::-webkit-scrollbar-button:vertical:end:increment{
-  background:url("https://dl.dropbox.com/s/cdcco6pih7n1lae/scroll4.png"),linear-gradient(90deg,#e5e5e5,#f0f0f0 20%);
-  background-repeat:no-repeat;background-position:center;background-size:100% auto,cover;
-  border-radius:0 0 3px 0;
+ 
+button,input,label,option,select,table,textarea,ul.tree-view{-webkit-font-smoothing:none;font-family:"Myriad Pro";font-size:11px}h1{font-size:5rem}h2{font-size:2.5rem}h3{font-size:2rem}h4{font-size:1.5rem}u{border-bottom:.5px solid #222;text-decoration:none}button,input[type=reset],input[type=submit]{border:none;border-radius:0;box-sizing:border-box;color:transparent;min-height:23px;min-width:75px;padding:0 12px;text-shadow:0 0 #222}.vertical-bar,button,input[type=reset],input[type=submit].vertical-bar{height:20px;width:4px}button:not(:disabled):active,input[type=reset]:not(:disabled):active,input[type=submit]:not(:disabled):active{opacity:0.5}@media (not(hover)){button:not(:disabled):hover,input[type=reset]:not(:disabled):hover,input[type=submit]:not(:disabled):hover{box-shadow:inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px grey}}button:focus,input[type=reset]:focus,input[type=submit]:focus{opacity:1}button::-moz-focus-inner,input[type=reset]::-moz-focus-inner,input[type=submit]::-moz-focus-inner{border:0}:disabled,:disabled+label,input[readonly],input[readonly]+label{color:grey}:disabled+label,button:disabled,input[type=reset]:disabled,input[type=submit]:disabled{text-shadow:1px 1px 0 #fff}
+ 
+
+ 
+ 
+@media (not(hover)){
+	button:not(:disabled):hover {
+    box-shadow:inset -1px -1px #fff,inset 1px 1px #0a0a0a,inset -2px -2px #dfdfdf,inset 2px 2px grey}
 }
 
-/* ---------- fonts ---------- */
-@font-face{
-  font-family:"MS San Serif";
-  src:url(https://cdn.glitch.me/9bbfdfb3-4bfa-4c39-8743-5621c8b9df21/MS%20Sans%20Serif.ttf);
+ 
+@font-face {
+  font-family: "Myriad Pro";
+  src: url("https://dl.dropbox.com/scl/fi/z8hqw29h8a9i3a3cbbxkt/MYRIADPRO-REGULAR.OTF?rlkey=begwqxljs2gzyw26h00oeovzi&st=px0mbeax&dl=1") format("opentype");
 }
-
-/* ---------- page ---------- */
-body{
-  margin:0;
-  min-height:100vh;
-  /* fallbacks in case the font link ever dies */
-  font-family:"MS San Serif",Tahoma,Verdana,sans-serif;
-  font-size:14px;
-  background:#ffd6e7 url('https://resourcesformyneocities.carrd.co/assets/images/image01.jpg?v=4ae4f565') center/cover fixed;
+ 
+ 
+ 
+.window, .title-bar {
+  font-family: "Myriad Pro";
+  -webkit-font-smoothing: none;
+  font-size: 11px;
 }
-
-/* sidebar + main window side by side, centered on the screen */
-.container{
-  display:flex;
-  gap:15px;
-  align-items:flex-start;
-  justify-content:center;
-  padding:45px 15px;
-}
-.sidebar{width:202px;flex-shrink:0}
-
-/* ---------- box 1: welcome ---------- */
-.one{
-  background:linear-gradient(180deg,rgb(153,221,242) 0%,#fff 40%);
-  border:1px solid black;border-radius:5px;
-  padding:5px;
-  font-size:1.125em;
-}
-.mood{display:flex;align-items:center;gap:8px;margin-top:8px}
-.mood img.pfp{width:50px}
-
-/* ---------- box 2: about ---------- */
-.two{
-  margin-top:10px;
-  background:white;
-  border:1px solid black;border-radius:5px;
-  padding:5px;
-}
-.twotwo{
-  background:#01f1f1;
-  border-radius:5px;
+ 
+.window {
   padding:10px;
-  box-shadow:0 0 8px 8px white inset;
+  width:290px;
 }
-#search{width:100%;font-family:inherit}
-.hello{
-  background:white;
-  height:195px;
-  padding:5px;
-  margin-top:5px;
-  border:2px inset #adddf7;
-  box-shadow:inset 13px 0 6px -10px rgb(66 66 66/30%),inset -13px 0 6px -10px rgb(66 66 66/30%),inset 0 13px 6px -10px #f0f0f0;
-  overflow-y:auto;
-  font-size:1.125em;
-  line-height:1.375em;
+ 
+ 
+.window-body { 
+  display:block;
+  margin:auto; 
+  border-radius:0em;
 }
-.two > img{width:100%;display:block;margin-top:5px}
+ 
+ 
+ 
+input[type=range] {
+        -webkit-appearance: none;
+        appearance:none;
+        width: 100%;
+    }
+ 
+    input[type=range]:focus {
+        outline: none;
+    }
+ 
 
-/* ---------- box 3: phone keypad ---------- */
-.three{
-  margin-top:10px;
-  background:linear-gradient(180deg,rgb(235,255,255) 0%,rgb(187,242,239) 100%);
-  border:1px solid black;border-radius:5px;
-  padding:5px;
-}
-.phone{
-  background:white;
-  border:1px solid black;
-  padding:6px;
-  box-shadow:inset 13px 0 6px -10px rgb(66 66 66/30%),inset -13px 0 6px -10px rgb(66 66 66/30%),inset 0 13px 6px -10px #f0f0f0;
-}
-.screen{
-  height:22px;
-  margin-bottom:6px;
-  padding:2px 6px;
-  background:#d9f7c8;
-  border:1px inset #888;
-  font-family:"Courier New",monospace;
-  letter-spacing:3px;
-  overflow:hidden;
-}
-.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
-.keys button{
-  /* reset 7.css button styles so the keys keep your look */
-  min-width:0;min-height:0;
-  height:26px;
-  padding:0;
-  font-family:inherit;font-size:1.125em;
-  border-radius:2px;
-  cursor:pointer;
-}
-.light{
-  background:linear-gradient(to bottom,#f2f2f2,#dcdcdc);
-  border:1px solid #a9a9a9;
-  box-shadow:inset 0 1px #fff,inset 0 -1px #ccc;
-  color:black;
-}
-.dark{
-  background:black;
-  border:1px solid #808080;
-  color:white;
-}
-.keys button:active{transform:translateY(1px)}
+    input[type=range]::-webkit-slider-runnable-track {
+        width: 100%;
+        height: 2px;
+        cursor: pointer;
+    }
 
-/* ---------- main window (the big empty space is now this) ---------- */
-main{
-  width:480px;
-  max-width:100%;
-}
-main .window-body{
-  height:520px;
-  display:flex;
-  flex-direction:column;
-}
-main [role=tabpanel]{
-  flex:1;
-  overflow-y:auto;
-  font-family:"MS San Serif",Tahoma,Verdana,sans-serif;
-  font-size:14px;
-  line-height:1.4em;
-}
-main h2{font-size:1.2em;margin:0 0 6px;color:#0078c8}
+ 
+    .flex {display: flex;}
+ 
+   
+ 
 
-.guest{color:#0078c8}
-.name{color:#ed7014;font-weight:bold}
-
-.updates{list-style:none;margin:0;padding:0}
-.updates li{padding:4px 0;border-bottom:1px dotted #adddf7}
-.updates time{color:#ed7014}
-
-mark{background:#ffe066}
-
-/* ---------- phones / small screens: stack everything ---------- */
-@media (max-width:720px){
-  .container{flex-direction:column;align-items:center;padding-top:15px}
-  .sidebar{width:100%;max-width:320px}
-  main{width:100%;max-width:480px}
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 0 0 500px;
+    width: 500px;
 }
-</style>
+
+
+.fourth-container {
+    width: 500px;
+    min-height: 180px;
+    padding: 8px;
+    background: linear-gradient(
+        180deg,
+        rgba(235, 255, 255, 1) 0%,
+        rgba(187, 242, 239, 1) 100%
+    );
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: inset 0 0 8px 8px white;
+    font-size: 1.05em;
+}
+
+.fourth-container-inner {
+    min-height: 145px;
+    padding: 10px;
+    background: white;
+    border: 2px inset #adddf7;
+    box-shadow:
+        inset 13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset -13px 0 6px -10px rgb(66 66 66 / 30%);
+}
+
+
+.page-navigation {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.nav-button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    padding: 10px 12px;
+    background: #f8f3f0;
+    border: 1px solid #d8c8c2;
+    border-radius: 5px;
+    color: #79635e;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+    transition: all 0.25s ease;
+}
+
+.nav-button:hover {
+    background: #e9dcd6;
+    border-color: #b99e95;
+    transform: translateY(-2px);
+}
+
+.nav-button img {
+    width: 19px;
+    height: 19px;
+    object-fit: contain;
+}
+
+.nav-text {
+    flex: 1;
+    text-align: center;
+}
+
+.nav-arrow {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+
+.blinkies-container {
+    width: 500px;
+    padding: 8px;
+    background: linear-gradient(
+        180deg,
+        rgba(235, 255, 255, 1) 0%,
+        rgba(187, 242, 239, 1) 100%
+    );
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: inset 0 0 8px 8px white;
+}
+
+.blinkies-title {
+    text-align: center;
+    margin-bottom: 7px;
+    color: #567f88;
+    font-size: 14px;
+}
+
+.blinkies-window {
+    width: 100%;
+    overflow: hidden;
+    background: white;
+    border: 2px inset #adddf7;
+    padding: 8px 0;
+}
+
+.blinkies-track {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    width: max-content;
+    animation: blinkie-scroll -2s linear infinite;
+}
+
+.blinkies-track img {
+    width: 150px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.blinkies-window:hover .blinkies-track {
+    animation-play-state: paused;
+}
+
+@keyframes blinkie-scroll {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+ 
+ 
+ .nav-button:hover { background: #e2ffff; }
+    .nav-button img { width: 32px; height: 32px; object-fit: contain; flex-shrink: 0; }
+    .nav-button span { overflow-wrap: anywhere; }
+
+    .blinkies-window {
+      width: 100%;
+      overflow: hidden;
+      padding: 8px 0;
+      background: white;
+      border: 2px inset #adddf7;
+    }
+
+    .blinkies-track {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: max-content;
+      animation: blinkie-scroll 25s linear infinite;
+    }
+
+    .blinkies-track img {
+      display: block;
+      width: 150px;
+      height: 20px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .blinkies-window:hover .blinkies-track { animation-play-state: paused; }
+    @keyframes blinkie-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+    @media (max-width: 760px) {
+      .page-layout { width: auto; max-width: 96%; flex-direction: column; align-items: center; }
+      .right-column { width: min(500px, 100%); flex-basis: auto; }
+      .side-container, .fourth-container, .blinkies-container { width: 100%; }
+    }
+    
+      .player {
+        flex: 0 0 auto;
+        width: 500px;
+        align-self: flex-start;
+        border: #CECECE solid 2px;
+        border-radius: 28px;
+        margin: 0;
+        background: linear-gradient(0deg, rgba(205,205,205,1) 0%, rgba(230,230,230,1) 30%, rgba(255,255,255,1) 100%);
+        padding: 5px;
+        overflow: hidden;
+      }
+ 
+
+
+.new-box {
+  width: 500px;
+  padding: 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(235,255,255,1) 0%,
+    rgba(187,242,239,1) 100%
+  );
+  border: 1px solid black;
+  border-radius: 5px;
+  box-shadow: inset 0 0 8px 8px white;
+}
+
+.new-box-inner {
+  min-height: 120px;
+  padding: 10px;
+  background: white;
+  border: 2px inset #adddf7;
+  color: #567f88;
+  font-family: "MS San Serif", sans-serif;
+  font-size: 12px;
+}
+
+.new-box-title {
+  margin: 0 0 8px;
+  padding-bottom: 5px;
+  border-bottom: 1px dotted #adddf7;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== links box + music player (was a second page) ===== */
+
+
+.page-navigation {
+    display: flex;
+    gap: 8px;
+    width: 100%;
+    margin: 10px 0;
+}
+
+.nav-button {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 12px;
+
+    background: #f8f3f0;
+    border: 1px solid #d8c8c2;
+    border-radius: 5px;
+
+    color: #79635e;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 12px;
+
+    transition: all 0.25s ease;
+}
+
+.nav-button:hover {
+    background: #e9dcd6;
+    border-color: #b99e95;
+    transform: translateY(-2px);
+}
+
+.nav-icon {
+    font-size: 15px;
+}
+
+.nav-text {
+    flex: 1;
+    text-align: center;
+}
+
+.nav-arrow {
+    font-size: 11px;
+    opacity: 0.6;
+}
+
+#musicplayer {
+    position: fixed;
+    z-index: 99;
+    bottom: 15px;
+    right: 40px; /* was left: 40px, which covered the keypad */
+    display: flex;
+    align-items: center;
+    transition: all .7s ease;
+}
+
+#musicplayer > *,
+.play > * {
+    align-self: center;
+}
+
+.roundthing {
+    width: 31px;
+    height: 31px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.roundthing img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+.midline {
+    width: 0;
+    height: 3px;
+    flex-shrink: 0;
+    background: #FFFFFF;
+    transition: width .4s ease;
+    transition-delay: .9s;
+}
+
+#musicplayer:hover .midline {
+    width: 20px;
+    transition-delay: 0s;
+}
+
+.play {
+    display: flex;
+    align-items: center;
+    min-width: 124px;
+    height: 31px;
+    box-sizing: border-box;
+    padding: 0 10px;
+    background: #eee;
+    border-left: 3px solid #FFFFFF;
+    color: #000;
+    opacity: 0;
+    transition: opacity .4s ease;
+    transition-delay: .4s;
+}
+
+#musicplayer:hover .play {
+    opacity: 1;
+    transition-delay: .6s;
+}
+
+.music-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 16px;
+    flex-shrink: 0;
+    font-size: 11px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.playy,
+.pausee {
+    display: none;
+}
+
+.playy.active,
+.pausee.active {
+    display: block;
+}
+
+.playtext {
+    margin-left: 8px;
+    font-family: "Courier New", monospace;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+
+@media (hover: none) {
+    .midline {
+        width: 20px;
+    }
+
+    .play {
+        opacity: 1;
+    }
+}
+
+.fourth-container {
+    width: 500px;
+    min-height: 180px;
+    padding: 8px;
+    background: linear-gradient(
+        180deg,
+        rgba(235, 255, 255, 1) 0%,
+        rgba(187, 242, 239, 1) 100%
+    );
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: inset 0 0 8px 8px white;
+    font-size: 1.05em;
+}
+
+.fourth-container-inner {
+    min-height: 145px;
+    padding: 10px;
+    background: white;
+    border: 2px inset #adddf7;
+    box-shadow:
+        inset 13px 0 6px -10px rgb(66 66 66 / 30%),
+        inset -13px 0 6px -10px rgb(66 66 66 / 30%);
+}
+
+.nav-box {
+  width: 500px;
+  padding: 8px;
+  background: linear-gradient(
+    180deg,
+    rgba(235,255,255,1) 0%,
+    rgba(187,242,239,1) 100%
+  );
+  border: 1px solid black;
+  border-radius: 5px;
+  box-shadow: inset 0 0 8px 8px white;
+}
+
+.nav-box-inner {
+  padding: 10px;
+  min-height: 100px;
+  background: white;
+  border: 2px inset #adddf7;
+  color: #567f88;
+  font-family: "MS San Serif", sans-serif;
+}
+
+.nav-title {
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  text-align: center;
+  font-size: 14px;
+  border-bottom: 1px dotted #adddf7;
+}
+
+.nav-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.nav-buttons a {
+  display: block;
+  padding: 9px 5px;
+  text-align: center;
+  text-decoration: none;
+  color: #567f88;
+  font-size: 12px;
+  background: linear-gradient(#ffffff, #d9f5f3);
+  border: 1px solid #8bbec7;
+  border-radius: 3px;
+  box-shadow: 1px 1px 2px #aaa;
+  transition: 0.2s ease;
+}
+
+.nav-buttons a:hover {
+  background: #b9e8e8;
+  color: #315d68;
+  transform: translateY(-2px);
+}
+
+  </style>
 </head>
 
 <body>
-<div class="container">
 
-  <!-- ========== LEFT SIDEBAR ========== -->
-  <div class="sidebar">
+  <div class="page-layout">
 
-    <div class="one">
-      <img src="https://1.bp.blogspot.com/-BuXHUMKtabk/UNnXtIDe7cI/AAAAAAAACZk/w5--gbBfbcw/s1600/bd59b50d.gif" style="width:19px" alt=""> WELCOMEEE
-      <div class="mood">
-        <img class="pfp" src="https://i.pinimg.com/736x/54/65/99/546599dd49d8745ac3238bcaf81b5c5a.jpg" alt="">
-        <div>
-          Mood: Excited <img src="https://64.media.tumblr.com/eaabcbe2c0a5e8b74aaa298eee0bb296/35dfd6263639c3e0-9e/s75x75_c1/843ddc091da951c42f5ee874fb1cbff50ba0df5b.gifv" alt=""><br>
-          <img src="https://64.media.tumblr.com/6e0354304b5ba3297be3fab50fc174ca/c8ef87b6c8952e2d-5f/s250x400/d7940d41d5721bb139042c64040ba53396e066b2.gifv" style="width:60px" alt="">
+ 
+    <main class="container">
+
+  
+      <section class="one">
+        <img src="https://1.bp.blogspot.com/-BuXHUMKtabk/UNnXtIDe7cI/AAAAAAAACZk/w5--gbBfbcw/s1600/bd59b50d.gif" style="width: 19px;" alt="">
+        WELCOMEEE
+        <br>
+
+        <img src="https://i.pinimg.com/736x/54/65/99/546599dd49d8745ac3238bcaf81b5c5a.jpg" style="width: 50px; margin-top: 15px;" alt="">
+
+        <div class="oneone">
+          Mood: Excited
+          <img src="https://64.media.tumblr.com/eaabcbe2c0a5e8b74aaa298eee0bb296/35dfd6263639c3e0-9e/s75x75_c1/843ddc091da951c42f5ee874fb1cbff50ba0df5b.gifv" alt="">
+          <br>
+          <img src="https://64.media.tumblr.com/6e0354304b5ba3297be3fab50fc174ca/c8ef87b6c8952e2d-5f/s250x400/d7940d41d5721bb139042c64040ba53396e066b2.gifv" style="width: 60px;" alt="">
         </div>
-      </div>
-    </div>
+      </section>
 
-    <div class="two">
-      <div class="twotwo">
-        <input id="search" type="text" placeholder="Search (press Enter)">
-        <div class="hello">
-          <img src="https://64.media.tumblr.com/35f96525c83015a77239562cc2a20327/e7a46821cfe7af87-9c/s250x400/9ed040cd1eb7d5f29375467dfeff745aaa2fa878.png" alt=""><br>
-          <img src="https://64.media.tumblr.com/521e8d9b8bd356ad0554fa226879dccc/b106357e98a8b070-7d/s75x75_c1/8d6430e38accf4c0adde09adfbacc858629c5763.gifv" alt=""> naya<br>
-          and i go by she/her pronouns!<br>
-          <img src="https://64.media.tumblr.com/9c1326c0b930d9109dc5aafd7ab29374/4508feb5373af11c-df/s75x75_c1/6cf99b7497213f5590aa54ebc1226aa2a3e28783.gifv" alt="">
-          <b>18</b> years of age :3 welcome to my site!!!<br>
-          <img src="https://64.media.tumblr.com/71b43fd19f1b1aaf8ad8f44dfdf467d4/6adc6c8478d4d04c-0e/s100x200/fd8ccf2fc1745bdf04170115d05f1bd888a9a190.pnj" style="width:125px" alt="">
+      
+      <section class="two">
+        <div class="twotwo">
+          <input id="search" type="text" placeholder="Search" style="width: 160px; font-family: MS San Serif;">
+
+          <div class="hello">
+            <img src="https://64.media.tumblr.com/35f96525c83015a77239562cc2a20327/e7a46821cfe7af87-9c/s250x400/9ed040cd1eb7d5f29375467dfeff745aaa2fa878.png" alt="">
+            <br>
+            <img src="https://64.media.tumblr.com/521e8d9b8bd356ad0554fa226879dccc/b106357e98a8b070-7d/s75x75_c1/8d6430e38accf4c0adde09adfbacc858629c5763.gifv" alt="">
+            naya
+            <br>
+            and i go by she/her pronouns!
+            <br>
+            <img src="https://64.media.tumblr.com/9c1326c0b930d9109dc5aafd7ab29374/4508feb5373af11c-df/s75x75_c1/6cf99b7497213f5590aa54ebc1226aa2a3e28783.gifv" alt="">
+            <b>18</b> years of age :3 welcome to my site!!!
+            <br>
+            <img src="https://64.media.tumblr.com/71b43fd19f1b1aaf8ad8f44dfdf467d4/6adc6c8478d4d04c-0e/s100x200/fd8ccf2fc1745bdf04170115d05f1bd888a9a190.pnj" style="width: 125px;" alt="">
+          </div>
         </div>
-      </div>
-      <img src="https://64.media.tumblr.com/f4d9c2170e0eaad5481b31d9f70c0b88/dd5d766682dccb1e-f9/s100x200/ae0d54a1dd8b28fc5910fa07211cb1b794d9c304.gifv" alt="">
-    </div>
 
-    <div class="three">
-      <div class="phone">
-        <div class="screen" id="screen"></div>
-        <div class="keys">
-          <button class="light">1</button><button class="light">2</button><button class="light">3</button>
-          <button class="light">4</button><button class="light">5</button><button class="light">6</button>
-          <button class="light">7</button><button class="light">8</button><button class="light">9</button>
-          <button class="dark">*</button><button class="light">0</button><button class="dark">#</button>
+        <img src="https://64.media.tumblr.com/f4d9c2170e0eaad5481b31d9f70c0b88/dd5d766682dccb1e-f9/s100x200/ae0d54a1dd8b28fc5910fa07211cb1b794d9c304.gifv" style="width: 190px;" alt="">
+      </section>
+
+      
+      <section class="three">
+        <div class="phone">
+          <light>1</light> <light>2</light> <light>3</light><br>
+          <light>4</light> <light>5</light> <light>6</light><br>
+          <light>7</light> <light>8</light> <light>9</light><br>
+          <dark>*</dark> <light>0</light> <dark>#</dark>
+
+          <div class="icon">
+            <img src="https://64.media.tumblr.com/a3882c621de2399c3c5816d2e207c639/409b6dffbd508112-6f/s100x200/69c6484538067f8d7fc6ae24fd28e1277508ef79.gifv" alt="">
+            
+          </div>
         </div>
-      </div>
-    </div>
+      </section>
 
+    </main>
+
+    
+    <div class="right-column">
+
+    <aside class="side-container">
+      <img src="https://64.media.tumblr.com/e1230e442725c65f14f61c1c74b99037/4635d949413ff879-88/s75x75_c1/2a3826ba547d2dd436f5b998761475e295eee7a0.gifv" style="width: 19px;">
+      <b><i> My little space</i></b>
+      <div class="side-container-inner">
+        <p>HELLOOOOO ♡ </p> <img src="https://64.media.tumblr.com/b023dd69cfef28db03085d5bb02d0e68/tumblr_inline_p7g3fusZ591qid2nw_250.gifv" style="width: 300px;">
+         <p>My site is mostly just going to be a little blog where I yap alot and post my art, talk about media I've consumed and also talk about my super specifc yumeship with Stocking Anarchy!!! STAY IF YOU'RE INTO THAT!!!
+         </p> <img src="https://64.media.tumblr.com/ee664a859121b270785230e5ea4a1e61/6b1730e05cedf174-1d/s250x400/a9ec3ce326769d58a50380df7d5f670c619b3c53.gifv" style="width: 300px;">
+    
+      </div>
+    </aside>
+
+  <section class="blinkies-container">
+        
+        <div class="blinkies-window">
+          <div class="blinkies-track">
+            
+            <img src="https://img.glittergfx.com/blinkies/love-and-romance/XE6-put-a-little-love-in-your-heart.gif"> 
+            <img src="https://64.media.tumblr.com/465097f001a899eab4c40875a1b2bed5/844bee26d0cecbe9-56/s250x400/390868b88aec37352365cebdcf12368bb7726742.gifv"> 
+            <img src="https://img.glittergfx.com/blinkies/love/1GPZ-i-love-my-online-friends.gif">
+            <img src="https://raining-starss.neocities.org/garfpenis%20(9).gif" alt="Blinkie 3">
+            <img src="https://raining-starss.neocities.org/yummybread%20(21).gif" alt="Blinkie 4">
+            <img src="https://i.ibb.co/RcSK5yL/00b81807.gif" alt="Blinkie 1">
+            <img src="http://dl9.glitter-graphics.net/pub/1522/1522099uao2whdyo3.gif" alt="Blinkie 2">
+            <img src="https://wilardo.crd.co/assets/images/gallery01/4e857f2e_original.gif?v=e670c4e7">
+            <img src="https://external-media.spacehey.net/media/sdz-fYLCqtmZQ6jEq_8AHGQ38gE3cSmc-pguYlSR1myA=/https://64.media.tumblr.com/c1afa78fbdf9af4e4925edc137cd19c7/2f65d28b4a9a6164-86/s250x400/fda62606598746656bfa2b6bf3c7a6b7c65e7c62.gifv" alt="Blinkie 4">
+            <!-- same blinkies again so the loop is seamless -->
+            
+            <img aria-hidden="true" src="https://img.glittergfx.com/blinkies/love-and-romance/XE6-put-a-little-love-in-your-heart.gif"> 
+            <img aria-hidden="true" src="https://64.media.tumblr.com/465097f001a899eab4c40875a1b2bed5/844bee26d0cecbe9-56/s250x400/390868b88aec37352365cebdcf12368bb7726742.gifv"> 
+            <img aria-hidden="true" src="https://img.glittergfx.com/blinkies/love/1GPZ-i-love-my-online-friends.gif">
+            <img aria-hidden="true" src="https://raining-starss.neocities.org/garfpenis%20(9).gif" alt="Blinkie 3">
+            <img aria-hidden="true" src="https://raining-starss.neocities.org/yummybread%20(21).gif" alt="Blinkie 4">
+            <img aria-hidden="true" src="https://i.ibb.co/RcSK5yL/00b81807.gif" alt="Blinkie 1">
+            <img aria-hidden="true" src="http://dl9.glitter-graphics.net/pub/1522/1522099uao2whdyo3.gif" alt="Blinkie 2">
+            <img aria-hidden="true" src="https://wilardo.crd.co/assets/images/gallery01/4e857f2e_original.gif?v=e670c4e7">
+            <img aria-hidden="true" src="https://external-media.spacehey.net/media/sdz-fYLCqtmZQ6jEq_8AHGQ38gE3cSmc-pguYlSR1myA=/https://64.media.tumblr.com/c1afa78fbdf9af4e4925edc137cd19c7/2f65d28b4a9a6164-86/s250x400/fda62606598746656bfa2b6bf3c7a6b7c65e7c62.gifv" alt="Blinkie 4">
+          </div>
+        </div>
+        
+        
+  <div class="new-box-inner">
+    <h3 class="new-box-title"> Stick around <img src= "https://64.media.tumblr.com/tumblr_m7ehsqEsOr1qdlkyg.gif"> </h3>
+
+    <p>
+      welcome to my little corner of the internet!
+      this is where i put my updates, notes,
+      pictures, or anything else I want.
+    </p>
+    
+    <p>
+    I have a very basic knowledge of coding so whatever I've done so far is mostly through the help of tutorials and other things but I really have grown interested in this despite the fact that I used to LOATHE coding when I was younger
+    </p>
   </div>
+  
+  
 
-  <!-- ========== MAIN WINDOW ========== -->
-  <main class="window active">
-    <div class="title-bar">
-      <div class="title-bar-text">nanasite ~</div>
-      <div class="title-bar-controls">
-        <button aria-label="Minimize"></button>
-        <button aria-label="Maximize"></button>
-        <button aria-label="Close"></button>
-      </div>
+      </section>
+
+<section class="fourth-container">
+
+    <img src="https://64.media.tumblr.com/ebe3723243b8a36234254ef2d6427df2/4635d949413ff879-eb/s75x75_c1/575a6e2ee3a801003f448b5b9dba0b3af0eb4541.gifv"
+    style="width: 19px;">
+
+    <b><i>My other links</i></b>
+
+    <div class="fourth-container-inner">
+
+        <div class="page-navigation">
+
+            <a href="https://discord.gg/nvya8byqaZ" class="nav-button">
+            <img src="https://64.media.tumblr.com/74026804b1c84ccb7ccf5138f30448fe/444373d1cd41afb3-d9/s75x75_c1/64c9e1b2e813b45a61a51592bdb0b04b7dca1bec.gifv" style="width: 19px;">
+  
+                <span class="nav-text">my server</span>
+                <span class="nav-arrow">↗</span>
+            </a>
+
+            <a href="https://x.com/xxholical" class="nav-button">
+                <img src="https://64.media.tumblr.com/c67837ce202841f0a26b859343e940ff/35026217e0620b75-61/s75x75_c1/255989a6a1609a29baf9ebbae3b5a97373ecfde9.gifv" style="width: 19px;">
+                <span class="nav-text">my art account</span>
+                <span class="nav-arrow">↗</span>
+            </a>
+
+        </div>
+
+        <div class="page-navigation">
+
+            <a href="https://spacehey.com/n4yasterrors" class="nav-button">
+             <img src="https://64.media.tumblr.com/a6ff78cc9d298c065ec68b19daa0e55b/70764994062af178-35/s75x75_c1/2b0d5ce8f642a67df40095040be2df2848a42277.gifv" style="width: 19px;">
+                
+                <span class="nav-text">my spacehey</span>
+                <span class="nav-arrow">↗</span>
+            </a>
+
+            <a href="https://www.instagram.com/n4yasterrors/" class="nav-button">
+                <img src="https://64.media.tumblr.com/06cec6982a3974e6322155dfdeb46145/35026217e0620b75-18/s75x75_c1/e01b68c0129fd041130ef06c8998304f5bdb6671.gifv" style="width: 19px;">
+                <span class="nav-text">my insta</span>
+                <span class="nav-arrow">↗</span>
+            </a>
+
+        </div>
+
+    </div>
+    
+
+</section>
+
+    </div><!-- /right-column -->
+  </div><!-- /page-layout -->
+
+<div id="musicplayer">
+
+    <div class="roundthing">
+        <img
+            src="https://64.media.tumblr.com/tumblr_lzkowlgHgy1qhwcy0.gif"
+            alt="Music animation"
+        >
     </div>
 
-    <div class="window-body has-space">
-      <menu role="tablist" aria-label="site sections">
-        <button role="tab" aria-controls="home" aria-selected="true">home</button>
-        <button role="tab" aria-controls="about">about</button>
-        <button role="tab" aria-controls="likes">likes</button>
-        <button role="tab" aria-controls="guestbook">guestbook</button>
-        <button role="tab" aria-controls="secret" id="secret-tab" hidden>???</button>
-      </menu>
+    <div class="midline"></div>
 
-      <!-- each <article> is one tab. copy one to make more! -->
-      <article role="tabpanel" id="home">
-        <h2>hiii welcome!!</h2>
-        <p>this is my little corner of the internet ♡ click the tabs up top to look around.</p>
+    <div class="play">
 
-        <h2>updates</h2>
-        <ul class="updates">
-          <li><time>12/12/26</time> made the site bigger + added tabs</li>
-          <li><time>12/??/26</time> started nanasite!</li>
-        </ul>
-      </article>
+        <div class="music-controls">
 
-      <article role="tabpanel" id="about" hidden>
-        <h2>about me</h2>
-        <p>hi, i'm <span class="name">naya</span>! (she/her, 18)</p>
-        <p>write more about yourself here: hobbies, what you're into lately, fun facts...</p>
-      </article>
+            <div class="playy active" id="playButton">►</div>
 
-      <article role="tabpanel" id="likes" hidden>
-        <h2>things i like</h2>
-        <ul>
-          <li>music: ...</li>
-          <li>shows / movies: ...</li>
-          <li>games: ...</li>
-        </ul>
-      </article>
+            <div class="pausee" id="pauseButton">❚❚</div>
 
-      <article role="tabpanel" id="guestbook" hidden>
-        <h2>guestbook</h2>
-        <p>neocities can't save messages by itself, so make a free guestbook on
-          <a href="https://www.atabook.org/" target="_blank">atabook</a> and paste
-          its link or embed code here.</p>
-        <p><span class="guest">visitor:</span> hi naya cute site!!</p>
-      </article>
+        </div>
 
-      <article role="tabpanel" id="secret" hidden>
-        <h2>you found the secret!!</h2>
-        <p>put something fun here only keypad people can see :3</p>
-      </article>
+        <div class="playtext">Lonely in gorgeous</div>
+
     </div>
-  </main>
+
+    <audio id="tune" preload="metadata">
+        <source
+            src="https://files.catbox.moe/lzpjhi.mp3"
+            type="audio/mpeg"
+        >
+    </audio>
 
 </div>
 
 <script>
-/* ===== tabs ===== */
-const tabs = document.querySelectorAll('[role=tab]');
-function openTab(id){
-  tabs.forEach(t => t.setAttribute('aria-selected', t.getAttribute('aria-controls') === id));
-  document.querySelectorAll('[role=tabpanel]').forEach(p => p.hidden = p.id !== id);
+const music = document.getElementById("tune");
+
+const playButton = document.getElementById("playButton");
+const pauseButton = document.getElementById("pauseButton");
+
+function updateButtons(isPlaying) {
+    playButton.classList.toggle("active", !isPlaying);
+    pauseButton.classList.toggle("active", isPlaying);
 }
-tabs.forEach(t => t.addEventListener('click', () => openTab(t.getAttribute('aria-controls'))));
 
-/* ===== keypad: type the code, press # to enter, * to clear ===== */
-const SECRET_CODE = '1234';   // <- change this to your own code!
-const screen = document.getElementById('screen');
-let typed = '';
-document.querySelectorAll('.keys button').forEach(b => b.addEventListener('click', () => {
-  const k = b.textContent;
-  if (k === '*') typed = '';
-  else if (k === '#') {
-    if (typed === SECRET_CODE) {
-      document.getElementById('secret-tab').hidden = false;
-      openTab('secret');
-      screen.textContent = 'unlocked!';
-    } else {
-      screen.textContent = 'nope :p';
+playButton.addEventListener("click", async function () {
+    try {
+        await music.play();
+        updateButtons(true);
+    } catch (error) {
+        console.error("Music could not be played:", error);
     }
-    typed = '';
-    return;
-  }
-  else if (typed.length < 10) typed += k;
-  screen.textContent = typed;
-}));
+});
 
-/* ===== search: highlights words in the main window ===== */
-const search = document.getElementById('search');
-search.addEventListener('keydown', e => {
-  if (e.key !== 'Enter') return;
-  // remove old highlights
-  document.querySelectorAll('main mark').forEach(m => m.replaceWith(m.textContent));
-  document.querySelectorAll('main [role=tabpanel]').forEach(p => p.normalize());
-  const q = search.value.trim().toLowerCase();
-  if (!q) return;
+pauseButton.addEventListener("click", function () {
+    music.pause();
+    updateButtons(false);
+});
 
-  let first = null;
-  document.querySelectorAll('main [role=tabpanel]:not(#secret)').forEach(panel => {
-    const walker = document.createTreeWalker(panel, NodeFilter.SHOW_TEXT);
-    const hits = [];
-    while (walker.nextNode()) if (walker.currentNode.nodeValue.toLowerCase().includes(q)) hits.push(walker.currentNode);
-    hits.forEach(node => {
-      const i = node.nodeValue.toLowerCase().indexOf(q);
-      const match = node.splitText(i);
-      match.splitText(q.length);
-      const mark = document.createElement('mark');
-      mark.textContent = match.nodeValue;
-      match.replaceWith(mark);
-      if (!first) first = { panel, mark };
-    });
-  });
-  if (first) { openTab(first.panel.id); first.mark.scrollIntoView({ block: 'center' }); }
-  else search.value = '';
-  search.placeholder = first ? 'Search (press Enter)' : 'no results :(';
+music.addEventListener("ended", function () {
+    updateButtons(false);
+});
+
+music.addEventListener("pause", function () {
+    updateButtons(false);
+});
+
+music.addEventListener("play", function () {
+    updateButtons(true);
 });
 </script>
 
-<script>
-// ===== "?" cursor trail (your original script, unchanged except moved inside <body>) =====
-// <![CDATA[
-var colours=new Array('#f00', '#f06', '#f0f', '#f6f', '#f39', '#f9c'); // colours
-var minisize=16; // smallest size in pixels
-var maxisize=28; // biggest size in pixels
-var hearts=66; // maximum number on screen
-var over_or_under="over"; // "over" = always on top, "under" = can float behind things
 
-/*****************************
-*JavaScript Love Heart Cursor*
-*  (c)2013+ mf2fm web-design *
-*   http://www.mf2fm.com/rv  *
-*  DON'T EDIT BELOW THIS BOX *
-*****************************/
-var x=ox=400;
-var y=oy=300;
-var swide=800;
-var shigh=600;
-var sleft=sdown=0;
-var herz=new Array();
-var herzx=new Array();
-var herzy=new Array();
-var herzs=new Array();
-var kiss=false;
+  <script>
+    var hearts = 20;
+    var colours = ["#ffb6c1", "#ffc0cb", "#ffffff"];
+    var minisize = 10;
+    var maxisize = 22;
+    var over_or_under = "over";
 
-if (typeof('addRVLoadEvent')!='function') function addRVLoadEvent(funky) {
-  var oldonload=window.onload;
-  if (typeof(oldonload)!='function') window.onload=funky;
-  else window.onload=function() {
-    if (oldonload) oldonload();
-    funky();
-  }
-}
+    
+    var x = ox = 400;
+    var y = oy = 300;
+    var swide = 800;
+    var shigh = 600;
+    var sleft = sdown = 0;
+    var herz = [];
+    var herzx = [];
+    var herzy = [];
+    var herzs = [];
+    var kiss = false;
 
-addRVLoadEvent(mwah);
-
-function mwah() { if (document.getElementById) {
-  var i, heart;
-  for (i=0; i<hearts; i++) {
-    heart=createDiv("auto", "auto");
-    heart.style.visibility="hidden";
-	heart.style.zIndex=(over_or_under=="over")?"1001":"0";
-    heart.style.color=colours[i%colours.length];
-	heart.style.pointerEvents="none";
-    if (navigator.appName=="Microsoft Internet Explorer") heart.style.filter="alpha(opacity=75)";
-    else heart.style.opacity=0.75;
-    heart.appendChild(document.createTextNode(String.fromCharCode(9835)));
-    document.body.appendChild(heart);
-    herz[i]=heart;
-	herzy[i]=false;
-  }
-  set_scroll();
-  set_width();
-  herzle();
-}}
-
-function herzle() {
-  var c;
-  if (Math.abs(x-ox)>1 || Math.abs(y-oy)>1) {
-    ox=x;
-    oy=y;
-    for (c=0; c<hearts; c++) if (herzy[c]===false) {
-	  herz[c].firstChild.nodeValue=String.fromCharCode(63);
-      herz[c].style.left=(herzx[c]=x-minisize/2)+"px";
-      herz[c].style.top=(herzy[c]=y-minisize)+"px";
-      herz[c].style.fontSize=minisize+"px";
-	  herz[c].style.fontWeight='normal';
-      herz[c].style.visibility='visible';
-      herzs[c]=minisize;
-      break;
+    function addRVLoadEvent(funky) {
+      var oldonload = window.onload;
+      if (typeof oldonload !== "function") {
+        window.onload = funky;
+      } else {
+        window.onload = function() {
+          if (oldonload) oldonload();
+          funky();
+        };
+      }
     }
-  }
-  for (c=0; c<hearts; c++) if (herzy[c]!==false) blow_me_a_kiss(c);
-  setTimeout("herzle()", 40);
-}
 
-document.onmousedown=pucker;
-document.onmouseup=function(){clearTimeout(kiss);};
+    addRVLoadEvent(mwah);
 
-function pucker() {
-  ox=-1;
-  oy=-1;
-  kiss=setTimeout('pucker()', 100);
-}
+    function mwah() {
+      if (!document.getElementById) return;
 
-function blow_me_a_kiss(i) {
-  herzy[i]-=herzs[i]/minisize+i%2;
-  herzx[i]+=(i%5-2)/5;
-  if (herzy[i]<sdown-herzs[i] || herzx[i]<sleft-herzs[i] || herzx[i]>sleft+swide-herzs[i]) {
-    herz[i].style.visibility="hidden";
-    herzy[i]=false;
-  }
-  else if (herzs[i]>minisize+2 && Math.random()<.5/hearts) break_my_heart(i);
-  else {
-    if (Math.random()<maxisize/herzy[i] && herzs[i]<maxisize) herz[i].style.fontSize=(++herzs[i])+"px";
-    herz[i].style.top=herzy[i]+"px";
-    herz[i].style.left=herzx[i]+"px";
-  }
-}
+      var i, heart;
+      for (i = 0; i < hearts; i++) {
+        heart = createDiv("auto", "auto");
+        heart.style.visibility = "hidden";
+        heart.style.zIndex = (over_or_under === "over") ? "1001" : "0";
+        heart.style.color = colours[i % colours.length];
+        heart.style.pointerEvents = "none";
+        heart.style.opacity = 0.75;
+        heart.appendChild(document.createTextNode(String.fromCharCode(9835)));
+        document.body.appendChild(heart);
+        herz[i] = heart;
+        herzy[i] = false;
+      }
 
-function break_my_heart(i) {
-  var t;
-  herz[i].firstChild.nodeValue=String.fromCharCode(63);
-  herz[i].style.fontWeight='bold';
-  herzy[i]=false;
-  for (t=herzs[i]; t<=maxisize; t++) setTimeout('herz['+i+'].style.fontSize="'+t+'px"', 60*(t-herzs[i]));
-  setTimeout('herz['+i+'].style.visibility="hidden";', 60*(t-herzs[i]));
-}
+      set_scroll();
+      set_width();
+      herzle();
+    }
 
-document.onmousemove=mouse;
-function mouse(e) {
-  if (e) {
-    y=e.pageY;
-    x=e.pageX;
-  }
-  else {
-    set_scroll();
-    y=event.y+sdown;
-    x=event.x+sleft;
-  }
-}
+    function herzle() {
+      var c;
+      if (Math.abs(x - ox) > 1 || Math.abs(y - oy) > 1) {
+        ox = x;
+        oy = y;
 
-window.onresize=set_width;
-function set_width() {
-  var sw_min=999999;
-  var sh_min=999999;
-  if (document.documentElement && document.documentElement.clientWidth) {
-    if (document.documentElement.clientWidth>0) sw_min=document.documentElement.clientWidth;
-    if (document.documentElement.clientHeight>0) sh_min=document.documentElement.clientHeight;
-  }
-  if (typeof(self.innerWidth)=='number' && self.innerWidth) {
-    if (self.innerWidth>0 && self.innerWidth<sw_min) sw_min=self.innerWidth;
-    if (self.innerHeight>0 && self.innerHeight<sh_min) sh_min=self.innerHeight;
-  }
-  if (document.body.clientWidth) {
-    if (document.body.clientWidth>0 && document.body.clientWidth<sw_min) sw_min=document.body.clientWidth;
-    if (document.body.clientHeight>0 && document.body.clientHeight<sh_min) sh_min=document.body.clientHeight;
-  }
-  if (sw_min==999999 || sh_min==999999) {
-    sw_min=800;
-    sh_min=600;
-  }
-  swide=sw_min;
-  shigh=sh_min;
-}
+        for (c = 0; c < hearts; c++) {
+          if (herzy[c] === false) {
+            herz[c].firstChild.nodeValue = String.fromCharCode(9835);
+            herz[c].style.left = (herzx[c] = x - minisize / 2) + "px";
+            herz[c].style.top = (herzy[c] = y - minisize) + "px";
+            herz[c].style.fontSize = minisize + "px";
+            herz[c].style.fontWeight = "normal";
+            herz[c].style.visibility = "visible";
+            herzs[c] = minisize;
+            break;
+          }
+        }
+      }
 
-window.onscroll=set_scroll;
-function set_scroll() {
-  if (typeof(self.pageYOffset)=='number') {
-    sdown=self.pageYOffset;
-    sleft=self.pageXOffset;
-  }
-  else if (document.body && (document.body.scrollTop || document.body.scrollLeft)) {
-    sdown=document.body.scrollTop;
-    sleft=document.body.scrollLeft;
-  }
-  else if (document.documentElement && (document.documentElement.scrollTop || document.documentElement.scrollLeft)) {
-    sleft=document.documentElement.scrollLeft;
-    sdown=document.documentElement.scrollTop;
-  }
-  else {
-    sdown=0;
-    sleft=0;
-  }
-}
+      for (c = 0; c < hearts; c++) {
+        if (herzy[c] !== false) blow_me_a_kiss(c);
+      }
+      setTimeout(herzle, 40);
+    }
 
-function createDiv(height, width) {
-  var div=document.createElement("div");
-  div.style.position="absolute";
-  div.style.height=height;
-  div.style.width=width;
-  div.style.overflow="hidden";
-  div.style.backgroundColor="transparent";
-  return (div);
-}
-// ]]>
-</script>
+    document.onmousedown = pucker;
+    document.onmouseup = function() { clearTimeout(kiss); };
+
+    function pucker() {
+      ox = -1;
+      oy = -1;
+      kiss = setTimeout(pucker, 100);
+    }
+
+    function blow_me_a_kiss(i) {
+      herzy[i] -= herzs[i] / minisize + i % 2;
+      herzx[i] += (i % 5 - 2) / 5;
+
+      if (herzy[i] < sdown - herzs[i] ||
+          herzx[i] < sleft - herzs[i] ||
+          herzx[i] > sleft + swide - herzs[i]) {
+        herz[i].style.visibility = "hidden";
+        herzy[i] = false;
+      } else if (herzs[i] > minisize + 2 && Math.random() < 0.5 / hearts) {
+        break_my_heart(i);
+      } else {
+        if (Math.random() < maxisize / Math.max(herzy[i], 1) && herzs[i] < maxisize) {
+          herz[i].style.fontSize = (++herzs[i]) + "px";
+        }
+        herz[i].style.top = herzy[i] + "px";
+        herz[i].style.left = herzx[i] + "px";
+      }
+    }
+
+    function break_my_heart(i) {
+      var t;
+      herz[i].firstChild.nodeValue = String.fromCharCode(63);
+      herz[i].style.fontWeight = "bold";
+      herzy[i] = false;
+
+      for (t = herzs[i]; t <= maxisize; t++) {
+        setTimeout('herz[' + i + '].style.fontSize="' + t + 'px"', 60 * (t - herzs[i]));
+      }
+      setTimeout('herz[' + i + '].style.visibility="hidden"', 60 * (t - herzs[i]));
+    }
+
+    document.onmousemove = mouse;
+
+    function mouse(e) {
+      e = e || window.event;
+      if (e.pageY !== undefined) {
+        y = e.pageY;
+        x = e.pageX;
+      } else {
+        set_scroll();
+        y = e.clientY + sdown;
+        x = e.clientX + sleft;
+      }
+    }
+
+    window.onresize = set_width;
+    window.onscroll = set_scroll;
+
+    function set_width() {
+      swide = window.innerWidth || document.documentElement.clientWidth || 800;
+      shigh = window.innerHeight || document.documentElement.clientHeight || 600;
+    }
+
+    function set_scroll() {
+      sdown = window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+      sleft = window.pageXOffset || document.documentElement.scrollLeft || document.body.scrollLeft || 0;
+    }
+
+    function createDiv(height, width) {
+      var div = document.createElement("div");
+      div.style.position = "absolute";
+      div.style.height = height;
+      div.style.width = width;
+      div.style.overflow = "hidden";
+      div.style.backgroundColor = "transparent";
+      return div;
+    }
+  </script>
 </body>
-</html>
