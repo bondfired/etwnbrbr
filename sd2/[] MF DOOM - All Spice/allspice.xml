@@ -1,60 +1,82 @@
 <Song>
   <Info game="1.1.3" level="1" />
   <Colors bg1="1C0B08" bg2="E8562A" outline="000000" floor="FFF3E0" score="FFFFFF" arrow="FFF3E0" arrow_2="FFB627" arrow_3="E8562A" arrow_4="7FD1B9" homing="7FD1B9" homing_2="FFB627" homing_3="E8562A" homing_4="FFF3E0" bubble="E8562A" bubble_2="FFB627" bubble_3="7FD1B9" bubble_4="FFF3E0" hug="FFF3E0" hug_2="FFB627" hug_3="7FD1B9" hug_4="E8562A" bigHug="FFF3E0" bigHug_2="FFB627" bigHug_3="7FD1B9" bigHug_4="E8562A" plus="FFF3E0" plus_2="FFB627" plus_3="E8562A" plus_4="7FD1B9" laser="FFF3E0" laser_2="E8562A" laser_3="FFB627" laser_4="7FD1B9" ripple="E8562A" ripple_2="FFB627" ripple_3="FFF3E0" ripple_4="7FD1B9" rubber="FFB627" rubber_2="E8562A" rubber_3="7FD1B9" rubber_4="FFF3E0" floorA="18" scoreA="0" outA="100" solid="True" />
-  <Settings by="Claude" en="8" enDisplay="classic" flare="beam" flareFit="True" diff="3" notes="8 emitters, built on the song's own drum loop (88.45 BPM). Hearts after each stop." bg="tess" hearts="True" />
+  <Settings by="Claude" en="8" enDisplay="classic" flare="beam" flareFit="True" diff="3" notes="A kitchen in 8 steps: grind, shake, grill, stir, spice rain, boil, knives, taste test (touch the hugs!). 8 emitters on the song's own drum loop, 88.45 BPM. Hearts after each stop." bg="tess" hearts="True" />
   <Music preview="24" startAt="0" fadeIn="0" fadeOut="0" endAt="125.504" />
   <Event type="spot" time="0.042" val="0" />
   <Event type="spot" time="0.042" val="35" />
-  <Event type="spin" time="0.72" val="0" />
-  <Event type="spin" time="2.077" val="1" />
+  <Event type="spin" time="6.147" val="0" />
+  <Event type="spin" time="6.147" val="4" />
   <Event type="size" time="6.147" val="100" />
   <Event type="size" time="6.147" val="96" />
   <Event type="bloom" time="6.147" val="0" />
   <Event type="bloom" time="6.147" val="12" />
   <Event type="spot" time="6.147" val="0" />
+  <Event type="spin" time="6.35" val="0" />
   <Event type="size" time="6.452" val="100" />
   <Event type="dist" time="6.825" val="0" />
   <Event type="dist" time="6.825" val="-12" />
   <Event type="dist" time="7.164" val="0" />
+  <Event type="spin" time="7.503" val="0" />
+  <Event type="spin" time="7.503" val="4" />
   <Event type="size" time="7.503" val="100" />
   <Event type="size" time="7.503" val="96" />
   <Event type="bloom" time="7.503" val="0" />
+  <Event type="spin" time="7.707" val="0" />
   <Event type="size" time="7.809" val="100" />
   <Event type="dist" time="8.182" val="0" />
   <Event type="dist" time="8.182" val="-12" />
   <Event type="dist" time="8.521" val="0" />
+  <Event type="spin" time="8.86" val="0" />
+  <Event type="spin" time="8.86" val="4" />
   <Event type="size" time="8.86" val="100" />
   <Event type="size" time="8.86" val="96" />
+  <Event type="spin" time="9.064" val="0" />
   <Event type="size" time="9.165" val="100" />
   <Event type="dist" time="9.539" val="0" />
   <Event type="dist" time="9.539" val="-12" />
   <Event type="dist" time="9.878" val="0" />
+  <Event type="spin" time="10.217" val="0" />
+  <Event type="spin" time="10.217" val="4" />
   <Event type="size" time="10.217" val="100" />
   <Event type="size" time="10.217" val="96" />
+  <Event type="spin" time="10.42" val="0" />
   <Event type="size" time="10.522" val="100" />
   <Event type="dist" time="10.895" val="0" />
   <Event type="dist" time="10.895" val="-12" />
   <Event type="dist" time="11.234" val="0" />
+  <Event type="spin" time="11.574" val="0" />
+  <Event type="spin" time="11.574" val="4" />
   <Event type="size" time="11.574" val="100" />
   <Event type="size" time="11.574" val="96" />
+  <Event type="spin" time="11.777" val="0" />
   <Event type="size" time="11.879" val="100" />
   <Event type="dist" time="12.252" val="0" />
   <Event type="dist" time="12.252" val="-12" />
   <Event type="dist" time="12.591" val="0" />
+  <Event type="spin" time="12.93" val="0" />
+  <Event type="spin" time="12.93" val="4" />
   <Event type="size" time="12.93" val="100" />
   <Event type="size" time="12.93" val="96" />
+  <Event type="spin" time="13.134" val="0" />
   <Event type="size" time="13.236" val="100" />
   <Event type="dist" time="13.609" val="0" />
   <Event type="dist" time="13.609" val="-12" />
   <Event type="dist" time="13.948" val="0" />
+  <Event type="spin" time="14.287" val="0" />
+  <Event type="spin" time="14.287" val="4" />
   <Event type="size" time="14.287" val="100" />
   <Event type="size" time="14.287" val="96" />
+  <Event type="spin" time="14.49" val="0" />
   <Event type="size" time="14.592" val="100" />
   <Event type="dist" time="14.965" val="0" />
   <Event type="dist" time="14.965" val="-12" />
   <Event type="dist" time="15.305" val="0" />
+  <Event type="spin" time="15.644" val="0" />
+  <Event type="spin" time="15.644" val="4" />
   <Event type="size" time="15.644" val="100" />
   <Event type="size" time="15.644" val="96" />
+  <Event type="spin" time="15.847" val="0" />
   <Event type="size" time="15.949" val="100" />
   <Event type="dist" time="16.322" val="0" />
   <Event type="dist" time="16.322" val="-12" />
@@ -85,9 +107,15 @@
   <Event type="size" time="21.376" val="100" />
   <Event type="dist" time="21.749" val="0" />
   <Event type="dist" time="21.749" val="-12" />
-  <Event type="dist" time="22.088" val="0" />
+  <Event type="dist" time="21.918" val="-12" />
+  <Event type="dist" time="21.918" val="12" />
+  <Event type="dist" time="22.088" val="12" />
+  <Event type="dist" time="22.088" val="-12" />
+  <Event type="dist" time="22.258" val="-12" />
+  <Event type="dist" time="22.258" val="12" />
   <Event type="size" time="22.427" val="100" />
   <Event type="size" time="22.427" val="96" />
+  <Event type="dist" time="22.427" val="0" />
   <Event type="size" time="22.732" val="100" />
   <Event type="dist" time="23.106" val="0" />
   <Event type="dist" time="23.106" val="-12" />
@@ -109,11 +137,15 @@
   <Event type="size" time="26.803" val="100" />
   <Event type="dist" time="27.176" val="0" />
   <Event type="dist" time="27.176" val="-12" />
-  <Event type="dist" time="27.515" val="0" />
-  <Event type="spin" time="27.854" val="1" />
-  <Event type="spin" time="27.854" val="2" />
+  <Event type="dist" time="27.345" val="-12" />
+  <Event type="dist" time="27.345" val="12" />
+  <Event type="dist" time="27.515" val="12" />
+  <Event type="dist" time="27.515" val="-12" />
+  <Event type="dist" time="27.684" val="-12" />
+  <Event type="dist" time="27.684" val="12" />
   <Event type="size" time="27.854" val="100" />
   <Event type="size" time="27.854" val="96" />
+  <Event type="dist" time="27.854" val="0" />
   <Event type="bloom" time="27.854" val="0" />
   <Event type="bloom" time="27.854" val="12" />
   <Event type="size" time="28.159" val="100" />
@@ -127,8 +159,6 @@
   <Event type="dist" time="29.889" val="0" />
   <Event type="dist" time="29.889" val="-12" />
   <Event type="dist" time="30.228" val="0" />
-  <Event type="spin" time="30.567" val="2" />
-  <Event type="spin" time="30.567" val="-2" />
   <Event type="size" time="30.567" val="100" />
   <Event type="size" time="30.567" val="96" />
   <Event type="size" time="30.873" val="100" />
@@ -141,8 +171,6 @@
   <Event type="dist" time="32.602" val="0" />
   <Event type="dist" time="32.602" val="-12" />
   <Event type="dist" time="32.942" val="0" />
-  <Event type="spin" time="33.281" val="-2" />
-  <Event type="spin" time="33.281" val="2" />
   <Event type="size" time="33.281" val="100" />
   <Event type="size" time="33.281" val="96" />
   <Event type="size" time="33.586" val="100" />
@@ -155,8 +183,6 @@
   <Event type="dist" time="35.316" val="0" />
   <Event type="dist" time="35.316" val="-12" />
   <Event type="dist" time="35.655" val="0" />
-  <Event type="spin" time="35.994" val="2" />
-  <Event type="spin" time="35.994" val="-2" />
   <Event type="size" time="35.994" val="100" />
   <Event type="size" time="35.994" val="96" />
   <Event type="size" time="36.299" val="100" />
@@ -169,7 +195,6 @@
   <Event type="dist" time="38.029" val="0" />
   <Event type="dist" time="38.029" val="-12" />
   <Event type="dist" time="38.368" val="0" />
-  <Event type="spin" time="38.708" val="-2" />
   <Event type="spin" time="38.708" val="0" />
   <Event type="size" time="38.708" val="100" />
   <Event type="size" time="38.708" val="96" />
@@ -204,26 +229,28 @@
   <Event type="dist" time="44.813" val="0" />
   <Event type="dist" time="44.813" val="-12" />
   <Event type="dist" time="45.152" val="0" />
-  <Event type="spin" time="45.491" val="4" />
+  <Event type="spin" time="45.491" val="5" />
   <Event type="size" time="45.491" val="100" />
   <Event type="size" time="45.491" val="96" />
   <Event type="size" time="45.796" val="100" />
   <Event type="time" time="46.169" val="1" />
   <Event type="time" time="46.169" val="0" />
-  <Event type="spin" time="46.169" val="4" />
+  <Event type="spin" time="46.169" val="5" />
   <Event type="spin" time="46.169" val="0" />
   <Event type="spot" time="46.169" val="0" />
   <Event type="spot" time="46.169" val="40" />
-  <Event type="time" time="46.848" val="0" />
-  <Event type="time" time="46.848" val="-1" />
-  <Event type="time" time="47.526" val="-1" />
+  <Event type="time" time="46.509" val="0" />
+  <Event type="time" time="46.509" val="-1" />
+  <Event type="time" time="47.187" val="-1" />
+  <Event type="time" time="47.187" val="1" />
+  <Event type="time" time="47.187" val="0" />
+  <Event type="spot" time="47.187" val="40" />
+  <Event type="time" time="47.357" val="0" />
+  <Event type="time" time="47.357" val="1" />
   <Event type="time" time="47.526" val="1" />
-  <Event type="spot" time="47.526" val="40" />
-  <Event type="spot" time="47.865" val="0" />
+  <Event type="spot" time="47.526" val="0" />
   <Event type="spin" time="49.561" val="0" />
-  <Event type="spin" time="49.561" val="3" />
-  <Event type="twist" time="49.561" val="0" />
-  <Event type="twist" time="49.561" val="3" />
+  <Event type="spin" time="49.561" val="1.5" />
   <Event type="size" time="49.561" val="100" />
   <Event type="size" time="49.561" val="96" />
   <Event type="bloom" time="49.561" val="0" />
@@ -275,9 +302,11 @@
   <Event type="dist" time="59.736" val="0" />
   <Event type="dist" time="59.736" val="-12" />
   <Event type="dist" time="60.076" val="0" />
-  <Event type="spin" time="60.415" val="3" />
+  <Event type="spin" time="60.347" val="1.5" />
+  <Event type="spin" time="60.415" val="1.5" />
   <Event type="spin" time="60.415" val="0" />
-  <Event type="twist" time="60.415" val="3" />
+  <Event type="twist" time="60.415" val="0" />
+  <Event type="twist" time="60.415" val="2" />
   <Event type="size" time="60.415" val="100" />
   <Event type="size" time="60.415" val="96" />
   <Event type="bloom" time="60.415" val="0" />
@@ -329,9 +358,10 @@
   <Event type="dist" time="70.59" val="0" />
   <Event type="dist" time="70.59" val="-12" />
   <Event type="dist" time="70.929" val="0" />
+  <Event type="twist" time="71.2" val="2" />
   <Event type="spin" time="71.268" val="0" />
   <Event type="spin" time="71.268" val="-3" />
-  <Event type="twist" time="71.268" val="3" />
+  <Event type="twist" time="71.268" val="2" />
   <Event type="twist" time="71.268" val="0" />
   <Event type="size" time="71.268" val="100" />
   <Event type="size" time="71.268" val="96" />
@@ -393,7 +423,7 @@
   <Event type="spin" time="82.122" val="3" />
   <Event type="spin" time="82.122" val="0" />
   <Event type="size" time="82.122" val="100" />
-  <Event type="size" time="82.122" val="96" />
+  <Event type="size" time="82.122" val="94" />
   <Event type="chrom" time="82.122" val="0" />
   <Event type="bloom" time="82.122" val="0" />
   <Event type="bloom" time="82.122" val="12" />
@@ -402,48 +432,58 @@
   <Event type="dist" time="82.8" val="-12" />
   <Event type="dist" time="83.139" val="0" />
   <Event type="size" time="83.479" val="100" />
-  <Event type="size" time="83.479" val="96" />
+  <Event type="size" time="83.479" val="94" />
   <Event type="bloom" time="83.479" val="0" />
   <Event type="size" time="83.784" val="100" />
   <Event type="dist" time="84.157" val="0" />
   <Event type="dist" time="84.157" val="-12" />
   <Event type="dist" time="84.496" val="0" />
   <Event type="size" time="84.835" val="100" />
-  <Event type="size" time="84.835" val="96" />
+  <Event type="size" time="84.835" val="94" />
   <Event type="size" time="85.141" val="100" />
   <Event type="dist" time="85.514" val="0" />
   <Event type="dist" time="85.514" val="-12" />
   <Event type="dist" time="85.853" val="0" />
   <Event type="size" time="86.192" val="100" />
-  <Event type="size" time="86.192" val="96" />
+  <Event type="size" time="86.192" val="94" />
   <Event type="size" time="86.497" val="100" />
   <Event type="dist" time="86.87" val="0" />
   <Event type="dist" time="86.87" val="-12" />
   <Event type="dist" time="87.21" val="0" />
   <Event type="size" time="87.549" val="100" />
-  <Event type="size" time="87.549" val="96" />
+  <Event type="size" time="87.549" val="94" />
   <Event type="size" time="87.854" val="100" />
   <Event type="dist" time="88.227" val="0" />
   <Event type="dist" time="88.227" val="-12" />
   <Event type="dist" time="88.566" val="0" />
   <Event type="spin" time="88.905" val="6" />
   <Event type="size" time="88.905" val="100" />
-  <Event type="size" time="88.905" val="96" />
+  <Event type="size" time="88.905" val="94" />
   <Event type="size" time="89.211" val="100" />
   <Event type="time" time="89.584" val="1" />
   <Event type="time" time="89.584" val="0" />
   <Event type="spin" time="89.584" val="6" />
   <Event type="spin" time="89.584" val="0" />
+  <Event type="size" time="89.584" val="100" />
+  <Event type="size" time="89.584" val="70" />
   <Event type="chrom" time="89.584" val="20" />
   <Event type="chrom" time="89.584" val="0" />
   <Event type="spot" time="89.584" val="0" />
-  <Event type="spot" time="89.584" val="40" />
+  <Event type="spot" time="89.584" val="90" />
+  <Event type="spot" time="89.923" val="90" />
+  <Event type="spot" time="89.923" val="30" />
   <Event type="time" time="90.262" val="0" />
-  <Event type="time" time="90.262" val="-1" />
-  <Event type="time" time="90.94" val="-1" />
+  <Event type="time" time="90.262" val="-2" />
+  <Event type="spot" time="90.262" val="30" />
+  <Event type="spot" time="90.262" val="90" />
+  <Event type="spot" time="90.601" val="90" />
+  <Event type="spot" time="90.601" val="30" />
+  <Event type="time" time="90.94" val="-2" />
   <Event type="time" time="90.94" val="1" />
-  <Event type="spot" time="90.94" val="40" />
-  <Event type="spot" time="91.28" val="0" />
+  <Event type="size" time="90.94" val="70" />
+  <Event type="size" time="90.94" val="100" />
+  <Event type="spot" time="90.94" val="30" />
+  <Event type="spot" time="90.94" val="0" />
   <Event type="spin" time="92.976" val="0" />
   <Event type="spin" time="92.976" val="4" />
   <Event type="size" time="92.976" val="100" />
@@ -452,7 +492,7 @@
   <Event type="bloom" time="92.976" val="16" />
   <Event type="size" time="93.281" val="100" />
   <Event type="dist" time="93.654" val="0" />
-  <Event type="dist" time="93.654" val="-20" />
+  <Event type="dist" time="93.654" val="-18" />
   <Event type="chrom" time="93.654" val="0" />
   <Event type="chrom" time="93.654" val="14" />
   <Event type="dist" time="93.993" val="0" />
@@ -462,7 +502,7 @@
   <Event type="bloom" time="94.332" val="0" />
   <Event type="size" time="94.637" val="100" />
   <Event type="dist" time="95.011" val="0" />
-  <Event type="dist" time="95.011" val="-20" />
+  <Event type="dist" time="95.011" val="-18" />
   <Event type="chrom" time="95.011" val="6" />
   <Event type="chrom" time="95.011" val="14" />
   <Event type="dist" time="95.35" val="0" />
@@ -473,7 +513,7 @@
   <Event type="size" time="95.689" val="92" />
   <Event type="size" time="95.994" val="100" />
   <Event type="dist" time="96.367" val="0" />
-  <Event type="dist" time="96.367" val="-20" />
+  <Event type="dist" time="96.367" val="-18" />
   <Event type="chrom" time="96.367" val="6" />
   <Event type="chrom" time="96.367" val="14" />
   <Event type="dist" time="96.706" val="0" />
@@ -482,7 +522,7 @@
   <Event type="size" time="97.046" val="92" />
   <Event type="size" time="97.351" val="100" />
   <Event type="dist" time="97.724" val="0" />
-  <Event type="dist" time="97.724" val="-20" />
+  <Event type="dist" time="97.724" val="-18" />
   <Event type="chrom" time="97.724" val="6" />
   <Event type="chrom" time="97.724" val="14" />
   <Event type="dist" time="98.063" val="0" />
@@ -493,7 +533,7 @@
   <Event type="size" time="98.402" val="92" />
   <Event type="size" time="98.708" val="100" />
   <Event type="dist" time="99.081" val="0" />
-  <Event type="dist" time="99.081" val="-20" />
+  <Event type="dist" time="99.081" val="-18" />
   <Event type="chrom" time="99.081" val="6" />
   <Event type="chrom" time="99.081" val="14" />
   <Event type="dist" time="99.42" val="0" />
@@ -502,7 +542,7 @@
   <Event type="size" time="99.759" val="92" />
   <Event type="size" time="100.064" val="100" />
   <Event type="dist" time="100.437" val="0" />
-  <Event type="dist" time="100.437" val="-20" />
+  <Event type="dist" time="100.437" val="-18" />
   <Event type="chrom" time="100.437" val="6" />
   <Event type="chrom" time="100.437" val="14" />
   <Event type="dist" time="100.777" val="0" />
@@ -513,7 +553,7 @@
   <Event type="size" time="101.116" val="92" />
   <Event type="size" time="101.421" val="100" />
   <Event type="dist" time="101.794" val="0" />
-  <Event type="dist" time="101.794" val="-20" />
+  <Event type="dist" time="101.794" val="-18" />
   <Event type="chrom" time="101.794" val="6" />
   <Event type="chrom" time="101.794" val="14" />
   <Event type="dist" time="102.133" val="0" />
@@ -522,20 +562,20 @@
   <Event type="size" time="102.472" val="92" />
   <Event type="size" time="102.778" val="100" />
   <Event type="dist" time="103.151" val="0" />
-  <Event type="dist" time="103.151" val="-20" />
+  <Event type="dist" time="103.151" val="-18" />
   <Event type="chrom" time="103.151" val="6" />
   <Event type="chrom" time="103.151" val="14" />
   <Event type="dist" time="103.49" val="0" />
   <Event type="chrom" time="103.49" val="6" />
   <Event type="spin" time="103.829" val="-4" />
-  <Event type="spin" time="103.829" val="4" />
+  <Event type="spin" time="103.829" val="-3" />
   <Event type="size" time="103.829" val="100" />
   <Event type="size" time="103.829" val="92" />
   <Event type="bloom" time="103.829" val="0" />
   <Event type="bloom" time="103.829" val="16" />
   <Event type="size" time="104.134" val="100" />
   <Event type="dist" time="104.507" val="0" />
-  <Event type="dist" time="104.507" val="-20" />
+  <Event type="dist" time="104.507" val="-18" />
   <Event type="chrom" time="104.507" val="6" />
   <Event type="chrom" time="104.507" val="14" />
   <Event type="dist" time="104.847" val="0" />
@@ -545,18 +585,16 @@
   <Event type="bloom" time="105.186" val="0" />
   <Event type="size" time="105.491" val="100" />
   <Event type="dist" time="105.864" val="0" />
-  <Event type="dist" time="105.864" val="-20" />
+  <Event type="dist" time="105.864" val="-18" />
   <Event type="chrom" time="105.864" val="6" />
   <Event type="chrom" time="105.864" val="14" />
   <Event type="dist" time="106.203" val="0" />
   <Event type="chrom" time="106.203" val="6" />
-  <Event type="spin" time="106.542" val="4" />
-  <Event type="spin" time="106.542" val="-4" />
   <Event type="size" time="106.542" val="100" />
   <Event type="size" time="106.542" val="92" />
   <Event type="size" time="106.848" val="100" />
   <Event type="dist" time="107.221" val="0" />
-  <Event type="dist" time="107.221" val="-20" />
+  <Event type="dist" time="107.221" val="-18" />
   <Event type="chrom" time="107.221" val="6" />
   <Event type="chrom" time="107.221" val="14" />
   <Event type="dist" time="107.56" val="0" />
@@ -565,18 +603,25 @@
   <Event type="size" time="107.899" val="92" />
   <Event type="size" time="108.204" val="100" />
   <Event type="dist" time="108.578" val="0" />
-  <Event type="dist" time="108.578" val="-20" />
+  <Event type="dist" time="108.578" val="-18" />
   <Event type="chrom" time="108.578" val="6" />
   <Event type="chrom" time="108.578" val="14" />
   <Event type="dist" time="108.917" val="0" />
   <Event type="chrom" time="108.917" val="6" />
-  <Event type="spin" time="109.256" val="-4" />
+  <Event type="spin" time="109.188" val="-3" />
+  <Event type="time" time="109.256" val="1" />
+  <Event type="time" time="109.256" val="0" />
+  <Event type="spin" time="109.256" val="-3" />
   <Event type="spin" time="109.256" val="0" />
-  <Event type="size" time="109.256" val="100" />
-  <Event type="size" time="109.256" val="92" />
-  <Event type="size" time="109.561" val="100" />
+  <Event type="time" time="109.425" val="0" />
+  <Event type="time" time="109.425" val="1" />
+  <Event type="time" time="109.595" val="1" />
+  <Event type="time" time="109.595" val="0" />
+  <Event type="time" time="109.765" val="0" />
+  <Event type="time" time="109.765" val="1" />
+  <Event type="time" time="109.934" val="1" />
   <Event type="dist" time="109.934" val="0" />
-  <Event type="dist" time="109.934" val="-20" />
+  <Event type="dist" time="109.934" val="-18" />
   <Event type="chrom" time="109.934" val="6" />
   <Event type="chrom" time="109.934" val="14" />
   <Event type="dist" time="110.273" val="0" />
@@ -586,14 +631,17 @@
   <Event type="size" time="110.918" val="100" />
   <Event type="time" time="111.291" val="1" />
   <Event type="time" time="111.291" val="0.5" />
+  <Event type="size" time="111.291" val="100" />
   <Event type="chrom" time="111.291" val="6" />
   <Event type="chrom" time="111.291" val="0" />
   <Event type="blur" time="111.291" val="0" />
   <Event type="blur" time="111.291" val="5" />
+  <Event type="size" time="112.648" val="115" />
   <Event type="blur" time="113.326" val="5" />
   <Event type="time" time="113.665" val="0.5" />
   <Event type="time" time="114.004" val="1" />
   <Event type="spin" time="114.004" val="0" />
+  <Event type="size" time="114.004" val="100" />
   <Event type="dist" time="114.004" val="0" />
   <Event type="dist" time="114.004" val="-8" />
   <Event type="blur" time="114.004" val="0" />
@@ -644,17 +692,32 @@
   <Bullet time="4.112" en="8" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="4.79" en="3" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="5.468" en="6" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="29.889" en="7" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="6" />
-  <Bullet time="35.316" en="6" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="6" />
-  <Bullet time="39.047" en="1" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.09" offset="50,-50" speed="8,8" size="0.9,0.9" lyr="5" />
-  <Bullet time="40.403" en="2" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.09" offset="-50,50" speed="8,8" size="0.9,0.9" lyr="5" />
-  <Bullet time="41.76" en="3" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.09" offset="50,-50" speed="8,8" size="0.9,0.9" lyr="5" />
-  <Bullet time="43.117" en="4" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.09" offset="-50,50" speed="8,8" size="0.9,0.9" lyr="5" />
+  <Bullet time="19.375" en="4" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="22.088" en="5" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="24.801" en="6" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="27.515" en="7" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="28.193" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="29.55" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="30.907" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="32.263" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="33.62" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="34.977" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="36.333" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="37.69" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="38.708" en="1" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="39.386" en="2" patt="stream" type="arrow" col="3" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="40.064" en="3" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="40.743" en="4" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="41.421" en="5" patt="stream" type="arrow" col="3" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="42.099" en="6" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="42.778" en="7" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="43.456" en="8" patt="stream" type="arrow" col="3" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="44.134" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
+  <Bullet time="44.134" en="1" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="44.446" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="44.474" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="44.474" en="5" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.09" offset="50,-50" speed="8,8" size="0.9,0.9" lyr="5" />
   <Bullet time="44.813" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="44.813" en="2" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="45.125" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="45.152" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
   <Bullet time="45.491" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
@@ -668,14 +731,50 @@
   <Bullet time="48.883" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
   <Bullet time="49.195" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="49.448" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-  <Bullet time="70.251" en="1" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="45,-45" lyr="7" />
-  <Bullet time="75.678" en="2" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="-45,45" lyr="7" />
+  <Bullet time="49.561" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="49.9" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="50.24" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="50.579" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="50.918" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="51.257" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="51.596" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="51.935" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="52.275" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="52.614" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="52.953" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="53.292" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="53.631" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="53.97" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="54.31" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="54.649" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="54.988" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="55.327" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="55.666" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="56.005" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="56.345" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="56.684" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="57.023" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="57.362" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="57.701" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="58.041" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="58.38" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="58.719" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="59.058" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="59.397" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="59.736" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="60.076" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="60.754" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="63.467" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="66.181" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="68.894" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="70.251" en="1" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="50,-50" lyr="8" />
+  <Bullet time="75.678" en="4" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="-50,50" lyr="8" />
   <Bullet time="83.139" en="1,5" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
   <Bullet time="85.853" en="2,6" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
   <Bullet time="87.549" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
   <Bullet time="87.861" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="87.888" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="88.227" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+  <Bullet time="88.227" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
   <Bullet time="88.539" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="88.566" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
   <Bullet time="88.566" en="3,7" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
@@ -690,8 +789,32 @@
   <Bullet time="92.297" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
   <Bullet time="92.609" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="92.862" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-  <Bullet time="105.186" en="7" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="6" />
-  <Bullet time="107.899" en="6" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="6" />
+  <Bullet time="95.011" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="95.18" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="95.35" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="95.519" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="97.724" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="97.894" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="98.063" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="98.233" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="100.437" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="100.607" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="100.777" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="100.946" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="103.151" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="103.32" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="103.49" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="103.66" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="103.829" en="1" patt="stream" type="arrow" col="2" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="104.507" en="8" patt="stream" type="arrow" col="3" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="105.186" en="7" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="105.186" en="7" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
+  <Bullet time="105.864" en="6" patt="stream" type="arrow" col="2" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="106.542" en="5" patt="stream" type="arrow" col="3" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="107.221" en="4" patt="stream" type="arrow" col="4" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="107.899" en="3" patt="stream" type="arrow" col="2" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
+  <Bullet time="107.899" en="6" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
+  <Bullet time="108.578" en="2" patt="stream" type="arrow" col="3" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="109.256" en="1" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
   <Bullet time="109.568" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="109.595" en="4" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
@@ -699,7 +822,7 @@
   <Bullet time="110.246" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="110.273" en="7" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
   <Bullet time="110.613" en="2" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-  <Bullet time="110.613" en="5" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="6" />
+  <Bullet time="110.613" en="5" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
   <Bullet time="110.925" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="111.291" en="1" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="111.969" en="4" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
@@ -817,41 +940,148 @@
   </PrefabMaster>
   <Prefab ID="1" time="6.147" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="2" time="17" offset="0" totalDur="10.854" lyr="1" />
-  <Prefab ID="2" time="27.854" offset="0" totalDur="10.854" lyr="1" />
+  <Prefab ID="1" time="27.854" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="2" time="38.708" offset="0" totalDur="5.427" lyr="1" />
-  <Prefab ID="3" time="49.561" offset="0" totalDur="10.854" lyr="1" />
+  <Prefab ID="5" time="49.561" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="3" time="60.415" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="3" time="71.268" offset="0" totalDur="10.854" lyr="1" />
-  <Prefab ID="3" time="82.122" offset="0" totalDur="5.427" lyr="1" />
+  <Prefab ID="2" time="82.122" offset="0" totalDur="5.427" lyr="1" />
   <Prefab ID="4" time="92.976" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="4" time="103.829" offset="0" totalDur="5.427" lyr="1" />
   <Prefab ID="5" time="114.683" offset="0" totalDur="5.427" lyr="1" />
   <Filter time="0.042" filter="grayscale" int="100" dur="6.105" fade="0,2.035" lyr="1" />
-  <Filter time="46.169" filter="invert" int="100" dur="1.357" fade="0,0" lyr="2" />
-  <Filter time="47.526" filter="exposed" int="100" dur="0.339" fade="0,0.339" lyr="2" />
-  <Filter time="60.415" filter="bleak" int="50" dur="10.854" fade="0.678,0.678" lyr="1" />
+  <Filter time="27.854" filter="honey" int="35" dur="10.854" fade="0.678,0.678" lyr="1" />
+  <Filter time="46.169" filter="invert" int="100" dur="1.018" fade="0,0" lyr="2" />
+  <Filter time="47.187" filter="exposed" int="100" dur="0.339" fade="0,0.339" lyr="2" />
+  <Filter time="60.415" filter="redder" int="30" dur="10.854" fade="0.678,0.678" lyr="1" />
   <Filter time="89.584" filter="invert" int="100" dur="1.357" fade="0,0" lyr="2" />
   <Filter time="90.94" filter="exposed" int="100" dur="0.339" fade="0,0.339" lyr="2" />
-  <Filter time="90.94" filter="redder" int="40" dur="20.35" fade="0.678,0.678" lyr="1" />
+  <Filter time="92.976" filter="redder" int="45" dur="2.713" fade="0,0" lyr="1" />
+  <Filter time="95.689" filter="honey" int="45" dur="2.713" fade="0,0" lyr="1" />
+  <Filter time="98.402" filter="glare" int="45" dur="2.713" fade="0,0" lyr="1" />
+  <Filter time="101.116" filter="poster" int="45" dur="2.713" fade="0,0" lyr="1" />
+  <Filter time="103.829" filter="poster" int="50" dur="5.427" fade="0,0" lyr="1" />
   <Filter time="111.291" filter="grayscale" int="80" dur="2.713" fade="0.339,0.339" lyr="1" />
   <Filter time="120.109" filter="grayscale" int="100" dur="5.427" fade="2.713,0" lyr="1" />
+  <ArenaAngle time="27.854" angle="6" lyr="5" />
+  <ArenaAngle time="33.281" angle="-6" lyr="5" />
+  <ArenaAngle time="38.708" angle="0" lyr="5" />
+  <ArenaAngle time="71.268" angle="8" lyr="5" />
+  <ArenaAngle time="76.695" angle="-8" lyr="5" />
+  <ArenaAngle time="82.122" angle="0" lyr="5" />
+  <Text time="0.042" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="0.72" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="6" lyr="4" />
+  <Text time="1.398" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="12" lyr="4" />
+  <Text time="2.077" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="18" lyr="4" />
+  <Text time="2.755" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="24" lyr="4" />
+  <Text time="3.433" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="30" lyr="4" />
+  <Text time="4.112" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="36" lyr="4" />
+  <Text time="4.79" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="42" lyr="4" />
+  <Text time="5.468" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="48" lyr="4" />
+  <Text time="6.147" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="7.503" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="20" lyr="4" />
+  <Text time="8.86" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="40" lyr="4" />
+  <Text time="10.217" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="60" lyr="4" />
+  <Text time="11.574" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="80" lyr="4" />
+  <Text time="12.93" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="100" lyr="4" />
+  <Text time="14.287" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="120" lyr="4" />
+  <Text time="15.644" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="140" lyr="4" />
+  <Text time="17" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="17.679" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="345" lyr="4" />
+  <Text time="18.357" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="330" lyr="4" />
+  <Text time="19.035" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="315" lyr="4" />
+  <Text time="19.714" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="300" lyr="4" />
+  <Text time="20.392" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="285" lyr="4" />
+  <Text time="21.07" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="270" lyr="4" />
+  <Text time="21.749" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="255" lyr="4" />
+  <Text time="22.427" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="240" lyr="4" />
+  <Text time="23.106" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="225" lyr="4" />
+  <Text time="23.784" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="210" lyr="4" />
+  <Text time="24.462" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="195" lyr="4" />
+  <Text time="25.141" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="180" lyr="4" />
+  <Text time="25.819" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="165" lyr="4" />
+  <Text time="26.497" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="150" lyr="4" />
+  <Text time="27.176" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62714" font="alfa slab one white" purp="always_on" angle="135" lyr="4" />
+  <Text time="38.708" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="39.386" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="30" lyr="4" />
+  <Text time="40.064" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="60" lyr="4" />
+  <Text time="40.743" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="90" lyr="4" />
+  <Text time="41.421" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="120" lyr="4" />
+  <Text time="42.099" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="150" lyr="4" />
+  <Text time="42.778" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="180" lyr="4" />
+  <Text time="43.456" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="210" lyr="4" />
+  <Text time="44.134" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="240" lyr="4" />
+  <Text time="44.813" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="270" lyr="4" />
+  <Text time="45.491" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="300" lyr="4" />
+  <Text time="49.561" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="50.24" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="8" lyr="4" />
+  <Text time="50.918" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="16" lyr="4" />
+  <Text time="51.596" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="24" lyr="4" />
+  <Text time="52.275" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="32" lyr="4" />
+  <Text time="52.953" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="40" lyr="4" />
+  <Text time="53.631" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="48" lyr="4" />
+  <Text time="54.31" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="56" lyr="4" />
+  <Text time="54.988" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="64" lyr="4" />
+  <Text time="55.666" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="72" lyr="4" />
+  <Text time="56.345" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="80" lyr="4" />
+  <Text time="57.023" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="88" lyr="4" />
+  <Text time="57.701" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="96" lyr="4" />
+  <Text time="58.38" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="104" lyr="4" />
+  <Text time="59.058" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="112" lyr="4" />
+  <Text time="59.736" txt="*" size="190,190" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62712" font="alfa slab one white" purp="always_on" angle="120" lyr="4" />
+  <Text time="92.976" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="93.654" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="335" lyr="4" />
+  <Text time="94.332" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="310" lyr="4" />
+  <Text time="95.011" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="285" lyr="4" />
+  <Text time="95.689" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="260" lyr="4" />
+  <Text time="96.367" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="235" lyr="4" />
+  <Text time="97.046" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="210" lyr="4" />
+  <Text time="97.724" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="185" lyr="4" />
+  <Text time="98.402" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="160" lyr="4" />
+  <Text time="99.081" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="135" lyr="4" />
+  <Text time="99.759" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="110" lyr="4" />
+  <Text time="100.437" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="85" lyr="4" />
+  <Text time="101.116" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="60" lyr="4" />
+  <Text time="101.794" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="35" lyr="4" />
+  <Text time="102.472" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="10" lyr="4" />
+  <Text time="103.151" txt="*" size="170,170" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62718" font="alfa slab one white" purp="always_on" angle="345" lyr="4" />
+  <Text time="111.291" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="111.969" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="4" lyr="4" />
+  <Text time="112.648" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="8" lyr="4" />
+  <Text time="113.326" txt="*" size="150,150" dur="0.698" pos="0,0" fade="0,0" just="c" col="FFB62710" font="alfa slab one white" purp="always_on" angle="12" lyr="4" />
+  <Text time="114.004" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="0" lyr="4" />
+  <Text time="115.361" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="10" lyr="4" />
+  <Text time="116.718" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="20" lyr="4" />
+  <Text time="118.074" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="30" lyr="4" />
+  <Text time="119.431" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="40" lyr="4" />
+  <Text time="120.788" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="50" lyr="4" />
+  <Text time="122.145" txt="*" size="150,150" dur="1.377" pos="0,0" fade="0,0" just="c" col="FFB6270C" font="alfa slab one white" purp="always_on" angle="60" lyr="4" />
   <Text time="0.72" txt="ALL SPICE" size="16,16" dur="4.748" pos="0,0" fade="1,1" just="c" col="FFFFFF60" font="alfa slab one white" purp="always_on" lyr="3" />
+  <Text time="6.147" txt="grind" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="17" txt="shake" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="27.854" txt="grill" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="38.708" txt="stir" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
   <Text time="46.169" txt="..." size="20,20" dur="1.357" pos="0,0" fade="0,0.3" just="c" col="FFFFFF60" font="alfa slab one white" purp="always_on" lyr="3" />
+  <Text time="49.561" txt="spice rain" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="60.415" txt="boil" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="71.268" txt="knives" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
+  <Text time="82.122" txt="taste test - touch the hugs" size="7,7" dur="2.035" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
   <Text time="89.584" txt="..." size="20,20" dur="1.357" pos="0,0" fade="0,0.3" just="c" col="FFFFFF60" font="alfa slab one white" purp="always_on" lyr="3" />
+  <Text time="92.976" txt="full flavour" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
   <Text time="120.109" txt="thanks for playing" size="8,8" dur="4.07" pos="0,0" fade="1,1.5" just="c" col="FFFFFF60" font="noto none" purp="always_on" lyr="3" />
-  <Editor grid="4" snap="True" layerNames="Groove prefabs|Kicks|Snares|Hats|Streams|Homing|Lasers|Boomerangs|Ambient|Hearts+hugs|" extraLayers="Filters|Flash filters|Text|Extra 4|Extra 5|Extra 6|Extra 7|Extra 8|Extra 9|Extra 10|" />
+  <Editor grid="4" snap="True" layerNames="Groove prefabs|Kicks|Snares|Hats|Rain+boil|Pepper+grill|Relay streams|Lasers+homing|Ambient|Hearts+hugs|" extraLayers="Filters|Flash filters|Text|Spice-star art|Arena tilt|Extra 6|Extra 7|Extra 8|Extra 9|Extra 10|" />
   <Bookmark time="0.72" col="40A4D8" label="Intro" prac="True" />
-  <Bookmark time="6.147" col="33BEB8" label="Verse 1" prac="True" />
-  <Bookmark time="17" col="B2C225" label="+ hats" prac="True" />
-  <Bookmark time="27.854" col="FECC2F" label="+ homing" prac="True" />
-  <Bookmark time="38.708" col="F9A228" label="+ streams" prac="True" />
+  <Bookmark time="6.147" col="33BEB8" label="Grind" prac="True" />
+  <Bookmark time="17" col="B2C225" label="Shake" prac="True" />
+  <Bookmark time="27.854" col="FECC2F" label="Grill" prac="True" />
+  <Bookmark time="38.708" col="F9A228" label="Stir" prac="True" />
   <Bookmark time="46.169" col="FFFFFF" label="Stop" prac="True" />
-  <Bookmark time="49.561" col="F6621F" label="Verse 2" prac="True" />
-  <Bookmark time="60.415" col="DB3838" label="Hurricane" prac="True" />
-  <Bookmark time="71.268" col="EE657A" label="Lasers" prac="True" />
-  <Bookmark time="82.122" col="A363D9" label="Hugs" prac="True" />
+  <Bookmark time="49.561" col="F6621F" label="Spice rain" prac="True" />
+  <Bookmark time="60.415" col="DB3838" label="Boil" prac="True" />
+  <Bookmark time="71.268" col="EE657A" label="Knives" prac="True" />
+  <Bookmark time="82.122" col="A363D9" label="Taste test" prac="True" />
   <Bookmark time="89.584" col="FFFFFF" label="Stop 2" prac="True" />
-  <Bookmark time="92.976" col="DB3838" label="Verse 3" prac="True" />
+  <Bookmark time="92.976" col="DB3838" label="Full flavour" prac="True" />
   <Bookmark time="111.291" col="40A4D8" label="Breather" prac="True" />
   <Bookmark time="114.004" col="33BEB8" label="Outro" prac="True" />
 </Song>
