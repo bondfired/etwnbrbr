@@ -1,0 +1,87 @@
+<Song>
+  <Info game="1.1.3" level="1" />
+  <Colors bg1="2A1A10" bg2="E8B86D" outline="2A1A10" floor="F3D9A4" score="FFF4E0" arrow="FFF4E0" bubble="C98B4A" floorA="22" scoreA="0" outA="100" solid="True" />
+  <Settings by="Claude" en="4" enDisplay="classic" flare="beam" flareFit="True" diff="0" customDiff="calibration" notes="Kick = bubble from the bottom, snare = arrows from all 4. Which lettered section feels most in time?" bg="clouds" hearts="False" />
+  <Music preview="20" startAt="0" fadeIn="0" fadeOut="2" endAt="70.734" />
+  <Bullet time="12.066" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="12.465" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="13.826" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="14.229" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="15.594" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="15.993" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="17.354" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="17.757" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="19.172" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="19.571" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="20.932" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="21.335" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="22.7" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="23.099" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="24.46" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="24.863" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="26.278" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="26.677" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="28.038" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="28.441" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="29.806" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="30.206" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="31.566" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="31.97" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="33.384" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="33.784" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="35.144" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="35.548" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="36.912" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="37.312" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="38.672" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="39.076" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="40.49" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="40.89" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="42.251" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="42.654" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="44.019" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="44.418" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="45.779" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="46.182" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="47.597" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="47.996" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="49.357" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="49.76" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="51.125" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="51.524" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="52.885" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="53.288" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="54.703" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="55.102" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="56.463" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="56.866" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="58.231" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="58.63" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="59.991" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="60.395" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="61.809" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="62.209" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="63.569" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="63.973" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="65.337" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="65.737" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Bullet time="67.097" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
+  <Bullet time="67.501" en="1-4" patt="normal" type="arrow" aim="center" speed="3,3" lyr="2" />
+  <Text time="12.284" txt="A   -250 ms (earlier)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="19.34" txt="B   -200 ms (earlier)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="26.396" txt="C   -150 ms (earlier)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="33.453" txt="D   -100 ms (earlier)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="40.509" txt="E   -50 ms (earlier)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="47.565" txt="F   0 ms (as shipped)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="54.621" txt="G   +50 ms (later)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Text time="61.678" txt="H   +100 ms (later)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
+  <Editor grid="4" snap="True" layerNames="Kicks|Snares|" extraLayers="Labels|" />
+  <Bookmark time="11.984" col="0" label="A: -250 ms (earlier)" prac="True" />
+  <Bookmark time="19.04" col="1" label="B: -200 ms (earlier)" prac="True" />
+  <Bookmark time="26.096" col="2" label="C: -150 ms (earlier)" prac="True" />
+  <Bookmark time="33.153" col="3" label="D: -100 ms (earlier)" prac="True" />
+  <Bookmark time="40.209" col="0" label="E: -50 ms (earlier)" prac="True" />
+  <Bookmark time="47.265" col="1" label="F: 0 ms (as shipped)" prac="True" />
+  <Bookmark time="54.321" col="2" label="G: +50 ms (later)" prac="True" />
+  <Bookmark time="61.378" col="3" label="H: +100 ms (later)" prac="True" />
+</Song>

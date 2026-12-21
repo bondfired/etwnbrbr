@@ -13,6 +13,7 @@ import os, shutil
 import numpy as np
 
 BPM, DB0 = 136.05, 1.6996
+SHIFT_MS = 0   # global timing shift from the offset test (negative = everything earlier)
 P = 60 / BPM
 LENGTH = 302.6
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -381,6 +382,13 @@ settings = dict(by="Claude", en="4", enDisplay="classic", flare="beam", flareFit
                 notes="A biscuit's day in 4 emitters: dough, cracker, cookie cutter, chocolate chips (hide behind them), oven, cooling rack, sugar shaker, dunk, crumble, golden brown, tea party. Every melody note steers a shot.",
                 bg="clouds", hearts="True")
 
+def shift(items):
+    for a in items:
+        a["time"] = f(max(0.0, float(a["time"]) + SHIFT_MS / 1000))
+if SHIFT_MS:
+    shift(bullets); shift(filters); shift(texts); shift(arts); shift(domes); shift(prefabs)
+    for t in tr.values(): shift(t.keys)
+    books = [(n, b + SHIFT_MS / 1000 / P, c) for n, b, c in books]
 bullets.sort(key=lambda a: float(a["time"]))
 moved = unstack(bullets) + unstack(filters + texts + arts + domes)
 events = sorted((k for t in tr.values() for k in t.keys), key=lambda a: float(a["time"]))

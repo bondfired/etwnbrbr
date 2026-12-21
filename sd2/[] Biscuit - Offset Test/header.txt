@@ -1,0 +1,5 @@
+title|Biscuit Offset Test
+artist|Unknown
+length|70.734
+bpm|136.05
+firstBeat|1.7

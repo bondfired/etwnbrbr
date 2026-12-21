@@ -111,3 +111,7 @@ Big Shot, Purge My Existence, Odyssey). Studied for technique only.
 - **Extreme events are normal in hard levels:** time warp -10..6, spin up to ±50 for flashes.
 - **More filter names:** moonlight (very popular), polar, pastel, shift_left, iso_blue.
 - Typical speeds stay around 4-8 even in hard levels; the difficulty comes from patterns, not raw speed.
+
+## Timing / offset (measured)
+- Cross-correlating bullet times with each level's own audio onsets: the official reference levels sit anywhere from -165 to +60 ms (no fixed convention). Biscuit and All Spice sit at +25 ms (bullets ~15 ms after the attack start), i.e. aligned in the audio.
+- If a level *feels* off in game, it's playback latency on the player's setup: use the offset test level (`gen_offset_test.py`), then set `SHIFT_MS` in the generator.
