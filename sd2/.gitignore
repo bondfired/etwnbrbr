@@ -4,3 +4,4 @@ music.mp3
 feat.npz
 *.ogg
 *.npz
+__pycache__/
