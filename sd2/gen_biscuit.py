@@ -417,3 +417,9 @@ if not os.path.exists(os.path.join(OUT, "music.ogg")):
     shutil.copy(SONG, os.path.join(OUT, "music.ogg"))
 print(f"loose bullets {len(bullets)}, prefab instances {len(prefabs)}, events {len(events)}, "
       f"filters {len(filters)}, domes {len(domes)}, texts {len(arts) + len(texts)}, moved {moved}")
+
+from check_level import check   # refuse to ship a level with a format no working level has
+_err, _ = check(OUT)
+if _err:
+    raise SystemExit("format check failed:\n  " + "\n  ".join(_err))
+print("format check OK")

@@ -1,6 +1,6 @@
 <Song>
   <Info game="1.1.3" level="1" />
-  <Colors bg1="2A1A10" bg2="E8B86D" outline="2A1A10" floor="F3D9A4" score="FFF4E0" arrow="FFF4E0" bubble="C98B4A" floorA="22" scoreA="0" outA="100" solid="True" />
+  <Colors bg1="2A1A10" bg2="E8B86D" outline="2A1A10" floor="F3D9A4" score="FFF4E0" arrow="FFF4E0" arrow_2="E8B86D" arrow_3="7A4A2A" arrow_4="9FD3E6" homing="9FD3E6" homing_2="E8B86D" homing_3="7A4A2A" homing_4="FFF4E0" bubble="C98B4A" bubble_2="E8B86D" bubble_3="7A4A2A" bubble_4="9FD3E6" hug="FFF4E0" hug_2="E8B86D" hug_3="9FD3E6" hug_4="7A4A2A" bigHug="FFF4E0" bigHug_2="E8B86D" bigHug_3="9FD3E6" bigHug_4="7A4A2A" plus="FFF4E0" plus_2="E8B86D" plus_3="7A4A2A" plus_4="9FD3E6" laser="FFF4E0" laser_2="E8562A" laser_3="F2A93B" laser_4="9FD3E6" ripple="9FD3E6" ripple_2="E8B86D" ripple_3="FFF4E0" ripple_4="9FD3E6" rubber="E8B86D" rubber_2="7A4A2A" rubber_3="9FD3E6" rubber_4="FFF4E0" floorA="22" scoreA="0" outA="100" solid="True" />
   <Settings by="Claude" en="4" enDisplay="classic" flare="beam" flareFit="True" diff="0" customDiff="calibration" notes="Kick = bubble from the bottom, snare = arrows from all 4. Which lettered section feels most in time?" bg="clouds" hearts="False" />
   <Music preview="20" startAt="0" fadeIn="0" fadeOut="2" endAt="70.734" />
   <Bullet time="12.066" en="3" patt="normal" type="bubble" aim="center" speed="3,3" lyr="1" />
@@ -75,13 +75,13 @@
   <Text time="47.565" txt="F   0 ms (as shipped)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
   <Text time="54.621" txt="G   +50 ms (later)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
   <Text time="61.678" txt="H   +100 ms (later)" size="7,7" dur="6.856" pos="0,-38" fade="0.2,0.2" just="c" col="FFF4E0C0" font="fredoka one none" purp="always_on" lyr="1" />
-  <Editor grid="4" snap="True" layerNames="Kicks|Snares|" extraLayers="Labels|" />
-  <Bookmark time="11.984" col="0" label="A: -250 ms (earlier)" prac="True" />
-  <Bookmark time="19.04" col="1" label="B: -200 ms (earlier)" prac="True" />
-  <Bookmark time="26.096" col="2" label="C: -150 ms (earlier)" prac="True" />
-  <Bookmark time="33.153" col="3" label="D: -100 ms (earlier)" prac="True" />
-  <Bookmark time="40.209" col="0" label="E: -50 ms (earlier)" prac="True" />
-  <Bookmark time="47.265" col="1" label="F: 0 ms (as shipped)" prac="True" />
-  <Bookmark time="54.321" col="2" label="G: +50 ms (later)" prac="True" />
-  <Bookmark time="61.378" col="3" label="H: +100 ms (later)" prac="True" />
+  <Editor grid="4" snap="True" layerNames="Kicks|Snares|Layer 3|Layer 4|Layer 5|Layer 6|Layer 7|Layer 8|Layer 9|Layer 10|" extraLayers="Labels|Extra 2|Extra 3|Extra 4|Extra 5|Extra 6|Extra 7|Extra 8|Extra 9|Extra 10|" />
+  <Bookmark time="11.984" col="F3D9A4" label="A: -250 ms (earlier)" prac="True" />
+  <Bookmark time="19.04" col="E8B86D" label="B: -200 ms (earlier)" prac="True" />
+  <Bookmark time="26.096" col="C98B4A" label="C: -150 ms (earlier)" prac="True" />
+  <Bookmark time="33.153" col="9FD3E6" label="D: -100 ms (earlier)" prac="True" />
+  <Bookmark time="40.209" col="F3D9A4" label="E: -50 ms (earlier)" prac="True" />
+  <Bookmark time="47.265" col="E8B86D" label="F: 0 ms (as shipped)" prac="True" />
+  <Bookmark time="54.321" col="C98B4A" label="G: +50 ms (later)" prac="True" />
+  <Bookmark time="61.378" col="9FD3E6" label="H: +100 ms (later)" prac="True" />
 </Song>
