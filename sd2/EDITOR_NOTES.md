@@ -69,6 +69,8 @@ Built up from the dev's videos and from studying real community levels.
 
 ## Playtest results (Test 1)
 - rows = a straight line of bullets one behind another (confirmed by playtest).
+- **Speed:** 8 and 10 are too fast to react to. **Cap regular patterns at about 6**; faster only as rare, readable accents.
+- **8-emitter single-bullet rings** (speed 4): offset 0, 30 and 60 all felt about the same, and all were fine. A ring of single bullets is not the danger. What made v1 impossible was the fans (amount 3-6 per emitter), high speed, and stacking patterns.
 
 ## Layer conventions (my generators)
 - Layers are organisation only (confirmed: the game ignores them). Rule: **never two items at the same time on the same layer**, or the editor stacks their icons and you can only grab the top one. The generators auto-move collisions to the nearest free layer.
