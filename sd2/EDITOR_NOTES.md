@@ -17,6 +17,30 @@ Built up from the dev's videos and from studying real community levels.
 - Inferred: in XML, normal patterns still store pairs; the 2nd value is unused.
 - Confirmed: rows = a column of bullets in a line. Laser = beam across the arena (duration, offset, amount, spread; no speed).
 
+## Bullet behaviour (confirmed, Bullets tutorial)
+- **amount** = bullets fired at once; with spread 0 they overlap and look like one bullet.
+- **aim**: center, player, or world (world: offset 0 = straight up, 90 = right; ignores arena spin).
+- **par** (parallel): emitters fire parallel to each other instead of converging on the centre.
+- **stream**: offset, speed and spread are start → end pairs over the duration; amount stays constant.
+- **burst**: random spray. Speeds are random **between** the two speed values, inside the spread cone. Different every time.
+- **arrow, bubble**: plain dodge bullets (bubble = big).
+- **homing**: `life` = seconds it homes in on you (default 3).
+- **plus**: a **boomerang**. It flies out and gets pulled back; `pep` = pull strength (low pep = flies far, slow return).
+- **hug**: a bullet you **must touch**. If it leaves the arena untouched, it counts against your score.
+- **bigHug**: you must stay inside it to fill a meter; `life` = seconds needed.
+- **laser**: always a stream; **1 second harmless warm-up**, then it hurts. Amount + spread gives multiple beams; offset start→end sweeps.
+- **heart**: a collectible that gives an extra hit. No penalty for missing it; its colour can't be changed.
+- **error**: a legacy bullet from the first game.
+- Up to 4 colours per bullet type (`col` 2-4 picks the extra ones).
+- BPM and grid exist only for the editor; the game ignores them.
+
+## Project setup (confirmed, Setting Up tutorial)
+- The level folder name **must start with `[]`**; that's how the game spots a level. The XML name = the "working name" (one per difficulty; header.txt is shared).
+- OGG recommended. Difficulty: easy / normal / advanced / difficult / impossible / challenge, or custom text.
+- Challenges: clones (mirror, trail; amount), movement (normal, wrap, horizontal, vertical, progress, inside, outside), player size multiplier.
+- Visuals: backgrounds classic, tess, trees, clouds, echo, none (none uses bg2 as a gradient). Floor/score opacity, arena glow, solid bullets.
+- Locking: projects or difficulties can require grades, hearts or % from other levels.
+
 ## Extras
 - **Dome** (confirmed): a circle the **player cannot pass through**. Size 100 = the whole arena. Size is a pair: start → end, animated over the duration.
   - hard = bullets can't pass either; soft (dotted outline) = bullets pass, the player still can't.
