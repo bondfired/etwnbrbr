@@ -1,0 +1,5 @@
+title|Test 1 - Basics
+artist|Fatboy Slim
+length|41.838
+bpm|118.7
+firstBeat|0.389
