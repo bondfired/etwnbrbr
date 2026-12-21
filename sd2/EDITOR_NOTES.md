@@ -60,6 +60,16 @@ Built up from the dev's videos and from studying real community levels.
 - forced power (slow, shield, zip), clones, movement types (e.g. outside), player size, mirror/wrap etc. show as icons on the level ticket.
 - Level notes and artist website appear in level select.
 
+## Prefabs (confirmed, Prefabs tutorial)
+- Select a stretch of bullets (any layers) → "create prefab". The prefab repeats that pattern when dragged longer.
+- Double-click to edit inside; a change applies to every repeat and every linked copy (same ID; linked copies turn purple).
+- Ctrl+B breaks one back into its original layer; Ctrl+Shift+B breaks it back into all the layers it came from.
+- XML: `<PrefabMaster ID dur>` holds the bullets (times relative to the pattern start); `<Prefab ID time offset totalDur lyr>` places a repeating instance.
+- The dev builds most levels from prefabs. **Use them for repeating grooves: far less clutter, and edits to one bar update the whole section.**
+
+## Playtest results (Test 1)
+- rows = a straight line of bullets one behind another (confirmed by playtest).
+
 ## Layer conventions (my generators)
 - Layers are organisation only (confirmed: the game ignores them). Rule: **never two items at the same time on the same layer**, or the editor stacks their icons and you can only grab the top one. The generators auto-move collisions to the nearest free layer.
 - Ya Mama bullet layers: 1 Kicks, 2 Kick fans, 3 Snares, 4 Hats, 5 Ghost hats, 6 Streams, 7 Lanes+bursts, 8 Spirals+rings, 9 Homing+rubber, 10 Hearts+hugs.
