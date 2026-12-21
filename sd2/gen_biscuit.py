@@ -13,7 +13,7 @@ import os, shutil
 import numpy as np
 
 BPM, DB0 = 136.05, 1.6996
-SHIFT_MS = 0   # global timing shift from the offset test (negative = everything earlier)
+SHIFT_MS = 50  # global timing shift; the offset test (section G) felt best at +50 ms in game
 P = 60 / BPM
 LENGTH = 302.6
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -412,7 +412,7 @@ lines.append("</Song>")
 os.makedirs(OUT, exist_ok=True)
 open(os.path.join(OUT, "biscuit.xml"), "w").write("\n".join(lines) + "\n")
 open(os.path.join(OUT, "header.txt"), "w").write(
-    f"title|Biscuit\nartist|Unknown\nlength|{f(LENGTH)}\nbpm|{BPM}\nfirstBeat|{f(DB0)}")
+    f"title|Biscuit\nartist|Unknown\nlength|{f(LENGTH)}\nbpm|{BPM}\nfirstBeat|{f(DB0 + SHIFT_MS / 1000)}")
 if not os.path.exists(os.path.join(OUT, "music.ogg")):
     shutil.copy(SONG, os.path.join(OUT, "music.ogg"))
 print(f"loose bullets {len(bullets)}, prefab instances {len(prefabs)}, events {len(events)}, "

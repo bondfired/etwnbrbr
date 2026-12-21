@@ -115,3 +115,4 @@ Big Shot, Purge My Existence, Odyssey). Studied for technique only.
 ## Timing / offset (measured)
 - Cross-correlating bullet times with each level's own audio onsets: the official reference levels sit anywhere from -165 to +60 ms (no fixed convention). Biscuit and All Spice sit at +25 ms (bullets ~15 ms after the attack start), i.e. aligned in the audio.
 - If a level *feels* off in game, it's playback latency on the player's setup: use the offset test level (`gen_offset_test.py`), then set `SHIFT_MS` in the generator.
+- **Playtest result (confirmed):** on the user's setup, +50 ms (section G of the offset test) felt most in time. Biscuit ships with `SHIFT_MS = 50` (header firstBeat moved by the same 50 ms so the editor grid matches). **Default for new levels: build on the measured audio hits, then shift everything +50 ms.**
