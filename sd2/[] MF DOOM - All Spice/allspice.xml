@@ -689,18 +689,18 @@
   <Bullet time="2.077" en="4" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="3.433" en="7" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="4.79" en="2" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="19.375" en="4" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
-  <Bullet time="22.088" en="5" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
-  <Bullet time="24.801" en="6" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
-  <Bullet time="27.515" en="7" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
-  <Bullet time="28.193" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="29.55" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="30.907" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="32.263" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="33.62" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="34.977" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="36.333" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
-  <Bullet time="37.69" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="19.351" en="4" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="22.065" en="5" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="24.778" en="6" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="27.491" en="7" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
+  <Bullet time="28.163" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="30.015" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="30.876" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="32.729" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="33.59" en="1,5" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="35.442" en="2,6" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="36.303" en="3,7" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="-30,0" speed="8,8" size="0.9,0.9" lyr="6" />
+  <Bullet time="38.155" en="4,8" patt="normal" type="arrow" col="3" aim="center" rows="9" offset="30,0" speed="8,8" size="0.9,0.9" lyr="6" />
   <Bullet time="38.708" en="1" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="39.386" en="2" patt="stream" type="arrow" col="3" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="40.064" en="3" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
@@ -709,25 +709,23 @@
   <Bullet time="42.099" en="6" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="42.778" en="7" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="43.456" en="8" patt="stream" type="arrow" col="3" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
-  <Bullet time="44.134" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
   <Bullet time="44.134" en="1" patt="stream" type="arrow" col="4" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
-  <Bullet time="44.446" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="44.474" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="44.813" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="44.443" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="44.594" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="44.808" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
   <Bullet time="44.813" en="2" patt="stream" type="arrow" col="2" aim="center" dur="1.357" rate="0.1" offset="55,-55" speed="8,8" size="0.8,0.8" lyr="7" />
-  <Bullet time="45.125" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="45.152" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="45.491" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="45.803" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="47.526" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-  <Bullet time="47.838" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="47.865" en="3" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="48.204" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
+  <Bullet time="44.939" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="45.154" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+  <Bullet time="45.357" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="45.834" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="47.87" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
   <Bullet time="48.204" en="3" patt="normal" type="heart" aim="player" speed="4,4" lyr="10" />
-  <Bullet time="48.516" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="48.883" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-  <Bullet time="49.195" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="49.448" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+  <Bullet time="48.428" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="48.549" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="48.888" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+  <Bullet time="49.197" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="49.445" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="49.56" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
   <Bullet time="49.561" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="49.9" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="50.24" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
@@ -761,38 +759,36 @@
   <Bullet time="59.736" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="60.076" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="60.754" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
-  <Bullet time="61.771" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
+  <Bullet time="62.445" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="63.467" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
-  <Bullet time="64.485" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
+  <Bullet time="65.159" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="66.181" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
-  <Bullet time="67.198" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
+  <Bullet time="67.872" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="68.894" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
-  <Bullet time="69.912" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="70.251" en="1" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="50,-50" lyr="8" />
   <Bullet time="70.251" en="1" patt="stream" type="laser" col="3" aim="center" dur="2.374" offset="50,-50" size="2.5,2.5" deco="True" lyr="9" />
+  <Bullet time="70.585" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="75.678" en="4" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="-50,50" lyr="8" />
   <Bullet time="75.678" en="4" patt="stream" type="laser" col="3" aim="center" dur="2.374" offset="-50,50" size="2.5,2.5" deco="True" lyr="9" />
   <Bullet time="83.139" en="1,5" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
   <Bullet time="85.853" en="2,6" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
-  <Bullet time="87.549" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="87.861" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="87.888" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="88.227" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-  <Bullet time="88.539" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="88.566" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
+  <Bullet time="87.858" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="88.008" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="88.223" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="88.353" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="88.566" en="3,7" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
-  <Bullet time="88.905" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="89.217" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="90.94" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-  <Bullet time="91.253" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="91.28" en="3" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-  <Bullet time="91.619" en="6" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+  <Bullet time="88.568" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+  <Bullet time="88.771" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="89.249" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="91.285" en="6" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
   <Bullet time="91.619" en="7" patt="normal" type="heart" aim="player" speed="4,4" lyr="10" />
-  <Bullet time="91.931" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="92.297" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-  <Bullet time="92.609" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="92.862" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-  <Bullet time="94.671" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
+  <Bullet time="91.842" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="91.963" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="92.302" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+  <Bullet time="92.612" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="92.859" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="92.975" en="1" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+  <Bullet time="94.675" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="95.011" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="95.18" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="95.35" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
@@ -801,7 +797,7 @@
   <Bullet time="97.894" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="98.063" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="98.233" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
-  <Bullet time="100.098" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
+  <Bullet time="100.102" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="100.437" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="100.607" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="100.777" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
@@ -820,125 +816,126 @@
   <Bullet time="107.899" en="3" patt="stream" type="arrow" col="2" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
   <Bullet time="107.899" en="6" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
   <Bullet time="108.578" en="2" patt="stream" type="arrow" col="3" aim="center" dur="1.018" rate="0.1" offset="-55,55" speed="8,8" size="0.8,0.8" lyr="7" />
-  <Bullet time="109.256" en="1" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-  <Bullet time="109.568" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="109.595" en="4" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-  <Bullet time="109.934" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-  <Bullet time="110.246" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="110.273" en="7" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-  <Bullet time="110.613" en="2" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+  <Bullet time="109.565" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="109.715" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="109.93" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+  <Bullet time="110.061" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="110.275" en="7" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+  <Bullet time="110.478" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
   <Bullet time="110.613" en="5" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
-  <Bullet time="110.925" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+  <Bullet time="110.614" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="center" speed="9,9" size="0.8,0.8" lyr="3" />
+  <Bullet time="110.956" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="111.291" en="0" patt="stream" type="plus" col="4" aim="center" dur="2.374" rate="0.3" amt="2,1" speed="2.5,2.5" spread="0,720" pep="0.1,0.1" size="0.5,0.5" lyr="9" />
   <Bullet time="111.969" en="5" patt="normal" type="heart" aim="player" speed="4,4" lyr="10" />
-  <Bullet time="114.004" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-  <Bullet time="120.109" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="120.449" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="120.788" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-  <Bullet time="121.127" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="121.466" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-  <Bullet time="122.145" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="114.009" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="114.682" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+  <Bullet time="120.569" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="120.783" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="121.129" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+  <Bullet time="121.332" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="122.146" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+  <Bullet time="122.19" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+  <Bullet time="122.795" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
   <PrefabMaster ID="1" dur="5.427">
-    <Bullet time="0" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.339" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.678" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="1.018" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.357" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="2.035" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="2.6" en="6" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-    <Bullet time="2.713" en="5" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.053" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.392" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="3.731" en="3" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.07" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.748" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="5.314" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+    <Bullet time="-0.001" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="0.459" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="0.674" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="1.02" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="1.223" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.037" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="2.08" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.685" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="3.173" en="3" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="3.385" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="3.736" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="4.293" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="4.753" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="5.311" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
   </PrefabMaster>
   <PrefabMaster ID="2" dur="5.427">
-    <Bullet time="0" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.312" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="0.339" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.678" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="0.99" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="1.018" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.357" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.669" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.035" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="2.347" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.6" en="6" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-    <Bullet time="2.713" en="5" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.025" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.053" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.392" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="3.704" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.731" en="3" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.07" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.382" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="4.748" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="5.06" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="5.314" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+    <Bullet time="-0.001" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="0.309" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="0.459" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="0.674" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="0.805" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="1.02" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="1.223" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="1.7" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.037" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="2.08" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.351" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.685" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="3.022" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="3.173" en="3" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="3.385" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="3.736" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="4.293" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="4.414" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="4.753" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="5.063" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="5.311" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
   </PrefabMaster>
   <PrefabMaster ID="3" dur="5.427">
-    <Bullet time="0" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.312" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="0.339" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.678" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-    <Bullet time="0.99" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="1.018" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.357" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.669" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.035" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-    <Bullet time="2.347" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.6" en="6" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-    <Bullet time="2.713" en="5" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.025" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.053" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.392" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-    <Bullet time="3.704" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.731" en="3" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.07" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.382" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="4.748" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
-    <Bullet time="5.06" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="5.314" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+    <Bullet time="-0.001" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="0.309" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="0.459" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="0.674" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+    <Bullet time="0.805" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="1.02" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="1.223" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="1.7" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.037" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+    <Bullet time="2.08" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.351" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.685" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="3.022" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="3.173" en="3" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="3.385" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="-25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+    <Bullet time="3.736" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="4.293" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="4.414" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="4.753" en="1-8" patt="normal" type="plus" col="2" aim="center" offset="25,0" speed="9,9" pep="5,5" size="1.1,1.1" lyr="3" />
+    <Bullet time="5.063" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="5.311" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
   </PrefabMaster>
   <PrefabMaster ID="4" dur="5.427">
-    <Bullet time="0" en="1" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="0.312" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="0.339" en="4" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="0.678" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-    <Bullet time="0.99" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="1.018" en="7" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="1.357" en="2" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="1.669" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.035" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-    <Bullet time="2.347" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="2.6" en="6" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
-    <Bullet time="2.713" en="5" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="3.025" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.053" en="8" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="3.392" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-    <Bullet time="3.704" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="3.731" en="3" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="4.07" en="6" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
-    <Bullet time="4.382" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="4.748" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
-    <Bullet time="5.06" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-    <Bullet time="5.314" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+    <Bullet time="-0.001" en="1" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+    <Bullet time="0.309" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="0.459" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="0.674" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+    <Bullet time="0.805" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="1.02" en="7" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+    <Bullet time="1.223" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="1.358" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="center" speed="9,9" size="0.8,0.8" lyr="3" />
+    <Bullet time="1.7" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.037" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+    <Bullet time="2.08" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.351" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="2.685" en="8" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+    <Bullet time="3.022" en="1,5" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="3.173" en="3" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="3.385" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="-20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+    <Bullet time="3.736" en="6" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
+    <Bullet time="4.293" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="4.414" en="2,6" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="4.753" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
+    <Bullet time="5.063" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
+    <Bullet time="5.311" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
   </PrefabMaster>
   <PrefabMaster ID="5" dur="5.427">
-    <Bullet time="0" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.339" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="0.678" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="1.018" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="1.357" en="2" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="2.035" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="2.713" en="5" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.053" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="3.392" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
-    <Bullet time="3.731" en="3" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.07" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
-    <Bullet time="4.748" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="-0.001" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="0.459" en="4" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="0.674" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="1.02" en="7" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="1.223" en="2" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.037" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="2.08" en="5" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="2.685" en="8" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="3.173" en="3" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="3.385" en="2,4,6,8" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
+    <Bullet time="3.736" en="6" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.3,1.3" lyr="2" />
+    <Bullet time="4.293" en="1" patt="normal" type="arrow" col="3" aim="center" speed="9.5,9.5" size="0.9,0.9" lyr="2" />
+    <Bullet time="4.753" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
   </PrefabMaster>
   <Prefab ID="1" time="6.147" offset="0" totalDur="10.854" lyr="1" />
   <Prefab ID="2" time="17" offset="0" totalDur="10.854" lyr="1" />

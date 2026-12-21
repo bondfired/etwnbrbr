@@ -75,35 +75,46 @@ def mk(rel_beat, typ, en, lyr, patt="normal", aim="center", **kw):
 def place(b, a):
     a = dict(a); a["time"] = f(T(b)); bullets.append(a)
 
-# --- groove recipes: list of (beat within a 2-bar / 8-beat cycle, bullet) -------------
+# --- groove recipes: measured from the song's own drums (percussive band onsets, hit-rate >= 78%
+#     across every 2-bar loop). (beat within the 8-beat cycle, measured offset in ms). The beat is
+#     heavily swung, so these are NOT straight 8ths - that is what made v1 feel out of sync.
+KICKS = [(0.0, -1), (0.667, 7), (1.5, 2), (1.792, 7), (3.083, -11),
+         (4.0, -28), (4.667, 7), (5.5, 5), (6.292, 25), (7.833, -3)]
+SNARES = [(0.958, 24), (2.958, 30), (4.958, 22), (7.0, 5)]          # beats 2 and 4
+HATS = [(0.417, 26), (1.167, 13), (2.5, 4), (3.458, 5), (4.417, 26), (6.5, 5), (7.458, 4)]
+GHOST_SNARE = (1.958, 30)
+
+def at(pos):
+    beat, ms = pos
+    return beat + ms / 1000 / P
+
 def groove(kick="single", snare="quad", hats=False, pickup=True):
-    out, k = [], 0
-    for bar in (0, 4):
-        for kb in (0, 0.5, 1.5, 2):
-            e = str(KICK_ORDER[k % 8]); k += 1
-            if kick == "fan":
-                out.append((bar + kb, mk(0, "arrow", e, L_KICK, amt="3,1", spread="26,0",
-                                         speed="9,9", size="1.1,1.1", col=2)))
-            else:
-                out.append((bar + kb, mk(0, "arrow", e, L_KICK, speed="9,9", size="1.2,1.2", col=2)))
-        if pickup:
-            out.append((bar + 3 + 5 / 6, mk(0, "arrow", str(KICK_ORDER[(k + 3) % 8]), L_KICK,
-                                            speed="10,10", size="0.9,0.9", col=3)))
-        for i, sb in enumerate((1, 3)):
-            n = bar // 2 + i
-            if snare == "quad":
-                out.append((bar + sb, mk(0, "arrow", ODD if n % 2 else EVEN, L_SNARE,
-                                         speed="8.5,8.5", size="1.3,1.3")))
-            elif snare == "boomerang":
-                out.append((bar + sb, mk(0, "plus", ALL, L_SNARE, offset=f"{25 if n % 2 else -25},0",
-                                         speed="9,9", pep="5,5", size="1.1,1.1", col=2)))
-            elif snare == "ring":
-                out.append((bar + sb, mk(0, "arrow", ALL, L_SNARE, offset=f"{20 if n % 2 else -20},0",
-                                         speed="9,9", size="1.2,1.2", col=3)))
-        if hats:
-            for j, hb in enumerate((0.46, 1.46, 2.46, 3.46)):
-                out.append((bar + hb, mk(0, "arrow", OPP[(bar + j) % 4], L_HAT, speed="9.5,9.5",
-                                         size="0.7,0.7", col=4)))
+    out = []
+    for k, pos in enumerate(KICKS):
+        if not pickup and pos[0] == 7.833:
+            continue
+        e = str(KICK_ORDER[k % 8])
+        big = pos[0] in (0.0, 1.5, 4.0, 5.5)                 # the loudest kicks get the biggest shots
+        if kick == "fan" and big:
+            out.append((at(pos), mk(0, "arrow", e, L_KICK, amt="3,1", spread="26,0",
+                                     speed="9,9", size="1.1,1.1", col=2)))
+        else:
+            out.append((at(pos), mk(0, "arrow", e, L_KICK, speed="9,9" if big else "9.5,9.5",
+                                     size="1.3,1.3" if big else "0.9,0.9", col=2 if big else 3)))
+    for i, pos in enumerate(SNARES):
+        if snare == "quad":
+            out.append((at(pos), mk(0, "arrow", ODD if i % 2 else EVEN, L_SNARE, speed="8.5,8.5", size="1.3,1.3")))
+        elif snare == "boomerang":
+            out.append((at(pos), mk(0, "plus", ALL, L_SNARE, offset=f"{25 if i % 2 else -25},0",
+                                     speed="9,9", pep="5,5", size="1.1,1.1", col=2)))
+        elif snare == "ring":
+            out.append((at(pos), mk(0, "arrow", ALL, L_SNARE, offset=f"{20 if i % 2 else -20},0",
+                                     speed="9,9", size="1.2,1.2", col=3)))
+    if snare == "ring":
+        out.append((at(GHOST_SNARE), mk(0, "arrow", ODD, L_SNARE, speed="9,9", size="0.8,0.8", col=4)))
+    if hats:
+        for j, pos in enumerate(HATS):
+            out.append((at(pos), mk(0, "arrow", OPP[j % 4], L_HAT, speed="9.5,9.5", size="0.7,0.7", col=4)))
     return sorted(out, key=lambda x: x[0])
 
 GROOVES = {
@@ -326,14 +337,14 @@ backdrop(8, 24, step=2, turn=20, alpha="14")
 phrase_hit(24); text(24, "shake", 2, sz="7,7", pos="0,-62", col="FFF3E070", font="noto none", fade=(0, 0.5))
 use_groove(2, 24, 16)
 for i, b in enumerate(range(24, 40, 4)):
-    pepper(b + 3.5, i)
+    pepper(b + at(HATS[3]) % 4, i)            # lands on the hat at 3.46
 section_fx(24, 40, shake=10)
 backdrop(24, 40, step=1, turn=-15, alpha="14")
 
 phrase_hit(40); text(40, "grill", 2, sz="7,7", pos="0,-62", col="FFF3E070", font="noto none", fade=(0, 0.5))
 use_groove(1, 40, 16)
 for i, b in enumerate(range(40, 56, 2)):
-    grill(b + 0.5, i)
+    grill(b + at(HATS[0]) % 4 if i % 2 == 0 else b + at(HATS[1]) % 4, i)   # hats at 0.42 / 1.17
 for i, b in enumerate(range(40, 56, 8)):
     tilt(b, 6 if i % 2 == 0 else -6)
 section_fx(40, 56)
@@ -366,7 +377,7 @@ phrase_hit(88); text(88, "boil", 2, sz="7,7", pos="0,-62", col="FFF3E070", font=
 use_groove(3, 88, 16)
 boil(88, 104)
 for b in range(90, 104, 4):
-    pot_ring(b, n=6, spd=3)
+    pot_ring(b + at(SNARES[0]), n=6, spd=3)
 flt(88, "redder", 16, 30, P, P)
 tr["twist"].snap(88, 2); tr["twist"].hold(103.9); tr["twist"].snap(104, 0)
 section_fx(88, 104)
@@ -401,7 +412,7 @@ use_groove(4, 136, 16)
 for i, b in enumerate(range(136, 152, 4)):
     flt(b, ["redder", "honey", "glare", "poster"][i % 4], 4, 45)
     rain(b + 3, b + 4, step=0.25)                                   # a quick shower to end each bar
-    if i % 2 == 0: pot_ring(b + 2.5, n=8, spd=4, col=3)
+    if i % 2 == 0: pot_ring(b + at(HATS[2]), n=8, spd=4, col=3)
     tr["spin"].snap(b, 4 if i % 2 == 0 else -4)
 section_fx(136, 152, zoom=92, dist=-18, chrom=14)
 backdrop(136, 152, step=1, turn=-25, size=170, alpha="18")
