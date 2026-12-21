@@ -1,0 +1,5 @@
+title|All Spice
+artist|MF DOOM
+length|125.504
+bpm|88.45
+firstBeat|0.72
