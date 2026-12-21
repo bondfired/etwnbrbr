@@ -59,3 +59,9 @@ Built up from the dev's videos and from studying real community levels.
 ## Challenges / settings
 - forced power (slow, shield, zip), clones, movement types (e.g. outside), player size, mirror/wrap etc. show as icons on the level ticket.
 - Level notes and artist website appear in level select.
+
+## Layer conventions (my generators)
+- Layers are organisation only (confirmed: the game ignores them). Rule: **never two items at the same time on the same layer**, or the editor stacks their icons and you can only grab the top one. The generators auto-move collisions to the nearest free layer.
+- Ya Mama bullet layers: 1 Kicks, 2 Kick fans, 3 Snares, 4 Hats, 5 Ghost hats, 6 Streams, 7 Lanes+bursts, 8 Spirals+rings, 9 Homing+rubber, 10 Hearts+hugs.
+- Extra layers: 1 Filters (long), 2 Flash filters, 3 Countdowns, 4 Titles, 5 Domes, 6 Arena tilt, 7 Clears.
+- Test levels: one test section per layer, named after the section; labels on extra layer 1.
