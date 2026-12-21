@@ -69,7 +69,7 @@ Built up from the dev's videos and from studying real community levels.
 
 ## Playtest results (Test 1)
 - rows = a straight line of bullets one behind another (confirmed by playtest).
-- **Speed:** 8 and 10 are too fast to react to. **Cap regular patterns at about 6**; faster only as rare, readable accents.
+- **Speed:** 8 and 10 felt **perfect**. Speeds 2-6 feel slow. Use about 8-10 as the main speed for regular patterns; slower bullets suit big or sustained shapes (bubbles, streams, spirals).
 - **8-emitter single-bullet rings** (speed 4): offset 0, 30 and 60 all felt about the same, and all were fine. A ring of single bullets is not the danger. What made v1 impossible was the fans (amount 3-6 per emitter), high speed, and stacking patterns.
 
 ## Layer conventions (my generators)
