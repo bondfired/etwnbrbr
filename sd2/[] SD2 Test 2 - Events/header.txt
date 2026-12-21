@@ -1,0 +1,5 @@
+title|Test 2 - Events
+artist|Fatboy Slim
+length|83.793
+bpm|118.7
+firstBeat|0.389

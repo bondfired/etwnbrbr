@@ -15,7 +15,7 @@ Built up from the dev's videos and from studying real community levels.
 - Confirmed: **normal** pattern has single sliders: rows, offset, amount, speed, spread.
 - Confirmed: **stream** adds duration + rate and every slider becomes a pair = **start → end over the stream**.
 - Inferred: in XML, normal patterns still store pairs; the 2nd value is unused.
-- Confirmed: rows = a column of bullets in a line. Laser = beam across the arena (duration, offset, amount, spread; no speed).
+- Confirmed: rows = a column of bullets in a line (start/end offset, spread, size across the column). Laser = beam across the arena (duration, offset, amount, spread; no speed).
 
 ## Bullet behaviour (confirmed, Bullets tutorial)
 - **amount** = bullets fired at once; with spread 0 they overlap and look like one bullet.
@@ -52,9 +52,23 @@ Built up from the dev's videos and from studying real community levels.
   - Known names: accent, air, bleak, exposed, invert, grayscale, grayscale_invert, poster, redder, glare, honey, bleach, maritime, cinewarm, shift_right, shift_behind, iso_* (isolate one colour).
 - **Clear**, **ArenaAngle** (reset/tilt arena) exist as extras.
 
-## Events (inferred from files, to be tested)
-- Keyframe tracks per type; value interpolates between consecutive keyframes; two keyframes at the same time = instant jump. `in`/`out` = easing flags.
-- time: 1 normal, 0 freeze, negative = rewind (used by the community).
+## Events (confirmed, Events tutorial)
+- Each event type is a row of **anchors** (keyframes). The value moves in a straight line between anchors. Two anchors at the same time = an instant snap ("stop on a dime"). Editor glitch: two identical anchors exactly on top of each other make the line disappear in the editor; avoid duplicates.
+- **time** (time warp): 1 = normal, 3 = fast, 0 = bullets stop dead, negative = bullets run backwards.
+- **spin** (spin rate): default 0; ±5 is a solid spin; passing through 0 reverses direction. Snapping between values makes a "ticking clock".
+- **grav**: default 0; pulls bullets toward the bottom, or the top when the sign is flipped. Easiest to see with spin on.
+- **size** (arena size, %): default 100; 25 is claustrophobic; above 100 the camera follows the player.
+- **dist**: -100..100; positive = fisheye, negative = squeeze.
+- **chrom**: 0..100; around 20-25 is a nice subtle level, 100 is way too much.
+- **spot**: 0..100; a spotlight around the player; low values = a soft vignette.
+- **blur**: makes the level blurry; use sparingly.
+- **twist**: bullets curve as if spinning. twist = spin rate makes bullets fly straight in a spinning arena; twist alone makes hurricane curves.
+- R reverses selected anchors' values; anchors copy and paste between event rows.
+
+## Advanced bullet options (confirmed)
+- Per pattern: obey **twist** (`twst`), obey **time warp** (`timew`), obey **gravity** (`grav`), **out of bounds** (`oob`: whether it disappears when leaving the arena), obey **clears** (`clear`). In XML, `="False"` turns that one off.
+- **size = start,end bullet scale** (not width×height). Default 1,1. Normal pattern with amount: scales across the fan; rows: front-to-back; stream: over the duration. **Hitboxes scale with it.**
+- Selecting several bullets and changing one field changes only that field on all of them.
 
 ## Challenges / settings
 - forced power (slow, shield, zip), clones, movement types (e.g. outside), player size, mirror/wrap etc. show as icons on the level ticket.

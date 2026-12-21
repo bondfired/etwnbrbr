@@ -1,0 +1,150 @@
+<Song>
+  <Info game="1.1.3" level="1" />
+  <Colors bg1="1A1033" bg2="3FE0D0" outline="000000" floor="FFFFFF" score="FFFFFF" arrow="FFD23F" arrow_2="3FE0D0" homing="3FE0D0" bubble="FF4F8B" hug="FFFFFF" bigHug="FFFFFF" plus="FF4F8B" laser="FFFFFF" ripple="FF4F8B" rubber="FFD23F" floorA="21" scoreA="0" outA="100" solid="True" />
+  <Settings by="Claude" en="8" enDisplay="classic" diff="0" customDiff="test" notes="Test level 2: events, special bullets, prefab, domes." bg="none" hearts="True" />
+  <Music preview="0" startAt="0" fadeIn="0" fadeOut="2" endAt="83.793" />
+  <Event type="time" time="2.411" val="1" />
+  <Event type="time" time="3.422" val="0" />
+  <Event type="time" time="4.433" val="0" />
+  <Event type="time" time="4.433" val="-1" />
+  <Event type="time" time="5.444" val="-1" />
+  <Event type="time" time="5.444" val="2" />
+  <Event type="time" time="6.455" val="2" />
+  <Event type="time" time="6.455" val="1" />
+  <Event type="spin" time="8.477" val="0" />
+  <Event type="spin" time="10.499" val="5" />
+  <Event type="spin" time="10.499" val="-5" />
+  <Event type="spin" time="12.52" val="-5" />
+  <Event type="spin" time="12.52" val="4" />
+  <Event type="spin" time="13.025" val="4" />
+  <Event type="spin" time="13.026" val="4" />
+  <Event type="spin" time="13.026" val="0" />
+  <Event type="spin" time="13.531" val="0" />
+  <Event type="spin" time="13.531" val="4" />
+  <Event type="spin" time="14.036" val="4" />
+  <Event type="spin" time="14.037" val="4" />
+  <Event type="spin" time="14.037" val="0" />
+  <Event type="spin" time="14.542" val="0" />
+  <Event type="twist" time="15.553" val="0" />
+  <Event type="twist" time="15.553" val="2" />
+  <Event type="spin" time="17.575" val="0" />
+  <Event type="spin" time="17.575" val="2" />
+  <Event type="twist" time="17.575" val="2" />
+  <Event type="spin" time="19.597" val="2" />
+  <Event type="spin" time="19.597" val="0" />
+  <Event type="twist" time="19.597" val="2" />
+  <Event type="twist" time="23.641" val="2" />
+  <Event type="twist" time="23.641" val="0" />
+  <Event type="grav" time="24.652" val="0" />
+  <Event type="grav" time="24.652" val="2" />
+  <Event type="grav" time="26.674" val="2" />
+  <Event type="grav" time="26.674" val="-2" />
+  <Event type="grav" time="28.696" val="-2" />
+  <Event type="grav" time="28.696" val="0" />
+  <Event type="size" time="29.707" val="100" />
+  <Event type="size" time="30.718" val="60" />
+  <Event type="size" time="31.223" val="60" />
+  <Event type="size" time="32.234" val="140" />
+  <Event type="size" time="33.245" val="140" />
+  <Event type="size" time="34.256" val="100" />
+  <Event type="dist" time="34.761" val="0" />
+  <Event type="dist" time="34.761" val="50" />
+  <Event type="dist" time="35.722" val="50" />
+  <Event type="dist" time="35.772" val="0" />
+  <Event type="dist" time="35.772" val="-50" />
+  <Event type="dist" time="36.733" val="-50" />
+  <Event type="dist" time="36.783" val="0" />
+  <Event type="chrom" time="36.783" val="0" />
+  <Event type="chrom" time="36.783" val="25" />
+  <Event type="chrom" time="37.744" val="25" />
+  <Event type="chrom" time="37.794" val="0" />
+  <Event type="spot" time="37.794" val="0" />
+  <Event type="spot" time="37.794" val="50" />
+  <Event type="spot" time="38.755" val="50" />
+  <Event type="spot" time="38.805" val="0" />
+  <Event type="blur" time="38.805" val="0" />
+  <Event type="blur" time="38.805" val="10" />
+  <Event type="blur" time="39.766" val="10" />
+  <Event type="blur" time="39.816" val="0" />
+  <Bullet time="1.4" en="1" patt="stream" type="arrow" aim="center" dur="5.56" rate="0.15" speed="8,8" size="1.3,1.3" lyr="1" />
+  <Bullet time="8.477" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="9.488" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="10.499" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="11.509" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="12.52" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="13.531" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" size="1.2,1.2" lyr="2" />
+  <Bullet time="15.553" en="1,5" patt="stream" type="arrow" aim="center" dur="4.044" rate="0.12" speed="6,6" size="1.2,1.2" lyr="3" />
+  <Bullet time="20.608" en="1" patt="stream" type="arrow" aim="center" dur="3.033" rate="0.12" speed="6,6" size="1.2,1.2" col="2" lyr="3" />
+  <Bullet time="20.608" en="5" patt="stream" type="arrow" aim="center" dur="3.033" rate="0.12" speed="6,6" size="1.2,1.2" twst="False" lyr="4" />
+  <Bullet time="24.652" en="1-8" patt="normal" type="bubble" aim="center" speed="4,4" size="1.2,1.2" lyr="4" />
+  <Bullet time="25.663" en="1-8" patt="normal" type="bubble" aim="center" speed="4,4" size="1.2,1.2" lyr="4" />
+  <Bullet time="26.674" en="1-8" patt="normal" type="bubble" aim="center" speed="4,4" size="1.2,1.2" lyr="4" />
+  <Bullet time="27.685" en="1-8" patt="normal" type="bubble" aim="center" speed="4,4" size="1.2,1.2" lyr="4" />
+  <Bullet time="29.707" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" lyr="5" />
+  <Bullet time="31.223" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" lyr="5" />
+  <Bullet time="32.739" en="1-8" patt="normal" type="arrow" aim="center" speed="8,8" lyr="5" />
+  <Bullet time="34.761" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="35.772" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="36.783" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="37.794" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="38.805" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="39.816" en="1,5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="6" />
+  <Bullet time="40.827" en="1,5" patt="normal" type="hug" aim="center" speed="4,4" lyr="7" />
+  <Bullet time="41.838" en="3,7" patt="normal" type="hug" aim="center" speed="4,4" lyr="7" />
+  <Bullet time="43.354" en="1" patt="normal" type="bigHug" aim="center" life="1.5" speed="1.5,1.5" lyr="7" />
+  <Bullet time="46.893" en="1" patt="stream" type="laser" aim="center" dur="2.022" offset="40,-40" lyr="8" />
+  <Bullet time="49.926" en="1" patt="stream" type="laser" aim="center" dur="2.527" amt="4,1" spread="270,270" offset="0,90" lyr="8" />
+  <Bullet time="53.969" en="1" patt="normal" type="plus" aim="center" amt="3,1" spread="30,0" speed="9,9" pep="2,2" lyr="9" />
+  <Bullet time="55.486" en="1" patt="normal" type="plus" aim="center" amt="3,1" spread="30,0" speed="9,9" pep="5,5" lyr="9" />
+  <Bullet time="57.002" en="1" patt="normal" type="plus" aim="center" amt="3,1" spread="30,0" speed="9,9" pep="12,12" lyr="9" />
+  <Bullet time="59.53" en="1" patt="normal" type="arrow" aim="center" amt="5,1" spread="60,0" speed="7,7" size="0.5,2" lyr="10" />
+  <Bullet time="61.046" en="1" patt="normal" type="arrow" aim="center" rows="5" speed="7,7" size="2,0.5" lyr="10" />
+  <Bullet time="72.167" en="3" patt="normal" type="arrow" aim="center" amt="5,1" spread="40,0" speed="6,6" lyr="2" />
+  <Bullet time="73.178" en="3" patt="normal" type="arrow" aim="center" amt="5,1" spread="40,0" speed="6,6" lyr="2" />
+  <Bullet time="75.705" en="3" patt="normal" type="arrow" aim="center" amt="5,1" spread="40,0" speed="6,6" lyr="2" />
+  <Bullet time="76.716" en="3" patt="normal" type="arrow" aim="center" amt="5,1" spread="40,0" speed="6,6" lyr="2" />
+  <Bullet time="78.738" en="1" patt="normal" type="heart" aim="player" speed="4,4" lyr="10" />
+  <PrefabMaster ID="1" dur="1.011">
+    <Bullet time="0" en="1" patt="normal" type="arrow" aim="center" speed="8,8" lyr="1" />
+    <Bullet time="0.505" en="5" patt="normal" type="arrow" aim="center" speed="8,8" lyr="1" />
+  </PrefabMaster>
+  <Prefab ID="1" time="63.068" offset="0" totalDur="4.044" lyr="1" />
+  <Dome time="68.123" type="hard" size="100,30" dur="2.527" place="radial" pos="0,0" lyr="2" />
+  <Dome time="71.661" type="soft" size="30,30" dur="2.527" place="coord" pos="35,0" lyr="2" />
+  <Dome time="75.199" type="hard" size="30,30" dur="2.527" place="coord" pos="35,0" lyr="2" />
+  <Text time="1.4" txt="A  time warp: normal" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="2.411" txt="A1  time 1 to 0 (bullets slow and freeze)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="4.433" txt="A2  time -1 (bullets rewind)" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="5.444" txt="A3  snap to time 2 (fast)" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="8.477" txt="B1  spin ramps 0 to 5" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="10.499" txt="B2  spin snaps to -5" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="12.52" txt="B3  ticking clock (snap 4 / 0 each beat)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="15.553" txt="C1  twist 2 alone (bullets curve)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="17.575" txt="C2  twist 2 + spin 2 (should fly straight)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="20.608" txt="K  twist on: top stream obeys, bottom stream ignores it" size="6,6" dur="3.033" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="24.652" txt="D1  gravity +2 (which way do bullets fall?)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="26.674" txt="D2  gravity -2" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="29.707" txt="E1  arena shrinks to 60" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="31.223" txt="E2  arena grows to 140 (camera follows you?)" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="34.761" txt="F1  distortion +50 (fisheye)" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="35.772" txt="F2  distortion -50 (squeeze)" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="36.783" txt="F3  chromatic aberration 25" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="37.794" txt="F4  spotlight 50" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="38.805" txt="F5  blur 10" size="6,6" dur="1.011" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="40.827" txt="G1  hugs: TOUCH them before they leave" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="43.354" txt="G2  big hug: stay inside to fill the meter (1.5 s)" size="6,6" dur="3.033" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="46.893" txt="H1  laser: 1 s warm-up, then it sweeps 40 to -40" size="6,6" dur="2.527" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="49.926" txt="H2  4 lasers, spread 270, rotating" size="6,6" dur="3.033" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="53.969" txt="I1  plus, speed 9, pep 2" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="55.486" txt="I2  plus, speed 9, pep 5" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="57.002" txt="I3  plus, speed 9, pep 12" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="59.53" txt="J1  amount 5, size 0.5 to 2 across the fan" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="61.046" txt="J2  rows 5, size 2 to 0.5 front to back" size="6,6" dur="1.516" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="63.068" txt="L  prefab: a 2-beat pattern repeated 4 times" size="6,6" dur="4.044" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="68.123" txt="M1  hard dome in the middle, size 100 to 30 (trapped inside or pushed out?)" size="6,6" dur="2.527" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="71.661" txt="M2  SOFT dome on the right: bullets pass, you can't" size="6,6" dur="2.527" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="75.199" txt="M3  HARD dome on the right: blocks bullets too" size="6,6" dur="2.527" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="78.738" txt="N  heart: grab it for an extra hit" size="6,6" dur="2.022" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Text time="81.265" txt="done - tell Claude what you saw!" size="6,6" dur="2.527" pos="0,62" fade="0,0.2" just="c" col="FFFFFFFF" font="noto none" purp="always_on" onTop="True" lyr="1" />
+  <Editor grid="4" snap="True" layerNames="A time + L prefab|B spin + M domes|C twist + K obeys|D gravity + K ignores|E arena size|F screen fx|G hugs|H lasers|I boomerang|J size + N heart|" extraLayers="Labels|Domes|Extra 3|Extra 4|Extra 5|Extra 6|Extra 7|Extra 8|Extra 9|Extra 10|" />
+</Song>
