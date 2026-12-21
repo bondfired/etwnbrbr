@@ -30,11 +30,12 @@ OPP = ["1,5", "2,6", "3,7", "4,8"]
 KICK_ORDER = [1, 4, 7, 2, 5, 8, 3, 6]          # walks round the arena, never the same side twice
 
 LAYERS = ["Groove prefabs", "Kicks", "Snares", "Hats", "Rain+boil", "Pepper+grill", "Relay streams",
-          "Lasers+homing", "Ambient", "Hearts+hugs"]
+          "Lasers+homing", "The pot (centre)", "Hearts+hugs"]
 (L_PREFAB, L_KICK, L_SNARE, L_HAT, L_RAIN, L_PEPPER, L_RELAY, L_LASER, L_AMB, L_HEART) = range(1, 11)
 L_STREAM, L_HOMING = L_RELAY, L_LASER
-EXTRAS = ["Filters", "Flash filters", "Text", "Spice-star art", "Arena tilt"] + [f"Extra {i}" for i in range(6, 11)]
-X_FILTER, X_FLASH, X_TEXT, X_ART, X_TILT = 1, 2, 3, 4, 5
+EXTRAS = ["Filters", "Flash filters", "Text", "Spice-star art", "Arena tilt", "Ingredient 1", "Ingredient 2",
+          "Ingredient 3", "Ingredient 4", "Extra 10"]
+X_FILTER, X_FLASH, X_TEXT, X_ART, X_TILT, X_DOME = 1, 2, 3, 4, 5, 6
 
 # ------------------------------------------------------------------ event tracks
 class Track:
@@ -264,6 +265,8 @@ def knives(a, z):
         lo, hi = (50, -50) if i % 2 == 0 else (-50, 50)
         place(b - 1.5, mk(0, "laser", EM[(i * 3) % 8], L_LASER, patt="stream", dur=f(3.5 * P),
                           offset=f"{lo},{hi}", col=2))
+        place(b - 1.5, mk(0, "laser", EM[(i * 3) % 8], L_LASER, patt="stream", dur=f(3.5 * P),
+                          offset=f"{lo},{hi}", size="2.5,2.5", col=3, deco="True"))   # harmless glow twin
         tilt(b, 8 if i % 2 == 0 else -8)
     tilt(z, 0)
 
@@ -287,13 +290,32 @@ def stop_freeze(b, frozen=1, rewind=1, speed=-1, blackout=False):
     flt(b, "invert", frozen + rewind)
     flt(b + frozen + rewind, "exposed", 0.5, 100, 0, 0.5 * P)
 
+domes = []
+
+def steam(b, beats):
+    """the pot: a slow spiral of little grains drifting out of the centre emitter"""
+    place(b, mk(0, "plus", "0", L_AMB, patt="stream", dur=f(beats * P), rate="0.3", amt="2,1",
+                speed="2.5,2.5", spread="0,720", pep="0.1,0.1", size="0.5,0.5", col=4))
+
+def pot_ring(b, n=6, spd=3.5, col=2):
+    """the pot bubbles over: a ring bursting out of the centre"""
+    place(b, mk(0, "bubble", "0", L_AMB, amt=f"{n},1", spread="360,0", speed=f"{spd},{spd}",
+                size="0.8,0.8", col=col))
+
+def ingredients(b, beats, n=4, dist=50, size=10):
+    """soft domes that orbit with the twist: you can't pass through them, bullets can"""
+    for k in range(n):
+        domes.append(dict(time=f(T(b)), type="soft", size=f"{size},{size}", dur=f(beats * P), place="radial",
+                          pos=f"{dist},{k * 360 // n}", oTwist="True", lyr=str(X_DOME + k)))
+
 # ------------------------------------------------------------------ song map (beats)
 # INTRO b0-8 - the pot, lid on: greyscale, spotlight, the spice-star slowly turning
 flt(-1, "grayscale", 9, 100, 0, 3 * P)
 tr["spot"].snap(-1, 35); tr["spot"].to(8, 0)
 backdrop(-1, 8, step=1, turn=6, alpha="10")
 text(0, "ALL SPICE", 7, sz="16,16", fade=(1, 1))
-ambient(0, 8, 1, 3)
+ambient(0, 8, 2, 3)
+steam(0, 7.5)
 
 # VERSE 1 - grind, shake, grill, stir
 phrase_hit(8); text(8, "grind", 2, sz="7,7", pos="0,-62", col="FFF3E070", font="noto none", fade=(0, 0.5))
@@ -321,12 +343,12 @@ phrase_hit(56); text(56, "stir", 2, sz="7,7", pos="0,-62", col="FFF3E070", font=
 tilt(56, 0)
 use_groove(2, 56, 8); hand_groove(2, 56, 64, 67)
 relay(56, 66, clockwise=True)
-tr["spin"].hold(56); tr["spin"].to(66, 5)
+ingredients(56, 11)
+tr["twist"].hold(56); tr["twist"].to(60, 3); tr["twist"].hold(66); tr["twist"].to(67, 0)
 section_fx(56, 67)
 backdrop(56, 67, step=1, turn=30, alpha="18")
 
 # STOP 1 b67-69 - freeze, invert, scratch, rewind
-tr["spin"].snap(67, 0)
 stop_freeze(67, frozen=0.5, rewind=1)
 stutter(68.5, 69)
 text(67, "...", 2, sz="20,20", fade=(0, 0.3))
@@ -343,6 +365,8 @@ backdrop(72, 88, glyph="*", step=1, turn=8, size=190, alpha="12")
 phrase_hit(88); text(88, "boil", 2, sz="7,7", pos="0,-62", col="FFF3E070", font="noto none", fade=(0, 0.5))
 use_groove(3, 88, 16)
 boil(88, 104)
+for b in range(90, 104, 4):
+    pot_ring(b, n=6, spd=3)
 flt(88, "redder", 16, 30, P, P)
 tr["twist"].snap(88, 2); tr["twist"].hold(103.9); tr["twist"].snap(104, 0)
 section_fx(88, 104)
@@ -377,6 +401,7 @@ use_groove(4, 136, 16)
 for i, b in enumerate(range(136, 152, 4)):
     flt(b, ["redder", "honey", "glare", "poster"][i % 4], 4, 45)
     rain(b + 3, b + 4, step=0.25)                                   # a quick shower to end each bar
+    if i % 2 == 0: pot_ring(b + 2.5, n=8, spd=4, col=3)
     tr["spin"].snap(b, 4 if i % 2 == 0 else -4)
 section_fx(136, 152, zoom=92, dist=-18, chrom=14)
 backdrop(136, 152, step=1, turn=-25, size=170, alpha="18")
@@ -396,7 +421,7 @@ tr["time"].snap(163, 0.5); tr["time"].hold(166.5); tr["time"].to(167, 1)
 tr["size"].hold(163); tr["size"].to(165, 115); tr["size"].to(167, 100)
 tr["blur"].snap(163, 5); tr["blur"].hold(166); tr["blur"].to(167, 0)
 flt(163, "grayscale", 4, 80, 0.5 * P, 0.5 * P)
-ambient(163, 167, 1, 3); heart(164, "5")
+steam(163, 3.5); heart(164, "5")
 backdrop(163, 167, step=1, turn=4, alpha="10")
 
 # OUTRO b167-181 - cooling down
@@ -441,12 +466,12 @@ colors = dict(bg1="1C0B08", bg2="E8562A", outline="000000", floor="FFF3E0", scor
               ripple="E8562A", ripple_2="FFB627", ripple_3="FFF3E0", ripple_4="7FD1B9",
               rubber="FFB627", rubber_2="E8562A", rubber_3="7FD1B9", rubber_4="FFF3E0",
               floorA="18", scoreA="0", outA="100", solid="True")
-settings = dict(by="Claude", en="8", enDisplay="classic", flare="beam", flareFit="True", diff="3",
+settings = dict(by="Claude", en="8", center="True", enDisplay="classic", flare="beam", flareFit="True", diff="3",
                 notes="A kitchen in 8 steps: grind, shake, grill, stir, spice rain, boil, knives, taste test (touch the hugs!). 8 emitters on the song's own drum loop, 88.45 BPM. Hearts after each stop.",
                 bg="tess", hearts="True")
 
 bullets.sort(key=lambda a: float(a["time"]))
-moved = unstack(bullets) + unstack(filters + texts + arts + angles)
+moved = unstack(bullets) + unstack(filters + texts + arts + angles + domes)
 events = sorted((k for t in tr.values() for k in t.keys), key=lambda a: float(a["time"]))
 lines = ["<Song>", el("Info", dict(game="1.1.3", level="1")), el("Colors", colors), el("Settings", settings),
          el("Music", dict(preview="24", startAt="0", fadeIn="0", fadeOut="0", endAt=f(LENGTH)))]
@@ -458,6 +483,7 @@ for head, kids in masters:
     lines.append("  </PrefabMaster>")
 lines += [el("Prefab", p) for p in prefabs]
 lines += [el("Filter", x) for x in filters]
+lines += [el("Dome", x) for x in domes]
 lines += [el("ArenaAngle", x) for x in angles]
 lines += [el("Text", x) for x in arts + texts]
 lines.append(el("Editor", dict(grid="4", snap="True", layerNames="|".join(LAYERS) + "|",

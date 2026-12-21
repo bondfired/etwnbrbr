@@ -1,7 +1,7 @@
 <Song>
   <Info game="1.1.3" level="1" />
   <Colors bg1="1C0B08" bg2="E8562A" outline="000000" floor="FFF3E0" score="FFFFFF" arrow="FFF3E0" arrow_2="FFB627" arrow_3="E8562A" arrow_4="7FD1B9" homing="7FD1B9" homing_2="FFB627" homing_3="E8562A" homing_4="FFF3E0" bubble="E8562A" bubble_2="FFB627" bubble_3="7FD1B9" bubble_4="FFF3E0" hug="FFF3E0" hug_2="FFB627" hug_3="7FD1B9" hug_4="E8562A" bigHug="FFF3E0" bigHug_2="FFB627" bigHug_3="7FD1B9" bigHug_4="E8562A" plus="FFF3E0" plus_2="FFB627" plus_3="E8562A" plus_4="7FD1B9" laser="FFF3E0" laser_2="E8562A" laser_3="FFB627" laser_4="7FD1B9" ripple="E8562A" ripple_2="FFB627" ripple_3="FFF3E0" ripple_4="7FD1B9" rubber="FFB627" rubber_2="E8562A" rubber_3="7FD1B9" rubber_4="FFF3E0" floorA="18" scoreA="0" outA="100" solid="True" />
-  <Settings by="Claude" en="8" enDisplay="classic" flare="beam" flareFit="True" diff="3" notes="A kitchen in 8 steps: grind, shake, grill, stir, spice rain, boil, knives, taste test (touch the hugs!). 8 emitters on the song's own drum loop, 88.45 BPM. Hearts after each stop." bg="tess" hearts="True" />
+  <Settings by="Claude" en="8" center="True" enDisplay="classic" flare="beam" flareFit="True" diff="3" notes="A kitchen in 8 steps: grind, shake, grill, stir, spice rain, boil, knives, taste test (touch the hugs!). 8 emitters on the song's own drum loop, 88.45 BPM. Hearts after each stop." bg="tess" hearts="True" />
   <Music preview="24" startAt="0" fadeIn="0" fadeOut="0" endAt="125.504" />
   <Event type="spot" time="0.042" val="0" />
   <Event type="spot" time="0.042" val="35" />
@@ -195,7 +195,7 @@
   <Event type="dist" time="38.029" val="0" />
   <Event type="dist" time="38.029" val="-12" />
   <Event type="dist" time="38.368" val="0" />
-  <Event type="spin" time="38.708" val="0" />
+  <Event type="twist" time="38.708" val="0" />
   <Event type="size" time="38.708" val="100" />
   <Event type="size" time="38.708" val="96" />
   <Event type="bloom" time="38.708" val="0" />
@@ -211,6 +211,7 @@
   <Event type="dist" time="40.743" val="0" />
   <Event type="dist" time="40.743" val="-12" />
   <Event type="dist" time="41.082" val="0" />
+  <Event type="twist" time="41.421" val="3" />
   <Event type="size" time="41.421" val="100" />
   <Event type="size" time="41.421" val="96" />
   <Event type="size" time="41.726" val="100" />
@@ -229,14 +230,13 @@
   <Event type="dist" time="44.813" val="0" />
   <Event type="dist" time="44.813" val="-12" />
   <Event type="dist" time="45.152" val="0" />
-  <Event type="spin" time="45.491" val="5" />
+  <Event type="twist" time="45.491" val="3" />
   <Event type="size" time="45.491" val="100" />
   <Event type="size" time="45.491" val="96" />
   <Event type="size" time="45.796" val="100" />
   <Event type="time" time="46.169" val="1" />
   <Event type="time" time="46.169" val="0" />
-  <Event type="spin" time="46.169" val="5" />
-  <Event type="spin" time="46.169" val="0" />
+  <Event type="twist" time="46.169" val="0" />
   <Event type="spot" time="46.169" val="0" />
   <Event type="spot" time="46.169" val="40" />
   <Event type="time" time="46.509" val="0" />
@@ -685,13 +685,10 @@
   <Event type="spin" time="122.823" val="-1" />
   <Event type="spin" time="123.501" val="0" />
   <Bullet time="0.72" en="1" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="1.398" en="4" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="2.077" en="7" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="2.755" en="2" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="3.433" en="5" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="4.112" en="8" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="4.79" en="3" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="5.468" en="6" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
+  <Bullet time="0.72" en="0" patt="stream" type="plus" col="4" aim="center" dur="5.088" rate="0.3" amt="2,1" speed="2.5,2.5" spread="0,720" pep="0.1,0.1" size="0.5,0.5" lyr="10" />
+  <Bullet time="2.077" en="4" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
+  <Bullet time="3.433" en="7" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
+  <Bullet time="4.79" en="2" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="19.375" en="4" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
   <Bullet time="22.088" en="5" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
   <Bullet time="24.801" en="6" patt="burst" type="arrow" col="4" aim="center" amt="6,1" speed="6,10" spread="50,0" size="0.6,0.6" lyr="6" />
@@ -764,11 +761,17 @@
   <Bullet time="59.736" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="60.076" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="60.754" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="61.771" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="63.467" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="64.485" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="66.181" en="4,5,6" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="67.198" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="68.894" en="3,7" patt="stream" type="bubble" col="2" aim="world" dur="1.357" rate="0.25" offset="-15,15" speed="3,4" size="0.5,2" lyr="5" />
+  <Bullet time="69.912" en="0" patt="normal" type="bubble" col="2" aim="center" amt="6,1" speed="3,3" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="70.251" en="1" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="50,-50" lyr="8" />
+  <Bullet time="70.251" en="1" patt="stream" type="laser" col="3" aim="center" dur="2.374" offset="50,-50" size="2.5,2.5" deco="True" lyr="9" />
   <Bullet time="75.678" en="4" patt="stream" type="laser" col="2" aim="center" dur="2.374" offset="-50,50" lyr="8" />
+  <Bullet time="75.678" en="4" patt="stream" type="laser" col="3" aim="center" dur="2.374" offset="-50,50" size="2.5,2.5" deco="True" lyr="9" />
   <Bullet time="83.139" en="1,5" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
   <Bullet time="85.853" en="2,6" patt="normal" type="hug" aim="center" speed="5,5" lyr="10" />
   <Bullet time="87.549" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
@@ -789,6 +792,7 @@
   <Bullet time="92.297" en="1-8" patt="normal" type="arrow" col="3" aim="center" offset="20,0" speed="9,9" size="1.2,1.2" lyr="3" />
   <Bullet time="92.609" en="4,8" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
   <Bullet time="92.862" en="2" patt="normal" type="arrow" col="3" aim="center" speed="10,10" size="0.9,0.9" lyr="2" />
+  <Bullet time="94.671" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="95.011" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="95.18" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="95.35" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
@@ -797,6 +801,7 @@
   <Bullet time="97.894" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="98.063" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="98.233" en="2,4,6,8" patt="normal" type="plus" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
+  <Bullet time="100.098" en="0" patt="normal" type="bubble" col="3" aim="center" amt="8,1" speed="4,4" spread="360,0" size="0.8,0.8" lyr="9" />
   <Bullet time="100.437" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="100.607" en="2,4,6,8" patt="normal" type="arrow" col="2" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
   <Bullet time="100.777" en="1,3,5,7" patt="normal" type="arrow" col="4" aim="world" offset="180,0" speed="7,7" pep="0,0" size="0.8,0.8" lyr="5" />
@@ -824,11 +829,8 @@
   <Bullet time="110.613" en="2" patt="normal" type="arrow" col="2" aim="center" amt="3,1" speed="9,9" spread="26,0" size="1.1,1.1" lyr="2" />
   <Bullet time="110.613" en="5" patt="normal" type="homing" col="2" aim="player" life="1.5" speed="8,8" size="1.2,1.2" lyr="8" />
   <Bullet time="110.925" en="3,7" patt="normal" type="arrow" col="4" aim="center" speed="9.5,9.5" size="0.7,0.7" lyr="4" />
-  <Bullet time="111.291" en="1" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="111.969" en="4" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
+  <Bullet time="111.291" en="0" patt="stream" type="plus" col="4" aim="center" dur="2.374" rate="0.3" amt="2,1" speed="2.5,2.5" spread="0,720" pep="0.1,0.1" size="0.5,0.5" lyr="9" />
   <Bullet time="111.969" en="5" patt="normal" type="heart" aim="player" speed="4,4" lyr="10" />
-  <Bullet time="112.648" en="7" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
-  <Bullet time="113.326" en="2" patt="normal" type="bubble" col="2" aim="center" speed="3,3" size="1.5,1.5" lyr="9" />
   <Bullet time="114.004" en="1,3,5,7" patt="normal" type="arrow" aim="center" speed="8.5,8.5" size="1.3,1.3" lyr="3" />
   <Bullet time="120.109" en="1" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
   <Bullet time="120.449" en="4" patt="normal" type="arrow" col="2" aim="center" speed="9,9" size="1.2,1.2" lyr="2" />
@@ -963,6 +965,10 @@
   <Filter time="103.829" filter="poster" int="50" dur="5.427" fade="0,0" lyr="1" />
   <Filter time="111.291" filter="grayscale" int="80" dur="2.713" fade="0.339,0.339" lyr="1" />
   <Filter time="120.109" filter="grayscale" int="100" dur="5.427" fade="2.713,0" lyr="1" />
+  <Dome time="38.708" type="soft" size="10,10" dur="7.462" place="radial" pos="50,0" oTwist="True" lyr="6" />
+  <Dome time="38.708" type="soft" size="10,10" dur="7.462" place="radial" pos="50,90" oTwist="True" lyr="7" />
+  <Dome time="38.708" type="soft" size="10,10" dur="7.462" place="radial" pos="50,180" oTwist="True" lyr="8" />
+  <Dome time="38.708" type="soft" size="10,10" dur="7.462" place="radial" pos="50,270" oTwist="True" lyr="9" />
   <ArenaAngle time="27.854" angle="6" lyr="5" />
   <ArenaAngle time="33.281" angle="-6" lyr="5" />
   <ArenaAngle time="38.708" angle="0" lyr="5" />
@@ -1069,7 +1075,7 @@
   <Text time="89.584" txt="..." size="20,20" dur="1.357" pos="0,0" fade="0,0.3" just="c" col="FFFFFF60" font="alfa slab one white" purp="always_on" lyr="3" />
   <Text time="92.976" txt="full flavour" size="7,7" dur="1.357" pos="0,-62" fade="0,0.5" just="c" col="FFF3E070" font="noto none" purp="always_on" lyr="3" />
   <Text time="120.109" txt="thanks for playing" size="8,8" dur="4.07" pos="0,0" fade="1,1.5" just="c" col="FFFFFF60" font="noto none" purp="always_on" lyr="3" />
-  <Editor grid="4" snap="True" layerNames="Groove prefabs|Kicks|Snares|Hats|Rain+boil|Pepper+grill|Relay streams|Lasers+homing|Ambient|Hearts+hugs|" extraLayers="Filters|Flash filters|Text|Spice-star art|Arena tilt|Extra 6|Extra 7|Extra 8|Extra 9|Extra 10|" />
+  <Editor grid="4" snap="True" layerNames="Groove prefabs|Kicks|Snares|Hats|Rain+boil|Pepper+grill|Relay streams|Lasers+homing|The pot (centre)|Hearts+hugs|" extraLayers="Filters|Flash filters|Text|Spice-star art|Arena tilt|Ingredient 1|Ingredient 2|Ingredient 3|Ingredient 4|Extra 10|" />
   <Bookmark time="0.72" col="40A4D8" label="Intro" prac="True" />
   <Bookmark time="6.147" col="33BEB8" label="Grind" prac="True" />
   <Bookmark time="17" col="B2C225" label="Shake" prac="True" />

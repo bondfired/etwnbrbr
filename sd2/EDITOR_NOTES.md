@@ -91,3 +91,23 @@ Built up from the dev's videos and from studying real community levels.
 - Ya Mama bullet layers: 1 Kicks, 2 Kick fans, 3 Snares, 4 Hats, 5 Ghost hats, 6 Streams, 7 Lanes+bursts, 8 Spirals+rings, 9 Homing+rubber, 10 Hearts+hugs.
 - Extra layers: 1 Filters (long), 2 Flash filters, 3 Countdowns, 4 Titles, 5 Domes, 6 Arena tilt, 7 Clears.
 - Test levels: one test section per layer, named after the section; labels on extra layer 1.
+
+## Community levels (studied from soundodger-community.com, SD2 category)
+Techniques seen in popular levels (Endless Abyss, Brain Damage/Eclipse, Grains of Sand, Recovery, Ghost,
+Big Shot, Purge My Existence, Odyssey). Studied for technique only.
+- **Centre emitter:** `center="True"` in Settings adds emitter **0** in the middle. `en="0"` + `aim="center"` +
+  `spread="360,0"` fires a ring outward; a stream with `spread="0,720"` spirals out.
+- **deco="True"**: a harmless decorative bullet. Used as a wider, coloured "glow" twin under lasers.
+- **Lasers as a main pattern:** often `par="True"` (parallel beams), short durations, `size="1,0"` (beam thins
+  out over its life), fans whose spread opens slowly over many seconds (`spread="0,180"`).
+- **Moving obstacles:** many small **soft** domes (size 10-15) placed radially with `oTwist="True"`, so they orbit
+  when twist is on. Rings of them stepped 30 degrees apart, each a little later, make a marching circle.
+  Domes also take `oGrav`.
+- **Big text art:** hundreds of always-on, big (40+) text items as visuals, in many fonts: alfa slab one,
+  goth, roboto mono, rubik glitch, anton, fredoka one, chopin script, courgette, press start 2P
+  (suffix ` none` / ` white` = outline).
+- **Settings seen:** `power` (forced power, e.g. blast), `moveType` (e.g. hori), `cloneType="trail"`,
+  `playerSize` 0.75 / 1.5, `hidden` emitters.
+- **Extreme events are normal in hard levels:** time warp -10..6, spin up to ±50 for flashes.
+- **More filter names:** moonlight (very popular), polar, pastel, shift_left, iso_blue.
+- Typical speeds stay around 4-8 even in hard levels; the difficulty comes from patterns, not raw speed.
