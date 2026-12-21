@@ -1,0 +1,5 @@
+title|Ya Mama
+artist|Fatboy Slim
+length|338.268
+bpm|118.7
+firstBeat|0.389
